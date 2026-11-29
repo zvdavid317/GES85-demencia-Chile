@@ -268,10 +268,21 @@ alz = fila(VER, termino=PEN, resultado="Proporción de Alzheimer", ventana="Secu
 sub = [["Proporción de Alzheimer (G30 / total)", ic_row(alz), "—"],
        ["Proporción de especificados no-Alzheimer ((F01 + G31.0 + G31.8) / total)",
         ic_row(fila(A3, termino=PEN, resultado="No-Alzheimer especificada (F01+G31.0+G31.8)")), "—"]]
-tas = [["Tasa de demencia especificada", ic_row(fila(D2, termino=PEN, resultado="Demencia especificada (G30, F01, G31.0, G31.8)",
+tas = [["Tasa de demencia especificada (modelo principal)", ic_row(fila(D2, termino=PEN, resultado="Demencia especificada (G30, F01, G31.0, G31.8)",
                                                      ventana="Principal (2014–2025)")), "—"],
-       ["Tasa de demencia no especificada", ic_row(fila(D2, termino=PEN, resultado="Demencia no especificada (F03, G31.1, G31.9)",
+       ["Tasa de demencia no especificada (modelo principal)", ic_row(fila(D2, termino=PEN, resultado="Demencia no especificada (F03, G31.1, G31.9)",
                                                         ventana="Principal (2014–2025)")), "—"]]
+for ini in ("2016", "2017"):
+    for etq_t, res_t in (("especificada", "Demencia especificada (G30, F01, G31.0, G31.8)"),
+                         ("no especificada", "Demencia no especificada (F03, G31.1, G31.9)")):
+        tas.append([f"Tasa de demencia {etq_t}, inicio del modelo en {ini}",
+                    ic_row(fila(D2, termino=PEN, resultado=res_t, ventana=f"Inicio en {ini}")), "—"])
+D5 = leer(f"{R}/dictamen/D5_preliminares.csv")
+bd = [["Proporción de causas bien definidas (serie completa)",
+       ic_row(fila(D5, termino=PEN, resultado="Control: causas bien definidas", ventana="Con 2024–2025")), "—"],
+      ["Proporción de causas bien definidas, sin 2024–2025",
+       ic_row(fila(D5, termino=PEN, resultado="Control: causas bien definidas", ventana="Sin 2024–2025")), "—"]]
+assert bd[0][1] == "0,93 (0,89–0,97)" and bd[1][1] == "0,99 (0,96–1,03)", bd
 assert sub[0][1] == "1,07 (1,04–1,10)" and sub[1][1] == "1,01 (0,94–1,08)" and tas[0][1] == "1,09 (1,07–1,12)"
 cuerpo, subt = [], []
 for titulo, filas in [("Cambio de pendiente de la especificidad, OR por año", c3),
@@ -279,17 +290,20 @@ for titulo, filas in [("Cambio de pendiente de la especificidad, OR por año", c
                       ("Pruebas de falsificación (solo datos de enero de 2014 a septiembre de 2019), OR", pl),
                       ("Momento del cambio (serie completa)", qbr),
                       ("Subtipo especificado: cambio de pendiente, OR por año", sub),
-                      ("Resultado alternativo: tasas de mortalidad, cambio de pendiente, IRR por año", tas)]:
+                      ("Resultado alternativo: tasas de mortalidad, cambio de pendiente, IRR por año", tas),
+                      ("Tercer control: causas bien definidas, cambio de pendiente, OR por año", bd)]:
     subt.append(len(cuerpo)); cuerpo.append([titulo, "", ""]); cuerpo += filas
 d = nuevo_doc()
+d.sections[0].top_margin = d.sections[0].bottom_margin = Cm(2)   # para que la tabla y sus notas quepan en una página
 parrafo(d, "Tabla 3. Análisis de sensibilidad de la serie de tiempo interrumpida: especificidad del registro de demencia "
            "y contraste con la diabetes. Chile, 2014–2025.", pt=11, negrita_lead="Tabla 3.", despues=6)
 encab = [["Análisis", "Demencia,\nestimación (IC 95 %)", "Contraste con la diabetes,\nrazón de OR (IC 95 %)"]]
-tabla(d, encab, cuerpo, [Cm(7.6), Cm(3.4), Cm(4.0)], pt=9, subtitulos=subt)
+tabla(d, encab, cuerpo, [Cm(7.6), Cm(3.4), Cm(4.0)], pt=9, subtitulos=subt, pad=0)
 bloque(d, "", ["OR: razón de chances (odds ratio) de que la muerte por demencia tenga un subtipo especificado; IRR: razón de tasas; "
                "IC 95 % con errores estándar de Driscoll–Kraay. Contraste con la diabetes: razón entre el cambio de pendiente de la "
                "demencia y el de la diabetes en un modelo conjunto (> 1: la demencia cambió más), con tres decimales. "
-               "Senilidad en el denominador: las muertes por R54 se cuentan como demencia no especificada. Fechas placebo: "
+               "Senilidad en el denominador: las muertes por R54 se cuentan como demencia no especificada. "
+               "Causas bien definidas: proporción de defunciones cuya causa básica no está en el capítulo R de la CIE-10 (síntomas y signos mal definidos). Fechas placebo: "
                "intervención simulada con datos previos al GES (se esperaba un OR cercano a 1). Quiebre: regresión segmentada. "
                "—: no corresponde."],
        "Lugar de inserción: Resultados, después del párrafo «Sensibilidad».")
@@ -307,7 +321,7 @@ FIG = {"1": ("Figura 1. Mortalidad por demencia y especificidad del registro, Ch
              "trazos cortos y relleno gris: valor esperado sin GES si la tendencia previa hubiera continuado, con su IC 95 %. "
              "Línea de trazos largos con triángulos: valor esperado sin GES con la tendencia previa plana (nivel de septiembre "
              "de 2019). Ninguna de las dos curvas sin GES es recta, porque conservan la estacionalidad, el efecto de la pandemia "
-             "y la composición por edad y sexo de cada mes. Flechas: diferencia en 2025. Línea punteada vertical: inicio del "
+             "y la composición por edad y sexo de cada mes. Flechas y recuadro: diferencia promedio de 2025, calculada con los valores anuales del modelo (no la de diciembre). Línea punteada vertical: inicio del "
              "GES N°85; trama diagonal: pandemia.",
              "Lugar de inserción: Resultados, junto a la Tabla 2.")}
 for k, (ley, lugar) in FIG.items():

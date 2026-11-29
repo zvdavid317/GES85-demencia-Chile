@@ -189,38 +189,42 @@ lin_df <- bind_rows(
   mutate(tipo = factor(tipo, levels = etq[c("aj", "lin", "pla")]))
 # símbolos sobre la línea plana (enero y julio) para distinguirla sin color
 pla_pts <- d2 |> filter(post, format(mes, "%m") %in% c("01", "07")) |>
-  transmute(mes, valor = cf_pla, tipo = factor(etq["pla"], levels = etq[c("aj", "lin", "pla")]))
+  transmute(mes, valor = cf_pla, tipo = etq["pla"])
 
 y2 <- c(0.40, ceiling(max(d2$observado, d2$cf_lin_ls) * 20) / 20)
-ult <- d2 |> filter(mes == max(mes))
-caja <- sprintf("Diferencia en 2025 frente al valor esperado sin GES:\n%s pp (IC 95 %%: %s a %s), tendencia extrapolada\n%s pp (IC 95 %%: %s a %s), tendencia plana",
+# Las flechas y el recuadro muestran la diferencia PROMEDIO de 2025 (valores anuales del modelo),
+# no la de diciembre: se dibujan a la derecha del último mes, entre los valores anuales.
+x_fl <- as.Date(c("2026-01-08", "2026-01-28"))
+caja <- sprintf("Diferencia promedio en 2025 frente al\nvalor esperado sin GES:\n%s pp (IC 95 %%: %s a %s), tendencia extrapolada\n%s pp (IC 95 %%: %s a %s), tendencia plana",
                 sg(100 * lin_a$diferencia), f1(100 * lin_a$dif_li), f1(100 * lin_a$dif_ls),
                 sg(100 * pla_a$diferencia), f1(100 * pla_a$dif_li), f1(100 * pla_a$dif_ls))
+# Una sola leyenda: tipo de línea y símbolo comparten las mismas categorías
+niv <- unname(etq[c("obs", "aj", "lin", "pla")])
+v_shape <- setNames(c(21, NA, NA, 2), niv)
+v_lt    <- setNames(c("blank", "solid", "22", "longdash"), niv)
 fig2 <- ggplot() +
   capas_ref(ges_inicio, pand_inicio, pand_fin, y2[1], y2[2], paso = 30, es_fecha = TRUE) +
   geom_ribbon(data = filter(d2, post), aes(mes, ymin = cf_lin_li, ymax = cf_lin_ls), fill = "grey85") +
   geom_point(data = d2, aes(mes, observado, shape = etq["obs"], fill = prelim),
              size = 0.8, stroke = 0.3, colour = "grey30") +
-  geom_line(data = lin_df, aes(mes, valor, linetype = tipo), linewidth = 0.55) +
-  geom_point(data = pla_pts, aes(mes, valor), shape = 24, size = 1.4, fill = "white", stroke = 0.45) +
-  annotate("segment", x = ult$mes + 18, xend = ult$mes + 18, y = ult$cf_lin, yend = ult$ajustado,
+  geom_line(data = lin_df, aes(mes, valor, linetype = as.character(tipo)), linewidth = 0.55) +
+  geom_point(data = pla_pts, aes(mes, valor, shape = tipo), size = 1.5, stroke = 0.5) +
+  annotate("segment", x = x_fl[1], xend = x_fl[1], y = lin_a$contrafactual, yend = lin_a$ajustado,
            arrow = arrow(length = unit(1.3, "mm"), type = "closed"), linewidth = 0.35, linetype = "22") +
-  annotate("segment", x = ult$mes + 38, xend = ult$mes + 38, y = ult$cf_pla, yend = ult$ajustado,
+  annotate("segment", x = x_fl[2], xend = x_fl[2], y = pla_a$contrafactual, yend = pla_a$ajustado,
            arrow = arrow(length = unit(1.3, "mm"), type = "closed"), linewidth = 0.35, linetype = "longdash") +
   annotate("label", x = as.Date("2014-03-01"), y = y2[1] + 0.005, label = caja, hjust = 0, vjust = 0,
            size = 2.4, family = fuente, lineheight = 0.95, label.size = 0, fill = "white") +
-  scale_shape_manual(values = setNames(21, etq["obs"])) +
+  scale_shape_manual(values = v_shape, breaks = niv, limits = niv, name = NULL) +
+  scale_linetype_manual(values = v_lt, breaks = niv, limits = niv, name = NULL) +
   scale_fill_manual(values = c(`FALSE` = "grey30", `TRUE` = "white"), guide = "none") +
-  scale_linetype_manual(values = setNames(c("solid", "22", "longdash"), etq[c("aj", "lin", "pla")])) +
   scale_x_date(date_breaks = "2 years", date_labels = "%Y",
                limits = as.Date(c("2014-01-01", "2026-02-28")), expand = c(0, 0)) +
   scale_y_continuous(labels = pct, limits = y2, expand = c(0, 0)) +
   labs(x = "Mes de defunción", y = "Defunciones por demencia con subtipo especificado (%)") +
-  guides(shape = guide_legend(order = 1, override.aes = list(size = 1.6, fill = "grey30")),
-         linetype = guide_legend(order = 2, ncol = 1,
-                                 override.aes = list(shape = c(NA, NA, 24)))) +
-  tema + theme(legend.box = "vertical", legend.spacing.y = unit(0, "pt"),
-               plot.margin = margin(5.5, 14, 5.5, 5.5))
+  guides(shape = guide_legend(ncol = 1, override.aes = list(size = c(1.6, NA, NA, 1.6), fill = "grey30")),
+         linetype = guide_legend(ncol = 1)) +
+  tema + theme(legend.spacing.y = unit(0, "pt"), plot.margin = margin(5.5, 14, 5.5, 5.5))
 guardar(fig2, "Figura_2", alto_cm = 12)
 writeLines(capture.output(sessionInfo()), file.path(dir_out, "sessionInfo_15.txt"))
 message("Listo. Fuente: ", fuente, ". 2025: extrapolada ", f1(100 * lin_a$diferencia),
