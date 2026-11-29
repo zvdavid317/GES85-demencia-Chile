@@ -113,7 +113,3 @@ R 4.3.3. Paquetes: dplyr 1.1.4, tidyr 1.3.1, readr 2.1.5, MASS 7.3-60.0.1, sandw
 | Contraste demencia frente a diabetes (cambio de pendiente), razón de OR | 1,039 (0,993–1,087) |
 | Diferencia con el valor esperado sin GES en 2025 | +7,9 pp (tendencia extrapolada); +5,0 pp (tendencia plana) |
 | Cambio de pendiente de la mortalidad, IRR por año | 1,06 (1,04–1,09) |
-
-## Uso de inteligencia artificial
-
-Los autores usaron Claude (Anthropic) como apoyo en la programación de los análisis. Revisaron y verificaron todo el código y los resultados, y asumen la responsabilidad por ellos.
