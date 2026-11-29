@@ -1,0 +1,25 @@
+serie,periodo,observado,esperado,razon_obs_esp
+dem_total,pandemia mar-2020–dic-2022,14969,12583,1.19
+dem_total,pospandemia 2023–2025,19913,14214,1.401
+alzheimer,pandemia mar-2020–dic-2022,7654,6097,1.255
+alzheimer,pospandemia 2023–2025,10390,6757,1.538
+vascular,pandemia mar-2020–dic-2022,625,574,1.089
+vascular,pospandemia 2023–2025,976,631,1.546
+no_especificada,pandemia mar-2020–dic-2022,6460,5771,1.119
+no_especificada,pospandemia 2023–2025,8062,6704,1.202
+frontotemporal,pandemia mar-2020–dic-2022,96,34,2.858
+frontotemporal,pospandemia 2023–2025,209,21,9.965
+lewy_otras,pandemia mar-2020–dic-2022,134,137,0.979
+lewy_otras,pospandemia 2023–2025,276,196,1.411
+acv_esp,pandemia mar-2020–dic-2022,7851,7576,1.036
+acv_esp,pospandemia 2023–2025,8839,7481,1.182
+acv_noesp,pandemia mar-2020–dic-2022,5562,4510,1.233
+acv_noesp,pospandemia 2023–2025,5636,3959,1.423
+R54,pandemia mar-2020–dic-2022,572,486,1.177
+R54,pospandemia 2023–2025,495,384,1.29
+idx_dem,pandemia mar-2020–dic-2022,8509,8117,1.048
+idx_dem,pospandemia 2023–2025,11851,10556,1.123
+prop_alz,pandemia mar-2020–dic-2022,7654,7249,1.056
+prop_alz,pospandemia 2023–2025,10390,9442,1.1
+idx_acv,pandemia mar-2020–dic-2022,7851,8415,0.933
+idx_acv,pospandemia 2023–2025,8839,9474,0.933

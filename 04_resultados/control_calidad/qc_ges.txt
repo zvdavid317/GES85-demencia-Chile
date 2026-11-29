@@ -1,0 +1,20 @@
+CONTROL DE CALIDAD — CASOS GES N°85
+
+Trimestres con caída del acumulado (FONASA o ISAPRE): 0
+Casos nuevos por año: suma de trimestres vs columna de la hoja
+ anio suma_trim_fonasa hoja_fonasa suma_trim_isapre hoja_isapre nuevos_total
+ 2019             3424        3424              426         426         3850
+ 2020            16449       16449              725         725        17174
+ 2021            20612       20612              729         729        21341
+ 2022            24019       24019              646         646        24665
+ 2023            27159       27159              670         670        27829
+ 2024            29741       29741              754         754        30495
+ 2025            33343       33343             1051        1051        34394
+ acum_dic_total coincide
+           3850     TRUE
+          21024     TRUE
+          42365     TRUE
+          67030     TRUE
+          94859     TRUE
+         125354     TRUE
+         159748     TRUE

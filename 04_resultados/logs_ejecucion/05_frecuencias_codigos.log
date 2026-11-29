@@ -1,0 +1,208 @@
+Defunciones totales: 1508307  | ≥40 años: 1412448 
+# A tibble: 13 × 2
+    anio dem_etapa2
+   <int>      <int>
+ 1  2013       3622
+ 2  2014       3433
+ 3  2015       3255
+ 4  2016       3378
+ 5  2017       3654
+ 6  2018       4038
+ 7  2019       4185
+ 8  2020       4429
+ 9  2021       5290
+10  2022       5908
+11  2023       5984
+12  2024       6776
+13  2025       7153
+Columnas del QC de la Etapa 1: anio, total_defunciones, sin_fecha, fecha_otro_anio, sexo_faltante, edad_faltante, edad_mayor_110, causa_invalida, causa_vs_cat3_difiere, causa_vs_diag1_difiere, edad_tipo_fuera_dicc, pct_mal_definidas_R, def_40mas, pct_mal_def_R_40mas, demencias_40mas, dem_especificas_40mas, indice_especificidad_dem, asterisco_F00_F02, acv_40mas, indice_especificidad_acv, r54_40mas, excluidos_protocolo_40mas 
+There were 28 warnings (use warnings() to see them)
+# A tibble: 4 × 5
+  periodo         meses F01_prom_mes F012_prom_mes F019_prom_mes
+  <chr>           <int>        <dbl>         <dbl>         <dbl>
+1 1) ene–sep 2013     9         35.7          13.7          18.6
+2 2) oct–dic 2013     3         20.3           6.7          11  
+3 3) 2014            12         11.2           0.5           8.8
+4 4) 2015            12         10             0             8.6
+Razón total de muertes ≥40, ene–sep 2014 / 2013: 1.026 
+# A tibble: 7 × 5
+  opcion                                         OR_anual    li    ls OR_escalon
+  <chr>                                             <dbl> <dbl> <dbl>      <dbl>
+1 A. Serie completa desde ene-2013, sin ajuste      0.975 0.961 0.99       NA   
+2 B. Desde ene-2013 con escalón en oct-2013         0.98  0.963 0.997       0.95
+3 C. Desde ene-2013 con escalón en ene-2014         0.976 0.958 0.995       0.99
+4 D. Inicio en ene-2014                             0.977 0.958 0.995      NA   
+5 E. Índice sin F01 (numerador y denominador), …    0.985 0.971 1          NA   
+6 Control ACV, inicio en ene-2014                   1.06  1.04  1.08       NA   
+7 Control ACV, desde ene-2013                       1.06  1.04  1.07       NA   
+# A tibble: 13 × 11
+    anio dem_total   F01   R54 F067_F059 idx_dem idx_dem_sinF01 idx_dem_con_R54
+   <int>     <int> <int> <int>     <int>   <dbl>          <dbl>           <dbl>
+ 1  2013      3622   382   449         1   0.594          0.546           0.528
+ 2  2014      3433   134   470         0   0.563          0.545           0.495
+ 3  2015      3255   120   395         0   0.609          0.594           0.543
+ 4  2016      3378   131   418         1   0.568          0.551           0.506
+ 5  2017      3654   163   342         0   0.574          0.555           0.525
+ 6  2018      4038   221   235        15   0.567          0.542           0.536
+ 7  2019      4185   162   204        44   0.539          0.52            0.514
+ 8  2020      4429   170   198        70   0.547          0.529           0.523
+ 9  2021      5290   220   189        71   0.569          0.55            0.55 
+10  2022      5908   256   211        87   0.583          0.565           0.563
+11  2023      5984   283   147        97   0.592          0.571           0.577
+12  2024      6776   342   179       155   0.585          0.563           0.57 
+13  2025      7153   351   169       210   0.608          0.587           0.594
+# ℹ 3 more variables: idx_dem_con_R54_F067_F059 <dbl>, prop_alz <dbl>,
+#   idx_acv <dbl>
+            serie medida   desde   hasta mes_pico F_pico  p_pico promedio_antes
+1            F059     RR 2018-01 2018-04  2018-04   34.0 7.5e-07          0.000
+2       alzheimer     RR 2021-07 2021-08  2021-08   24.4 1.3e-05        186.625
+3       alzheimer     RR 2022-07 2022-09  2022-08   26.1 8.0e-06        228.292
+4       dem_total     RR 2021-08 2021-08  2021-08   16.4 2.2e-04        378.792
+5       dem_total     RR 2022-08 2022-08  2022-08   15.7 2.9e-04        440.250
+6  frontotemporal     RR 2014-01 2014-01  2014-01   20.7 8.8e-05          0.167
+7         idx_dem     OR 2013-11 2013-11  2013-11   23.2 5.0e-05          0.597
+8         idx_dem     OR 2014-11 2014-12  2014-12   20.4 5.4e-05          0.578
+9       mal_def_R     RR 2014-10 2015-01  2014-11   23.4 2.1e-05        141.500
+10      mal_def_R     RR 2015-11 2015-12  2015-11   15.9 2.6e-04        145.000
+11      mal_def_R     RR 2024-02 2024-02  2024-02   23.7 1.8e-05        219.917
+12       vascular     RR 2019-03 2019-04  2019-04   18.1 1.2e-04         16.250
+   promedio_despues cambio_nivel
+1             1.500           NA
+2           251.875        1.328
+3           265.292        0.765
+4           483.167        1.217
+5           516.292        0.835
+6             1.333           NA
+7             0.583        0.713
+8             0.587        1.405
+9           155.833        0.729
+10          172.208        1.321
+11          307.478        1.385
+12           13.875        0.530
+                                                         nota
+1  aparición de un código casi ausente antes (< 1 muerte/mes)
+2                                                            
+3                                                            
+4                                                            
+5                                                            
+6  aparición de un código casi ausente antes (< 1 muerte/mes)
+7                                                            
+8                                                            
+9                                                            
+10                                                           
+11                                                           
+12                                                           
+Umbral de Bonferroni: p < 0.00036 
+Warning message:
+glm.fit: algorithm did not converge 
+# A tibble: 13 × 12
+    anio   R54 R54_pct_85mas  F067  F059  F069 dem_total dem_no_esp
+   <int> <int>         <dbl> <int> <int> <int>     <int>      <int>
+ 1  2013   449          80.8     0     1     0      3622       1471
+ 2  2014   470          82.1     0     0     4      3433       1500
+ 3  2015   395          87.6     0     0     1      3255       1274
+ 4  2016   418          86.1     1     0     1      3378       1459
+ 5  2017   342          86       0     0     2      3654       1555
+ 6  2018   235          90.6     5    10    72      4038       1748
+ 7  2019   204          84.8    24    20    56      4185       1930
+ 8  2020   198          82.8    50    20    14      4429       2008
+ 9  2021   189          85.2    40    31    24      5290       2279
+10  2022   211          90      53    34    19      5908       2461
+11  2023   147          88.4    65    32    18      5984       2444
+12  2024   179          89.4   125    30    14      6776       2811
+13  2025   169          92.9   170    40     4      7153       2807
+   dem_pct_85mas R54_menos_base dem_menos_base
+           <dbl>          <dbl>          <dbl>
+ 1          58.8             11            185
+ 2          60.5             32             -4
+ 3          60              -43           -182
+ 4          60.9            -20            -59
+ 5          62.6            -96            217
+ 6          63.7           -203            601
+ 7          63.2           -234            748
+ 8          63.3           -240            992
+ 9          63.8           -249           1853
+10          64.1           -227           2471
+11          62.1           -291           2547
+12          62.5           -259           3339
+13          63             -269           3716
+   pct_aumento_dem_explicable_por_R54
+                                <dbl>
+ 1                                0  
+ 2                               NA  
+ 3                               NA  
+ 4                               NA  
+ 5                               44.2
+ 6                               33.8
+ 7                               31.3
+ 8                               24.2
+ 9                               13.4
+10                                9.2
+11                               11.4
+12                                7.8
+13                                7.2
+# A tibble: 13 × 12
+    anio dem_total dem_especif alzheimer vascular no_especificada acv_esp
+   <dbl>     <dbl>       <dbl>     <dbl>    <dbl>           <dbl>   <dbl>
+ 1  2013       854         391       231      143             463   10385
+ 2  2014       882         358       222      119             518   10563
+ 3  2015       957         425       234      159             531   11000
+ 4  2016       879         356       187      142             523   11614
+ 5  2017       837         361       216      112             476   12444
+ 6  2018       820         362       191      132             457   13000
+ 7  2019       809         339       179      120             470   14616
+ 8  2020       711         304       163      106             407   13695
+ 9  2021       774         326       176      123             448   15531
+10  2022       769         298       152      106             471   16456
+11  2023       737         315       161      113             422   17191
+12  2024       770         313       142       98             457   19181
+13  2025       839         379       176      127             460   20115
+   acv_noesp   R54 excluidos idx_dem idx_acv
+       <dbl> <dbl>     <dbl>   <dbl>   <dbl>
+ 1      5959    97       433   0.458   0.635
+ 2      6018    83       459   0.406   0.637
+ 3      6264    88       469   0.444   0.637
+ 4      5711    90       490   0.405   0.67 
+ 5      5111    60       580   0.431   0.709
+ 6      4844    29       571   0.441   0.729
+ 7      4640    26       687   0.419   0.759
+ 8      4417    23       625   0.428   0.756
+ 9      4518    16       658   0.421   0.775
+10      5072    14       705   0.388   0.764
+11      5076    17       774   0.427   0.772
+12      5768     8       875   0.406   0.769
+13      5555     8       920   0.452   0.784
+null device 
+          1 
+null device 
+          1 
+null device 
+          1 
+null device 
+          1 
+
+Listo. Salidas en 04_resultados/frecuencias_codigos :
+ [1] "egresos_grupos_anual.csv"                                 
+ [2] "egresos_indices_anual.csv"                                
+ [3] "f01_codigos_marcadores_cambio_general_2013_2015.csv"      
+ [4] "f01_destinos_candidatos_ene_sep_2013_vs_2014.csv"         
+ [5] "f01_mayores_cambios_todas_causas_ene_sep_2013_vs_2014.csv"
+ [6] "f01_mensual_2013_2015.csv"                                
+ [7] "f01_opciones_pendiente_pre_GES.csv"                       
+ [8] "f01_promedios_por_periodo.csv"                            
+ [9] "figuras_diagnostico/D1_subtipos_mensual.png"              
+[10] "figuras_diagnostico/D2_indices_mensual.png"               
+[11] "figuras_diagnostico/D3_F01_y_marcadores_2013_2015.png"    
+[12] "figuras_diagnostico/D4_perfil_F_local.png"                
+[13] "frecuencias_codigos_def_anual_ancha.csv"                  
+[14] "frecuencias_codigos_def_anual_larga.csv"                  
+[15] "indices_anuales_variantes.csv"                            
+[16] "pandemia_observado_vs_esperado.csv"                       
+[17] "quiebres_barrido_local_en_fechas_clave.csv"               
+[18] "quiebres_episodios_significativos.csv"                    
+[19] "quiebres_fechas_preespecificadas.csv"                     
+[20] "quiebres_perfil_local_por_mes.csv"                        
+[21] "r54_f067_f059_momento_de_quiebres.csv"                    
+[22] "r54_f067_f059_vs_demencia_anual.csv"                      
+[23] "Tabla_S2_frecuencias_codigos_borrador.docx"               
+[24] "totales_por_grupo_def_anual.csv"                          

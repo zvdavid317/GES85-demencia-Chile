@@ -1,0 +1,65 @@
+ARCHIVO: DEFUNCIONES_DEIS_2020.xlsx
+Filas: 126.169 | Columnas: 27
+
+== AÑO | numérico (leído como texto) | faltantes: 0 (0.00%) | distintos: 1
+   valores: 2020.0=126169
+== FECHA_DEF | numérico (leído como texto) | faltantes: 3 (0.00%) | distintos: 366
+   ejemplos: 44084.0 | 43886.0 | 44048.0 | 44011.0 | 43997.0 | 44184.0 | 44057.0 | 43845.0 | 44180.0 | 44157.0 | 44144.0 | 43895.0
+   rango: 43831 a 44196
+== SEXO_NOMBRE | texto | faltantes: 0 (0.00%) | distintos: 3
+   valores: Hombre=67636; Mujer=58519; Indeterminado=14
+== EDAD_TIPO | numérico (leído como texto) | faltantes: 5 (0.00%) | distintos: 4
+   valores: 1.0=125076; 3.0=424; 4.0=415; 2.0=249
+== EDAD_CANT | numérico (leído como texto) | faltantes: 5 (0.00%) | distintos: 117
+   ejemplos: 87.0 | 115.0 | 89.0 | 90.0 | 85.0 | 88.0 | 84.0 | 81.0 | 82.0 | 78.0 | 83.0 | 95.0
+   rango: 1 a 126
+== COD_COMUNA | numérico (leído como texto) | faltantes: 0 (0.00%) | distintos: 337
+   ejemplos: 4101.0 | 13401.0 | 9120.0 | 13301.0 | 13117.0 | 6101.0 | 1405.0 | 13102.0 | 13123.0 | 13110.0 | 4301.0 | 5101.0
+   rango: 1101 a 16305
+== COMUNA | texto | faltantes: 0 (0.00%) | distintos: 337
+   ejemplos: La Serena | San Bernardo | Villarrica | Colina | Lo Prado | Rancagua | Pica | Cerrillos | Providencia | La Florida | Ovalle | Valparaíso
+== NOMBRE_REGION | texto | faltantes: 0 (0.00%) | distintos: 16
+   valores: Metropolitana de Santiago=51600; De Valparaíso=14498; Del Bíobío=10934; Del Maule=7557; De La Araucanía=7163; Del Libertador B. O'Higgins=6447; De Los Lagos=5705; De Coquimbo=4840; De Ñuble=3745; De Antofagasta=3701; De Los Ríos=2959; De Tarapacá=1802; De Atacama=1671; De Arica y Parinacota=1643; De Magallanes y de La Antártica Chilena=1310; De Aisén del Gral. C. Ibáñez del Campo=594
+== DIAG1 | texto | faltantes: 126.169 (100.00%) | distintos: 0
+   valores: 
+== CAPITULO_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 20
+   valores: I00-I99=29035; C00-D48=28656; U00-U99=18680; J00-J99=9988; K00-K93=8389; S00-T98=7786; E00-E90=4954; G00-G99=4390; N00-N99=3348; R00-R99=2924; F00-F99=2641; A00-B99=2091; L00-L99=803; Q00-Q99=677; M00-M99=672; D50-D89=555; P00-P96=508; O00-O99=61; H00-H59=7; H60-H95=4
+== GLOSA_CAPITULO_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 20
+   valores: Enfermedades del sistema circulatorio=29035; Tumores [Neoplasias]=28656; Códigos para propósitos especiales=18680; Enfermedades del sistema respiratorio=9988; Enfermedades del sistema digestivo=8389; Traumatismos, envenenamientos y algunas otras consecuencias de causas externas=7786; Enfermedades endocrinas, nutricionales y metabólicas=4954; Enfermedades del sistema nervioso central=4390; Enfermedades del sistema genitourinario=3348; Síntomas, signos y hallazgos anormales clínicos y de laboratorio, no clasificados en otra parte=2924; Trastornos mentales y del comportamiento=2641; Ciertas enfermedades infecciosas y parasitarias=2091; Enfermedades de la piel y del tejido subcutáneo=803; Malformaciones congénitas, deformidades y anomalías cromosómicas=677; Enfermedades del sistema osteomuscular y del tejido conjuntivo=672; Enfermedades de la sangre y de los órganos hematopoyéticos, y ciertos trastornos que afectan el mecanismo de la inmunidad=555; Ciertas afecciones originadas en el período perinatal=508; Embarazo, parto y puerperio=61; Enfermedades del ojo y sus anexos=7; Enfermedades del oído y de la apófisis mastoides=4
+== CODIGO_GRUPO_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 183
+   ejemplos: A30-A49 | C15-C26 | F30-F39 | A00-A09 | E10-E14 | C81-C96 | C64-C68 | I20-I25 | C45-C49 | C43-C44 | B50-B64 | A15-A19
+== GLOSA_GRUPO_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 183
+   ejemplos: Otras enfermedades bacterianas | Tumores malignos de los órganos digestivos | Trastornos del humor [afectivos] | Enfermedades infecciosas intestinales | Diabetes mellitus | Tumores [neoplasias] malignos del tejido linfático, de los órganos hematopoyéticos y de tejidos afines | Tumores malignos de las vías urinarias | Enfermedades isquémicas del corazón | Tumores malignos de los tejidos mesoteliales y de los tejidos blandos | Melanoma y otros tumores malignos de la piel | Enfermedades debidas a protozoarios | Tuberculosis
+== CODIGO_CATEGORIA_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 767
+   ejemplos: A41 | C22 | C25 | F32 | A09 | E11 | C85 | C64 | I25 | C24 | C48 | C43
+   >> parece CIE-10: con punto 0.0% | largo 3:126169 | con X final 0.0% | ej. demencia/ACV: F01 F03 G30 G31 I60 I61 I62 I63 I64
+== GLOSA_CATEGORIA_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 765
+   ejemplos: Otras septicemias | Tumor maligno del hígado y de las vías biliares intrahepáticas | Tumor maligno del páncreas | Episodio depresivo | Otras gastroenteritis y colitis de origen infeccioso y no especificado | Diabetes mellitus no insulinodependiente | Linfoma no Hodgkin de otro tipo y el no especificado | Tumor maligno del riñón, excepto de la pelvis renal | Enfermedad isquémica crónica del corazón | Tumor maligno de otras partes y de las no especificadas de las vías biliares | Tumor maligno del peritoneo y del retroperitoneo | Melanoma maligno de la piel
+== CODIGO_SUBCATEGORIA_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 1.899
+   ejemplos: A419 | C229 | C259 | C220 | F321 | A099 | E116 | C859 | C250 | C64X | I259 | C249
+   >> parece CIE-10: con punto 0.0% | largo 4:126169 | con X final 16.2% | ej. demencia/ACV: F011 F012 F013 F019 F03X G309 G310 G312 G318 G319 I600 I601 I602 I603 I604 I605 I606 I607 I608 I609 I610 I611 I612 I613 I614
+== GLOSA_SUBCATEGORIA_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 1.898
+   ejemplos: SEPTICEMIA NO ESPECIFICADA | TUMOR MALIGNO DEL HÍGADO NO ESPECIFICADO | TUMOR MALIGNO DEL PÁNCREAS PARTE NO ESPECIFICADA | CARCINOMA DE CÉLULAS HEPÁTICAS | EPISODIO DEPRESIVO MODERADO | GASTROENTERITIS Y COLITIS DE ORIGEN NO ESPECIFICADO | DIABETES MELLITUS NO INSULINODEPENDIENTE CON OTRAS COMPLICACIONES ESPECIFICADAS | LINFOMA NO HODGKIN NO ESPECIFICADO | TUMOR MALIGNO DE LA CABEZA DEL PÁNCREAS | TUMOR MALIGNO DEL RIÑÓN EXCEPTO DE LA PELVIS RENAL | ENFERMEDAD ISQUEMICA CRONICA DEL CORAZÓN NO ESPECIFICADA | TUMOR MALIGNO DE LAS VÍAS BILIARES PARTE NO ESPECIFICADA
+== DIAG2 | texto | faltantes: 118.383 (93.83%) | distintos: 373
+   ejemplos: Y848 | V594 | W010 | Y849 | V194 | Y579 | X489 | Y658 | V585 | Y090 | X994 | X366
+   >> parece CIE-10: con punto 0.0% | largo 4:7786 | con X final 0.3% | ej. demencia/ACV: 
+== CAPITULO_DIAG2 | texto | faltantes: 118.383 (93.83%) | distintos: 1
+   valores: V01-Y98=7786
+== GLOSA_CAPITULO_DIAG2 | texto | faltantes: 118.383 (93.83%) | distintos: 1
+   valores: Causas externas de morbilidad y de mortalidad=7786
+== CODIGO_GRUPO_DIAG2 | texto | faltantes: 118.383 (93.83%) | distintos: 32
+   ejemplos: Y83-Y84 | V50-V59 | W00-W19 | V10-V19 | Y40-Y59 | X40-X49 | Y60-Y69 | X85-Y09 | X30-X39 | W65-W74 | W20-W49 | V60-V69
+== GLOSA_GRUPO_DIAG2 | texto | faltantes: 118.383 (93.83%) | distintos: 32
+   ejemplos: Procedimientos quirúrgicos y otros procedimientos médicos como la causa de reacción anormal del paciente o de complicación posterior, sin mención de incidente en el momento de efectuar el procedimiento | Ocupante de camioneta o furgoneta  lesionado en accidente de transporte | Caídas | Ciclista lesionado en accidente de transporte | Drogas, medicamentos y sustancias biológicas causantes de efectos adversos en su uso terapéutico | Envenenamiento accidental por, y exposicion a sustancias nocivas | Incidentes ocurridos al paciente durante la atención  médica y quirúrgica | Agresiones | Exposición a fuerzas de la naturaleza | Ahogamiento y sumersión accidentales | Exposición a fuerzas mecánicas inanimadas | Ocupante de vehículo de transporte pesado  lesionado en accidente de transporte
+== CODIGO_CATEGORIA_DIAG2 | texto | faltantes: 118.383 (93.83%) | distintos: 167
+   ejemplos: Y84 | V59 | W01 | V19 | Y57 | X48 | Y65 | V58 | Y09 | X99 | X36 | W69
+   >> parece CIE-10: con punto 0.0% | largo 3:7786 | con X final 0.0% | ej. demencia/ACV: 
+== GLOSA_CATEGORIA_DIAG2 | texto | faltantes: 118.383 (93.83%) | distintos: 167
+   ejemplos: Otros procedimientos médicos como la causa de reacción anormal del paciente o de complicación posterior, sin mención de incidente en el momento de efectuar el procedimiento | Ocupante de camioneta o furgoneta lesionado en otros accidentes de transporte, y en los no especificados | Caída en el mismo nivel por deslizamiento, tropezón y traspié | Ciclista lesionado en otros accidentes de transporte, y en los no especificados. | Efectos adversos de otras drogas y medicamentos, y los no especificados | Envenenamiento accidental por, y exposición a plaguicidas | Otros incidentes durante la atención médica y quirúrgica | Ocupante de camioneta o furgoneta lesionado en accidente de transporte sin colisión | Agresión por medios no especificados | Agresión con objeto cortante | Víctima de avalancha, derrumbe y otros movimientos de tierra | Ahogamiento y sumersión mientras se está en aguas naturales
+== CODIGO_SUBCATEGORIA_DIAG2 | texto | faltantes: 118.383 (93.83%) | distintos: 373
+   ejemplos: Y848 | V594 | W010 | Y849 | V194 | Y579 | X489 | Y658 | V585 | Y090 | X994 | X366
+   >> parece CIE-10: con punto 0.0% | largo 4:7786 | con X final 0.3% | ej. demencia/ACV: 
+== GLOSA_SUBCATEGORIA_DIAG2 | texto | faltantes: 118.383 (93.83%) | distintos: 373
+   ejemplos: OTROS PROCEDIMIENTOS MÉDICOS COMO CAUSA DE REACCIÓN ANORMAL DEL PACIENTE O DE COMPLICACIÓN POSTERIOR SIN MENCIÓN DE INCIDENTE EN EL MOMENTO DE EFECTUAR EL PROCEDIMIENTO | CONDUCTOR(A) DE CAMIONETA O FURGONETA LESIONADO(A) POR COLISIÓN CON OTROS VEHÍCULOS DE MOTOR Y CON LOS NO ESPECIFICADOS EN ACCIDENTE DE TRÁNSITO | CAÍDA EN EL MISMO NIVEL POR DESLIZAMIENTO TROPEZÓN O TRASPIÉ OCURRIDA EN UNA VIVIENDA | PROCEDIMIENTO MEDICO NO ESPECIFICADO COMO CAUSA DE REACCIÓN ANORMAL DEL PACIENTE O DE COMPLICACIÓN POSTERIOR SIN MENCIÓN DE INCIDENTE EN EL MOMENTO DE EFECTUAR EL PROCEDIMIENTO | CONDUCTOR(A) DE VEHÍCULO DE PEDAL LESIONADO(A) POR COLISIÓN CON OTROS VEHÍCULOS DE MOTOR Y CON LOS NO ESPECIFICADOS EN ACCIDENTE DE TRÁNSITO | EFECTOS ADVERSOS DE DROGAS O MEDICAMENTOS NO ESPECIFICADOS | ENVENENAMIENTO ACCIDENTAL POR Y EXPOSICIÓN A PLAGUICIDAS OCURRIDOS EN UN LUGAR NO ESPECIFICADO | OTROS INCIDENTES ESPECIFICADOS DURANTE LA ATENCIÓN MEDICA Y QUIRÚRGICA | CONDUCTOR(A) DE CAMIONETA O FURGONETA LESIONADO(A) EN ACCIDENTE DE TRÁNSITO DE LA CAMIONETA O FURGONETA SIN COLISIÓN | AGRESIÓN POR MEDIOS NO ESPECIFICADOS OCURRIDA EN UNA VIVIENDA | AGRESIÓN CON OBJETO CORTANTE OCURRIDA EN UNA CALLE O CARRETERA | VICTIMA DE AVALANCHA DE DERRUMBE Y DE OTROS MOVIMIENTOS DE TIERRA EN UN ÁREA INDUSTRIAL O DE LA CONSTRUCCIÓN
+== LUGAR_DEFUNCION | texto | faltantes: 0 (0.00%) | distintos: 3
+   valores: Casa habitación=59433; Hospital o Clínica=56595; Otro=10141

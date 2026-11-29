@@ -1,0 +1,91 @@
+termino,est,li,ls,p,resultado,medida,ventana
+Tendencia previa (por año),0.9794643699734524,0.9558071299437527,1.003707151780661,0.09623891437737331,Especificidad demencia,OR,Verificación: desde 2013 + escalón ene-2014
+Cambio de nivel (oct-2019),0.9086817617082097,0.8353988332689594,0.9883932215108779,0.02560629111417268,Especificidad demencia,OR,Verificación: desde 2013 + escalón ene-2014
+Cambio de pendiente (por año),1.0768571640339353,1.0464044598140712,1.1081961098839883,4.210657987139847e-7,Especificidad demencia,OR,Verificación: desde 2013 + escalón ene-2014
+Tendencia posterior (por año),1.0547432237218972,1.0398132853625282,1.0698875304323465,2.3441026393008573e-13,Especificidad demencia,OR,Verificación: desde 2013 + escalón ene-2014
+Pandemia (mar-2020 a dic-2022),1.050537470774364,0.9815550493919671,1.1243678876540348,0.15480924419560635,Especificidad demencia,OR,Verificación: desde 2013 + escalón ene-2014
+Tendencia previa (por año),1.0071797878527848,0.9875324238246312,1.0272180442748913,0.4766016393829033,Mortalidad por demencia,IRR,Verificación: desde 2013 + escalón ene-2014
+Cambio de nivel (oct-2019),0.9625584863569565,0.8906687993528599,1.0402506973759307,0.3352611095916387,Mortalidad por demencia,IRR,Verificación: desde 2013 + escalón ene-2014
+Cambio de pendiente (por año),1.0622062534916419,1.039143920976848,1.0857804219227953,7.104978146865729e-8,Mortalidad por demencia,IRR,Verificación: desde 2013 + escalón ene-2014
+Tendencia posterior (por año),1.0698326690476132,1.0572090861575636,1.0826069835640446,7.460545069101741e-29,Mortalidad por demencia,IRR,Verificación: desde 2013 + escalón ene-2014
+Pandemia (mar-2020 a dic-2022),1.0729350642766464,1.0226790292014782,1.1256607589315644,0.004024373383766619,Mortalidad por demencia,IRR,Verificación: desde 2013 + escalón ene-2014
+Tendencia previa (por año),1.0180190108723792,0.9960743435856573,1.0404471445041847,0.10822420938604994,Especificidad demencia (R54 en denominador),OR,Verificación: definición con R54
+Cambio de nivel (oct-2019),0.9060823021053555,0.8330334842284345,0.9855367806120624,0.021464559343032805,Especificidad demencia (R54 en denominador),OR,Verificación: definición con R54
+Cambio de pendiente (por año),1.0433869237941225,1.0154820982883612,1.0720585567973466,0.0021348165379635096,Especificidad demencia (R54 en denominador),OR,Verificación: definición con R54
+Tendencia posterior (por año),1.062187724118067,1.0464333107647066,1.0781793255822756,2.50844384840809e-15,Especificidad demencia (R54 en denominador),OR,Verificación: definición con R54
+Pandemia (mar-2020 a dic-2022),1.0475395848794873,0.9792940095910759,1.1205410950565342,0.17661447757796664,Especificidad demencia (R54 en denominador),OR,Verificación: definición con R54
+Tendencia previa (por año),0.990715500654406,0.9716750764102695,1.0101290308515487,0.3461339946850368,Mortalidad por demencia + R54,IRR,Verificación: definición con R54
+Cambio de nivel (oct-2019),0.9649181739327432,0.8959739541577063,1.0391675763175325,0.34506694380815167,Mortalidad por demencia + R54,IRR,Verificación: definición con R54
+Cambio de pendiente (por año),1.0762799349220802,1.0534058041188263,1.0996507649631384,1.9862629197820795e-11,Mortalidad por demencia + R54,IRR,Verificación: definición con R54
+Tendencia posterior (por año),1.0662872145706201,1.0543055928078453,1.078405001085859,8.7443558852237415e-29,Mortalidad por demencia + R54,IRR,Verificación: definición con R54
+Pandemia (mar-2020 a dic-2022),1.0745733479495287,1.025036215580739,1.1265044713266583,0.0028179353115093154,Mortalidad por demencia + R54,IRR,Verificación: definición con R54
+Tendencia previa (por año),0.9794109599212062,0.9523178069576758,1.007274904874703,0.14607110149722075,Especificidad demencia,OR,Verificación: Driscoll–Kraay con L = 12
+Cambio de nivel (oct-2019),0.9065689678952166,0.8345461113983694,0.9848075286978132,0.0202071145149414,Especificidad demencia,OR,Verificación: Driscoll–Kraay con L = 12
+Cambio de pendiente (por año),1.0772975231901574,1.0448120940266261,1.110792993406977,1.8776840426723984e-6,Especificidad demencia,OR,Verificación: Driscoll–Kraay con L = 12
+Tendencia posterior (por año),1.05511700130841,1.0430511059780518,1.0673224735293814,6.078504142291534e-20,Especificidad demencia,OR,Verificación: Driscoll–Kraay con L = 12
+Pandemia (mar-2020 a dic-2022),1.0520819785983417,0.9869755302844181,1.121483213846681,0.11929067493703167,Especificidad demencia,OR,Verificación: Driscoll–Kraay con L = 12
+Tendencia previa (por año),1.0074105051555344,0.9870889270487978,1.0281504513803117,0.4776303553135453,Mortalidad por demencia,IRR,Verificación: Driscoll–Kraay con L = 12
+Cambio de nivel (oct-2019),0.9603602088784909,0.8782824751591721,1.0501083158126212,0.37489154134703556,Mortalidad por demencia,IRR,Verificación: Driscoll–Kraay con L = 12
+Cambio de pendiente (por año),1.062215562534295,1.0382677028945455,1.086715784517327,2.1274742174473449e-7,Mortalidad por demencia,IRR,Verificación: Driscoll–Kraay con L = 12
+Tendencia posterior (por año),1.0700871164367443,1.0550933208615236,1.0852939869137832,5.003411195507099e-21,Mortalidad por demencia,IRR,Verificación: Driscoll–Kraay con L = 12
+Pandemia (mar-2020 a dic-2022),1.0736992485638848,1.020442860681262,1.1297350599297693,0.006150225867693308,Mortalidad por demencia,IRR,Verificación: Driscoll–Kraay con L = 12
+Tendencia previa (por año),0.9794109599212062,0.9635020260737155,0.9955825752881071,0.012779444640387043,Especificidad demencia,OR,Verificación: EE binomiales sin corrección
+Cambio de nivel (oct-2019),0.9065689678952166,0.8232645221529774,0.9983028193675524,0.04609306741444852,Especificidad demencia,OR,Verificación: EE binomiales sin corrección
+Cambio de pendiente (por año),1.0772975231901574,1.052235881677617,1.102956070668594,5.653123878809142e-10,Especificidad demencia,OR,Verificación: EE binomiales sin corrección
+Tendencia posterior (por año),1.05511700130841,1.037303928204721,1.073235968918781,6.573601152822474e-10,Especificidad demencia,OR,Verificación: EE binomiales sin corrección
+Pandemia (mar-2020 a dic-2022),1.0520819785983417,0.9899062819131758,1.1181629108890585,0.10234705376263195,Especificidad demencia,OR,Verificación: EE binomiales sin corrección
+Tendencia previa (por año),0.9682717721642333,0.9432136597805322,0.9939955969130209,0.015943990714227158,Proporción de Alzheimer,OR,Secundario
+Cambio de nivel (oct-2019),0.9341993843686318,0.8507309016022917,1.0258572812049123,0.15404395027010329,Proporción de Alzheimer,OR,Secundario
+Cambio de pendiente (por año),1.071899416848112,1.0399922300605338,1.1047855230345764,6.688548386337606e-6,Proporción de Alzheimer,OR,Secundario
+Tendencia posterior (por año),1.0378899479333297,1.021824422814898,1.0542080615508889,2.9750313240379734e-6,Proporción de Alzheimer,OR,Secundario
+Pandemia (mar-2020 a dic-2022),1.0679259742337155,0.9914153515618933,1.1503411608931817,0.0831514844137806,Proporción de Alzheimer,OR,Secundario
+Tendencia previa (por año),0.9833795108039827,0.9597419299641153,1.0075992640076044,0.17697017636804882,Especificidad demencia,OR,Estratificado: mujer
+Cambio de nivel (oct-2019),0.8963648333084264,0.81142048151717,0.9902016681779325,0.031252320026271145,Especificidad demencia,OR,Estratificado: mujer
+Cambio de pendiente (por año),1.0772599170213488,1.0423665395929778,1.1133213555319896,9.426336856457237e-6,Especificidad demencia,OR,Estratificado: mujer
+Tendencia posterior (por año),1.0593553302091931,1.038097864690415,1.081048091720432,2.470581903116327e-8,Especificidad demencia,OR,Estratificado: mujer
+Pandemia (mar-2020 a dic-2022),1.0339358897147335,0.9520896318518277,1.1228180501881235,0.42768726144561825,Especificidad demencia,OR,Estratificado: mujer
+Tendencia previa (por año),1.0078441352955143,0.9854733717903476,1.030722726890338,0.4950736770459232,Mortalidad por demencia,IRR,Estratificado: mujer
+Cambio de nivel (oct-2019),0.9632650435517432,0.8776192525891795,1.0572689026491646,0.43081559986403994,Mortalidad por demencia,IRR,Estratificado: mujer
+Cambio de pendiente (por año),1.0716882851577312,1.0446309090630033,1.0994464844760299,1.1162334163062569e-7,Mortalidad por demencia,IRR,Estratificado: mujer
+Tendencia posterior (por año),1.080094753061126,1.0642737993726452,1.0961508930106616,1.3945111086954362e-24,Mortalidad por demencia,IRR,Estratificado: mujer
+Pandemia (mar-2020 a dic-2022),1.0811884681590547,1.021607530798554,1.1442442116361282,0.0069509059268678145,Mortalidad por demencia,IRR,Estratificado: mujer
+Tendencia previa (por año),0.9717512801563388,0.9388207841880746,1.0058368608681238,0.10328643341817823,Especificidad demencia,OR,Estratificado: hombre
+Cambio de nivel (oct-2019),0.9254294954163723,0.7966579173483206,1.075015677792042,0.31069570955443415,Especificidad demencia,OR,Estratificado: hombre
+Cambio de pendiente (por año),1.0774775564241177,1.0368874681001625,1.1196565879273797,1.3956583836459478e-4,Especificidad demencia,OR,Estratificado: hombre
+Tendencia posterior (por año),1.0470401947948602,1.0262035088983228,1.0682999619568447,7.3909160286790315e-6,Especificidad demencia,OR,Estratificado: hombre
+Pandemia (mar-2020 a dic-2022),1.089762334889297,1.0071441965799957,1.1791578113403198,0.03260003845062366,Especificidad demencia,OR,Estratificado: hombre
+Tendencia previa (por año),1.0065594247832346,0.9843209201745065,1.029300358098999,0.5662530645033048,Mortalidad por demencia,IRR,Estratificado: hombre
+Cambio de nivel (oct-2019),0.9532076589906486,0.8743498650236131,1.0391776535973898,0.27671309626473956,Mortalidad por demencia,IRR,Estratificado: hombre
+Cambio de pendiente (por año),1.048849826871711,1.0232732572890142,1.0750656791747946,1.527598615098881e-4,Mortalidad por demencia,IRR,Estratificado: hombre
+Tendencia posterior (por año),1.0557296784199846,1.0429923346992958,1.0686225745063633,2.00573232646266e-18,Mortalidad por demencia,IRR,Estratificado: hombre
+Pandemia (mar-2020 a dic-2022),1.069263107064575,1.0107721753827756,1.131138766949552,0.019631934960829156,Mortalidad por demencia,IRR,Estratificado: hombre
+Tendencia previa (por año),0.9713690494286216,0.9422688735557164,1.0013679286967034,0.061218964071916876,Especificidad demencia,OR,Verificación: inicio en 2016
+Cambio de nivel (oct-2019),0.9260827358461513,0.8522888432652688,1.0062659395452882,0.06989931896416336,Especificidad demencia,OR,Verificación: inicio en 2016
+Cambio de pendiente (por año),1.0859466754410592,1.0493499256168193,1.123819760322845,2.427520981421768e-6,Especificidad demencia,OR,Verificación: inicio en 2016
+Tendencia posterior (por año),1.0548549898533535,1.0401125384876135,1.0698063992541416,1.0303933651884164e-13,Especificidad demencia,OR,Verificación: inicio en 2016
+Pandemia (mar-2020 a dic-2022),1.0513236239587556,0.9817235402257236,1.1258580618731402,0.15209213709326935,Especificidad demencia,OR,Verificación: inicio en 2016
+Tendencia previa (por año),1.1076660201478166,1.07557187122584,1.140717831149457,9.335047380253031e-12,Especificidad ACV (control),OR,Verificación: inicio en 2016
+Cambio de nivel (oct-2019),0.9903693066145497,0.9059268370896331,1.0826827546418518,0.831456338674781,Especificidad ACV (control),OR,Verificación: inicio en 2016
+Cambio de pendiente (por año),0.8969231907422432,0.86766443853690145,0.9271685854127957,1.2845252693847355e-10,Especificidad ACV (control),OR,Verificación: inicio en 2016
+Tendencia posterior (por año),0.9934913410677416,0.9773612124072696,1.0098876773977021,0.4342837490750577,Especificidad ACV (control),OR,Verificación: inicio en 2016
+Pandemia (mar-2020 a dic-2022),0.8839478617881096,0.8260436575281467,0.9459110486943562,3.5877592886807006e-4,Especificidad ACV (control),OR,Verificación: inicio en 2016
+Tendencia previa (por año),1.0391379027968288,1.0187785971078307,1.0599040695342579,1.430319518922235e-4,Mortalidad por demencia,IRR,Verificación: inicio en 2016
+Cambio de nivel (oct-2019),0.909600944400746,0.8511223791172571,0.9720974308216889,0.0051946319270291825,Mortalidad por demencia,IRR,Verificación: inicio en 2016
+Cambio de pendiente (por año),1.031487450945512,1.008691361638124,1.0547987242898353,0.006548603518379852,Mortalidad por demencia,IRR,Verificación: inicio en 2016
+Tendencia posterior (por año),1.0718577065367663,1.059837696669696,1.0840140397651006,1.710812271097889e-33,Mortalidad por demencia,IRR,Verificación: inicio en 2016
+Pandemia (mar-2020 a dic-2022),1.080045242739861,1.032199938754937,1.1301083080590582,8.655983214459894e-4,Mortalidad por demencia,IRR,Verificación: inicio en 2016
+Tendencia previa (por año),0.9342720393468033,0.9082493163024936,0.9610403529492184,2.3908021115943962e-6,Especificidad demencia,OR,Verificación: inicio en 2017
+Cambio de nivel (oct-2019),0.9659025112792411,0.8932005652590621,1.0445220229176055,0.3848732123430295,Especificidad demencia,OR,Verificación: inicio en 2017
+Cambio de pendiente (por año),1.1289576941579833,1.0934866769115823,1.1655793363649445,9.539579341663459e-14,Especificidad demencia,OR,Verificación: inicio en 2017
+Tendencia posterior (por año),1.0547536072572437,1.0399619128251472,1.0697556884558883,1.3829588437765966e-13,Especificidad demencia,OR,Verificación: inicio en 2017
+Pandemia (mar-2020 a dic-2022),1.0505053689425643,0.9812032348198229,1.124702295116056,0.1570585543904896,Especificidad demencia,OR,Verificación: inicio en 2017
+Tendencia previa (por año),1.1581578476328178,1.1179671266994937,1.1997934178918188,3.690161635614755e-16,Especificidad ACV (control),OR,Verificación: inicio en 2017
+Cambio de nivel (oct-2019),0.9409636690600504,0.8654094405146012,1.0231141296129798,0.15418340646159762,Especificidad ACV (control),OR,Verificación: inicio en 2017
+Cambio de pendiente (por año),0.8577634142646781,0.8250543871152125,0.8917691807246336,1.0366105066410557e-14,Especificidad ACV (control),OR,Verificación: inicio en 2017
+Tendencia posterior (por año),0.9934254296429568,0.9766665307401412,1.0104718992606425,0.44731527546359656,Especificidad ACV (control),OR,Verificación: inicio en 2017
+Pandemia (mar-2020 a dic-2022),0.8840775422037365,0.8254997039004873,0.9468120908293134,4.2739053494164495e-4,Especificidad ACV (control),OR,Verificación: inicio en 2017
+Tendencia previa (por año),1.0462581364963401,1.0174425459700138,1.0758898303600688,0.001505740962244736,Mortalidad por demencia,IRR,Verificación: inicio en 2017
+Cambio de nivel (oct-2019),0.8992095123250099,0.8399847445295894,0.9626100382437351,0.0022413035115513235,Mortalidad por demencia,IRR,Verificación: inicio en 2017
+Cambio de pendiente (por año),1.0246620079421973,0.9950965507363895,1.0551058887131775,0.10290353305317708,Mortalidad por demencia,IRR,Verificación: inicio en 2017
+Tendencia posterior (por año),1.0720609629682014,1.0595742659226315,1.084694811193375,2.5510083833390076e-31,Mortalidad por demencia,IRR,Verificación: inicio en 2017
+Pandemia (mar-2020 a dic-2022),1.0808266975878789,1.0327700015087637,1.1311195605140814,8.094192228782604e-4,Mortalidad por demencia,IRR,Verificación: inicio en 2017

@@ -1,0 +1,74 @@
+FUENTES DE LOS DATOS ORIGINALES (no incluidos en el paquete por su tamaño)
+Proyecto: ¿Cambió la garantía explícita cómo Chile diagnostica la demencia? Chile, 2013–2025
+Fecha de descarga de todas las bases: 11-10-2026
+
+Para re-ejecutar los scripts 02 a 04 (limpieza), guardar los archivos originales
+en 03_datos/brutos/ con la estructura de carpetas y los nombres de abajo
+("nombre que espera el script"). Los scripts 05 a 10 no los necesitan: usan
+las bases analíticas que ya están en 03_datos/.
+
+Los nombres son los registrados en los scripts y en los controles de calidad de
+la etapa 1. Varios archivos se renombraron después de descargarlos; los nombres
+exactos con que se publican en cada sitio web no quedaron registrados en los
+archivos del proyecto (ver "Pendientes" en README.md).
+
+-------------------------------------------------------------------------------
+1. DEFUNCIONES (microdatos, todas las causas y edades), 2013–2025
+-------------------------------------------------------------------------------
+Fuente : Departamento de Estadísticas e Información de Salud (DEIS), MINSAL,
+         datos abiertos
+URL    : https://deis.minsal.cl/#datosabiertos
+Formato: un Excel por año, datos en la primera hoja, 27 columnas idénticas.
+Carpeta: 03_datos/brutos/defunciones/
+Nombre que espera el script (03_defunciones.R): DEIS_def_AAAA.xlsx
+  DEIS_def_2013.xlsx ... DEIS_def_2025.xlsx  (13 archivos)
+Nombre del archivo al inspeccionarlo en la etapa 1 (01_inspeccionar_bases.R):
+  2013–2016: DEIS_def_2013.xlsx, DEIS_def_2014.xlsx, DEIS_def_2015.xlsx, DEIS_def_2016.xlsx
+  2017–2019: DEIS_2017.xlsx, DEIS_2018.xlsx, DEIS_2019.xlsx
+  2020–2023: DEFUNCIONES_DEIS_2020.xlsx, DEFUNCIONES_DEIS_2021.xlsx,
+             DEFUNCIONES_DEIS_2022.xlsx, DEFUNCIONES_DEIS_2023.xlsx
+  2024     : DEIS_def_2024.xlsx
+  2025     : DEFUNCIONES_DEIS_2025_1.xlsx
+Registros por año: 2013 = 99.770; 2014 = 101.960; 2015 = 103.327;
+  2016 = 104.026; 2017 = 106.388; 2018 = 106.796; 2019 = 109.658;
+  2020 = 126.169; 2021 = 137.629; 2022 = 136.972; 2023 = 122.218;
+  2024 = 126.928; 2025 = 126.466 (total 1.508.307). 2024–2025: preliminares.
+
+-------------------------------------------------------------------------------
+2. EGRESOS HOSPITALARIOS, 2013–2025
+-------------------------------------------------------------------------------
+Fuente : DEIS, MINSAL, datos abiertos
+URL    : https://deis.minsal.cl/#datosabiertos
+Formato: un ZIP por año con un CSV (separador ";") y el diccionario oficial
+         "Diccionario BD egresos hospitalario.xlsx" (idéntico en todos los ZIP).
+Carpeta: 03_datos/brutos/egresos/
+Nombre que espera el script (04_egresos.R): EGRESOS_AAAA.zip
+  EGRESOS_2013.zip ... EGRESOS_2025.zip  (13 archivos)
+Registros por año: 2013 = 1.676.936; 2014 = 1.660.151; 2015 = 1.671.054;
+  2016 = 1.637.265; 2017 = 1.637.150; 2018 = 1.669.602; 2019 = 1.667.180;
+  2020 = 1.330.477; 2021 = 1.467.062; 2022 = 1.597.118; 2023 = 1.612.267;
+  2024 = 1.667.349; 2025 = 1.705.514.
+
+-------------------------------------------------------------------------------
+3. POBLACIÓN (INE)
+-------------------------------------------------------------------------------
+Fuente : Instituto Nacional de Estadísticas. Estimaciones y proyecciones de
+         población de Chile 1992–2070, base 2024 (publicadas el 28-01-2026),
+         total país, por sexo y edad simple, hoja "Población al 30 de junio".
+URL    : https://www.ine.gob.cl/estadisticas-por-tema/demografia-y-poblacion
+Carpeta: 03_datos/brutos/ine/
+Nombre que espera el script (02_poblacion_ges.R):
+  ine_proyecciones_base2024_1992_2070.xlsx
+Control de coherencia (no es denominador): Censo 2024, población censada por
+  sexo y grupo quinquenal -> censo2024_poblacion_sexo_edad_quinquenal.xlsx
+
+-------------------------------------------------------------------------------
+4. CASOS GES N°85 (Superintendencia de Salud)
+-------------------------------------------------------------------------------
+Fuente : Superintendencia de Salud. Estadística trimestral de casos GES (AUGE)
+         de FONASA y sistema Isapre a diciembre 2025 (jul-2005 a dic-2025;
+         hojas "Año 2019" ... "Año 2025").
+URL    : https://www.superdesalud.gob.cl/biblioteca-digital/estadistica-trimestral-de-casos-ges-auge-de-fonasa-y-sistema-isapre-a-diciembre-2025/
+Carpeta: 03_datos/brutos/ges/
+Nombre que espera el script (02_poblacion_ges.R):
+  supersalud_casos_ges_trimestral_dic2025.xlsx

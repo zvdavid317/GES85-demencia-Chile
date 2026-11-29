@@ -1,0 +1,31 @@
+termino,est,li,ls,p,resultado,medida,analisis
+Tendencia previa (por año),0.9824401934726262,0.9570367048277715,1.0085179898342842,0.18503193424292252,Control: diabetes especificada,OR,A5 diabetes
+Cambio de nivel,1.093647140631583,0.9431882402520522,1.268107486043304,0.2358395816400168,Control: diabetes especificada,OR,A5 diabetes
+Cambio de pendiente (por año),1.0368781576014574,1.0025953141901838,1.0723332719536849,0.03476404898690164,Control: diabetes especificada,OR,A5 diabetes
+Tendencia posterior (por año),1.018670777761516,0.9961402029639824,1.0417109462881218,0.10499659635701097,Control: diabetes especificada,OR,A5 diabetes
+Pandemia,1.0424255568164102,0.9614943585443645,1.130168920750733,0.313602175807944,Control: diabetes especificada,OR,A5 diabetes
+Tendencia previa (por año),0.9969166229593327,0.9599738908759553,1.0352810243888826,0.8726518780536192,Contraste demencia / diabetes especificada,Razón de OR,A5 diabetes
+Cambio de nivel,0.8289410122653529,0.7000623143046567,0.981545767819282,0.02955145397729311,Contraste demencia / diabetes especificada,Razón de OR,A5 diabetes
+Cambio de pendiente (por año),1.038981788994467,0.9929185667982531,1.0871819643206238,0.09836321875181807,Contraste demencia / diabetes especificada,Razón de OR,A5 diabetes
+Tendencia posterior (por año),1.0357782164006102,1.0074482555629112,1.0649048302441917,0.012974869847590064,Contraste demencia / diabetes especificada,Razón de OR,A5 diabetes
+Pandemia,1.0092634161563463,0.9064032889782729,1.1237962787401081,0.866480022160065,Contraste demencia / diabetes especificada,Razón de OR,A5 diabetes
+Tendencia previa (por año),1.006954769006622,0.9594078089586838,1.0568580924160949,0.7788330460999098,Control: diabetes especificada,OR,A5 diabetes + escalón ene-2018
+Cambio de nivel,1.110973234005625,0.9714507569244705,1.2705343198089454,0.12430012950125692,Control: diabetes especificada,OR,A5 diabetes + escalón ene-2018
+Cambio de pendiente (por año),1.0118542007152505,0.9607472073571027,1.065679833014119,0.655846555082166,Control: diabetes especificada,OR,A5 diabetes + escalón ene-2018
+Tendencia posterior (por año),1.0188914129496054,0.9964131025609391,1.0418768166679664,0.10011567628071207,Control: diabetes especificada,OR,A5 diabetes + escalón ene-2018
+Pandemia,1.043023360101096,0.9623703406801568,1.1304356376441393,0.3049488105221625,Control: diabetes especificada,OR,A5 diabetes + escalón ene-2018
+Tendencia previa (por año),0.9726464286770606,0.9166961994721081,1.0320115603872155,0.35885361225828954,Contraste demencia / diabetes especificada,Razón de OR,A5 diabetes + escalón ene-2018
+Cambio de nivel,0.8160133296261605,0.6939868274817321,0.9594962436734447,0.01388151100486901,Contraste demencia / diabetes especificada,Razón de OR,A5 diabetes + escalón ene-2018
+Cambio de pendiente (por año),1.0646766326780346,0.9989941045910736,1.1346776992589345,0.05372802376608548,Contraste demencia / diabetes especificada,Razón de OR,A5 diabetes + escalón ene-2018
+Tendencia posterior (por año),1.0355539244702092,1.0071355018194785,1.0647742320157692,0.013862059866125025,Contraste demencia / diabetes especificada,Razón de OR,A5 diabetes + escalón ene-2018
+Pandemia,1.0086849622036835,0.9053975541701138,1.1237553583943967,0.8753284588293294,Contraste demencia / diabetes especificada,Razón de OR,A5 diabetes + escalón ene-2018
+Tendencia previa (por año),1.0072979202856913,0.9885632719826365,1.0263876162189656,0.44777359848827814,Control: causas bien definidas,OR,A5 causas bien definidas
+Cambio de nivel,1.072240881275728,0.8793104770518941,1.3075023413045246,0.490709320073219,Control: causas bien definidas,OR,A5 causas bien definidas
+Cambio de pendiente (por año),0.9311180740208166,0.8936681327889933,0.9701373876480615,6.555937857128589e-4,Control: causas bien definidas,OR,A5 causas bien definidas
+Tendencia posterior (por año),0.937913299501587,0.9043016877900428,0.9727742071694492,5.764011532641929e-4,Control: causas bien definidas,OR,A5 causas bien definidas
+Pandemia,1.118119956542614,0.9797388607559226,1.2760463908252706,0.09765411826339937,Control: causas bien definidas,OR,A5 causas bien definidas
+Tendencia previa (por año),0.9723150819604821,0.9570367427125455,0.9878373278838443,5.120287730455286e-4,Contraste demencia / causas bien definidas,Razón de OR,A5 causas bien definidas
+Cambio de nivel,0.8454900234885703,0.6867253029790958,1.040959721037778,0.11371903437272318,Contraste demencia / causas bien definidas,Razón de OR,A5 causas bien definidas
+Cambio de pendiente (por año),1.156993461138714,1.108551408971155,1.207552359127959,2.3484016212818625e-11,Contraste demencia / causas bien definidas,Razón de OR,A5 causas bien definidas
+Tendencia posterior (por año),1.1249621919948307,1.080410352164096,1.171351173082429,1.1205455563565223e-8,Contraste demencia / causas bien definidas,Razón de OR,A5 causas bien definidas
+Pandemia,0.9409383782501528,0.8114929125214659,1.0910323651663534,0.42012388795560074,Contraste demencia / causas bien definidas,Razón de OR,A5 causas bien definidas

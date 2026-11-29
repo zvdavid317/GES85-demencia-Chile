@@ -1,0 +1,13 @@
+analisis,especificidad_demencia_OR,demencia_vs_ACV_razon_OR,mortalidad_demencia_IRR
+Modelo principal (ene-2014 a dic-2025),"1,08 (1,05–1,11)","1,17 (1,13–1,22)","1,06 (1,04–1,09)"
+Sin 2024–2025 (preliminares),"1,09 (1,06–1,13)","1,21 (1,16–1,26)","1,08 (1,05–1,11)"
+Sin 2020–2021 (pandemia),"1,08 (1,04–1,11)","1,15 (1,09–1,20)","1,05 (1,03–1,08)"
+"Desde 2013, con escalón en ene-2014","1,08 (1,05–1,11)",—,"1,06 (1,04–1,09)"
+R54 incluido,"1,04 (1,02–1,07)",—,"1,08 (1,05–1,10)"
+Tendencia previa desde ene-2016,"1,09 (1,05–1,12)",—,"1,03 (1,01–1,05)"
+Tendencia previa desde ene-2017,"1,13 (1,09–1,17)",—,"1,025 (0,995–1,055)"
+Driscoll–Kraay con rezago de 12 meses,"1,08 (1,04–1,11)",—,"1,06 (1,04–1,09)"
+Errores estándar sin corrección,"1,08 (1,05–1,10)",—,—
+Mujeres,"1,08 (1,04–1,11)",—,"1,07 (1,04–1,10)"
+Hombres,"1,08 (1,04–1,12)",—,"1,05 (1,02–1,08)"
+Proporción de Alzheimer (secundario),"1,07 (1,04–1,10)",—,—

@@ -1,0 +1,65 @@
+ARCHIVO: DEIS_2017.xlsx
+Filas: 106.388 | Columnas: 27
+
+== AÑO | numérico (leído como texto) | faltantes: 0 (0.00%) | distintos: 1
+   valores: 2017=106388
+== FECHA_DEF | numérico (leído como texto) | faltantes: 0 (0.00%) | distintos: 365
+   ejemplos: 43091 | 43050 | 43070 | 43009 | 42745 | 43076 | 42959 | 43038 | 42875 | 43063 | 42843 | 42838
+   rango: 42736 a 43100
+== SEXO_NOMBRE | texto | faltantes: 0 (0.00%) | distintos: 3
+   valores: Hombre=55773; Mujer=50593; Indeterminado=22
+== EDAD_TIPO | numérico (leído como texto) | faltantes: 1 (0.00%) | distintos: 4
+   valores: 1=104830; 4=641; 3=571; 2=345
+== EDAD_CANT | numérico (leído como texto) | faltantes: 1 (0.00%) | distintos: 112
+   ejemplos: 24 | 21 | 19 | 17 | 22 | 20 | 47 | 15 | 18 | 16 | 4 | 23
+   rango: 1 a 113
+== COD_COMUNA | numérico (leído como texto) | faltantes: 0 (0.00%) | distintos: 339
+   ejemplos: 13101 | 6305 | 13301 | 13102 | 13119 | 13125 | 13122 | 8108 | 13129 | 13116 | 12101 | 13401
+   rango: 1101 a 16305
+== COMUNA | texto | faltantes: 0 (0.00%) | distintos: 339
+   ejemplos: Santiago | Nancagua | Colina | Cerrillos | Maipú | Quilicura | Peñalolén | San Pedro de la Paz | San Joaquín | Lo Espejo | Punta Arenas | San Bernardo
+== NOMBRE_REGION | texto | faltantes: 0 (0.00%) | distintos: 16
+   valores: Metropolitana de Santiago=40384; De Valparaíso=12582; Del Bíobío=9833; Del Maule=6663; De La Araucanía=6653; Del Libertador B. O'Higgins=5440; De Los Lagos=5426; De Coquimbo=4397; De Ñuble=3308; De Antofagasta=3104; De Los Ríos=2689; De Atacama=1548; De Tarapacá=1384; De Arica y Parinacota=1365; De Magallanes y de La Antártica Chilena=1087; De Aisén del Gral. C. Ibáñez del Campo=525
+== DIAG1 | texto | faltantes: 106.388 (100.00%) | distintos: 0
+   valores: 
+== CAPITULO_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 18
+   valores: I00-I99=28589; C00-D48=27504; J00-J99=10861; K00-K93=7824; S00-T98=7578; E00-E90=5916; G00-G99=3978; N00-N99=3715; R00-R99=2678; A00-B99=2300; F00-F99=1929; Q00-Q99=856; P00-P96=731; L00-L99=663; M00-M99=657; D50-D89=547; O00-O99=58; H60-H95=4
+== GLOSA_CAPITULO_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 18
+   valores: Enfermedades del sistema circulatorio=28589; Tumores [Neoplasias]=27504; Enfermedades del sistema respiratorio=10861; Enfermedades del sistema digestivo=7824; Traumatismos, envenenamientos y algunas otras consecuencias de causas externas=7578; Enfermedades endocrinas, nutricionales y metabólicas=5916; Enfermedades del sistema nervioso central=3978; Enfermedades del sistema genitourinario=3715; Síntomas, signos y hallazgos anormales clínicos y de laboratorio, no clasificados en otra parte=2678; Ciertas enfermedades infecciosas y parasitarias=2300; Trastornos mentales y del comportamiento=1929; Malformaciones congénitas, deformidades y anomalías cromosómicas=856; Ciertas afecciones originadas en el período perinatal=731; Enfermedades de la piel y del tejido subcutáneo=663; Enfermedades del sistema osteomuscular y del tejido conjuntivo=657; Enfermedades de la sangre y de los órganos hematopoyéticos, y ciertos trastornos que afectan el mecanismo de la inmunidad=547; Embarazo, parto y puerperio=58; Enfermedades del oído y de la apófisis mastoides=4
+== CODIGO_GRUPO_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 172
+   ejemplos: S20-S29 | T00-T07 | S00-S09 | T66-T78 | T08-T14 | T20-T32 | S30-S39 | T51-T65 | S10-S19 | T36-T50 | T80-T88 | T15-T19
+== GLOSA_GRUPO_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 172
+   ejemplos: Traumatismos del tórax | Traumatismos que afectan múltiples regiones del cuerpo | Traumatismos de la cabeza | Otros efectos y los no especificados de causas externas | Traumatismos de parte no especificada del tronco, miembro o región del cuerpo | Quemaduras y corrosiones | Traumatismos del abdomen, de la región lumbosacra, de la columna lumbar y de la pelvis | Efectos tóxicos de sustancias de procedencia principalmente no medicinal | Traumatismos del cuello | Envenenamiento por drogas, medicamentos y sustancias biológicas | Complicaciones de la atención médica y quirúrgica, no clasificadas en otra parte | Efectos de cuerpos extraños que penetran por orificios naturales
+== CODIGO_CATEGORIA_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 727
+   ejemplos: S29 | T02 | T06 | S06 | T71 | T07 | T14 | T29 | T75 | S31 | T01 | T54
+   >> parece CIE-10: con punto 0.0% | largo 3:106388 | con X final 0.0% | ej. demencia/ACV: F01 F03 G30 G31 I60 I61 I62 I63 I64
+== GLOSA_CATEGORIA_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 726
+   ejemplos: Otros traumatismos y los no especificados del tórax | Fracturas que afectan múltiples regiones del cuerpo | Otros traumatismos que afectan múltiples regiones del cuerpo, no clasificados en otra parte | Traumatismo intracraneal | Asfixia | Traumatismos múltiples, no especificados | Traumatismo de regiones no especificadas del cuerpo | Quemaduras y corrosiones de múltiples regiones del cuerpo | Efectos de otras causas externas | Herida del abdomen, de la región lumbosacra y de la pelvis | Heridas que afectan múltiples regiones del cuerpo | Efecto tóxico de sustancias corrosivas
+== CODIGO_SUBCATEGORIA_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 1.793
+   ejemplos: S299 | T029 | T065 | S062 | T71X | S069 | T068 | T07X | T143 | T293 | T754 | S318
+   >> parece CIE-10: con punto 0.0% | largo 4:106388 | con X final 18.7% | ej. demencia/ACV: F011 F013 F019 F03X G309 G310 G312 G318 G319 I600 I602 I603 I604 I606 I607 I608 I609 I611 I612 I613 I614 I615 I618 I619 I620
+== GLOSA_SUBCATEGORIA_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 1.792
+   ejemplos: TRAUMATISMO DEL TORAX NO ESPECIFICADO | FRACTURAS MÚLTIPLES NO ESPECIFICADAS | TRAUMATISMOS DE ÓRGANOS INTRATORACICOS CON ÓRGANOS INTRAABDOMINALES Y PELVICOS | TRAUMATISMO CEREBRAL DIFUSO | ASFIXIA | TRAUMATISMO INTRACRANEAL NO ESPECIFICADO | OTROS TRAUMATISMOS ESPECIFICADOS QUE AFECTAN MULTIPLES REGIONES DEL CUERPO | TRAUMATISMOS MULTIPLES NO ESPECIFICADOS | LUXACION ESGUINCE Y TORCEDURA DE REGION NO ESPECIFICADA DEL CUERPO | QUEMADURAS MULTIPLES CON MENCION AL MENOS DE UNA QUEMADURA DE TERCER GRADO | EFECTOS DE LA CORRIENTE ELECTRICA | HERIDAS DE OTRAS PARTES Y DE LAS NO ESPECIFICADAS DEL ABDOMEN
+== DIAG2 | texto | faltantes: 98.810 (92.88%) | distintos: 380
+   ejemplos: X954 | V746 | X959 | X709 | V041 | V595 | W349 | V494 | V040 | X090 | W874 | W876
+   >> parece CIE-10: con punto 0.0% | largo 4:7578 | con X final 0.2% | ej. demencia/ACV: 
+== CAPITULO_DIAG2 | texto | faltantes: 98.810 (92.88%) | distintos: 1
+   valores: V01-Y98=7578
+== GLOSA_CAPITULO_DIAG2 | texto | faltantes: 98.810 (92.88%) | distintos: 1
+   valores: Causas externas de morbilidad y de mortalidad=7578
+== CODIGO_GRUPO_DIAG2 | texto | faltantes: 98.810 (92.88%) | distintos: 29
+   ejemplos: X85-Y09 | V70-V79 | X60-X84 | V01-V09 | V50-V59 | W20-W49 | V40-V49 | X00-X09 | W85-W99 | W00-W19 | V80-V89 | W65-W74
+== GLOSA_GRUPO_DIAG2 | texto | faltantes: 98.810 (92.88%) | distintos: 29
+   ejemplos: Agresiones | Ocupante de autobús   lesionado en accidente de transporte | Lesiones autoinfligidas intencionalmente | Peatón lesionado en accidente de transporte | Ocupante de camioneta o furgoneta  lesionado en accidente de transporte | Exposición a fuerzas mecánicas inanimadas | Ocupante de automovil  lesionado en accidente de transporte | Exposición al humo, fuego y llamas | Exposición a la corriente eléctrica, radiación y temperatura, y presión del aire ambientales extremas | Caídas | Otros accidentes de transporte terrestre | Ahogamiento y sumersión accidentales
+== CODIGO_CATEGORIA_DIAG2 | texto | faltantes: 98.810 (92.88%) | distintos: 147
+   ejemplos: X95 | V74 | X70 | V04 | V59 | W34 | V49 | X09 | W87 | X99 | W17 | V89
+   >> parece CIE-10: con punto 0.0% | largo 3:7578 | con X final 0.0% | ej. demencia/ACV: 
+== GLOSA_CATEGORIA_DIAG2 | texto | faltantes: 98.810 (92.88%) | distintos: 147
+   ejemplos: Agresión con disparo de otras armas de fuego, y las no especificadas | Ocupante de autobús lesionado por colisión con vehículo de transporte pesado o autobús | Lesión autoinfligida intencionalmente por ahorcamiento, estrangulamiento o sofocación | Peatón lesionado por colisión con vehículo de transporte pesado o autobús | Ocupante de camioneta o furgoneta lesionado en otros accidentes de transporte, y en los no especificados | Disparo de otras armas de fuego, y las no especificadas | Ocupante de automóvil lesionado en otros accidentes de transporte, y en los no especificados | Exposición a humos, fuegos o llamas no especificados | Exposición a corriente eléctrica no especificada | Agresión con objeto cortante | Otras caídas de un nivel a otro | Accidente de vehículo de motor o sin motor, tipo de vehículo no especificado
+== CODIGO_SUBCATEGORIA_DIAG2 | texto | faltantes: 98.810 (92.88%) | distintos: 380
+   ejemplos: X954 | V746 | X959 | X709 | V041 | V595 | W349 | V494 | V040 | X090 | W874 | W876
+   >> parece CIE-10: con punto 0.0% | largo 4:7578 | con X final 0.2% | ej. demencia/ACV: 
+== GLOSA_SUBCATEGORIA_DIAG2 | texto | faltantes: 98.810 (92.88%) | distintos: 378
+   ejemplos: AGRESIÓN CON DISPARO DE OTRAS ARMAS DE FUEGO Y DE LAS NO ESPECIFICADAS OCURRIDA EN UNA CALLE O CARRETERA | PASAJERO(A) DE AUTOBÚS LESIONADO(A) POR COLISIÓN CON VEHÍCULO DE TRANSPORTE PESADO O CON AUTOBÚS EN ACCIDENTE DE TRÁNSITO | AGRESIÓN CON DISPARO DE OTRAS ARMAS DE FUEGO Y DE LAS NO ESPECIFICADAS OCURRIDA EN UN LUGAR NO ESPECIFICADO | LESIÓN AUTOINFLIGIDA INTENCIONALMENTE POR AHORCAMIENTO ESTRANGULAMIENTO O SOFOCACIÓN EN UN LUGAR NO ESPECIFICADO | PEATÓN(A) LESIONADO(A) POR COLISIÓN CON VEHÍCULO DE TRANSPORTE PESADO O AUTOBÚS EN ACCIDENTE DE TRÁNSITO | PASAJERO(A) DE CAMIONETA O FURGONETA LESIONADO(A) POR COLISIÓN CON OTROS VEHÍCULOS DE MOTOR Y CON LOS NO ESPECIFICADOS EN ACCIDENTE DE TRÁNSITO | DISPARO DE OTRAS ARMAS DE FUEGO Y DE LAS NO ESPECIFICADAS OCURRIDO EN UN LUGAR NO ESPECIFICADO | CONDUCTOR(A) DE AUTOMÓVIL LESIONADO(A) POR COLISIÓN CON OTROS VEHÍCULOS DE MOTOR Y CON LOS NO ESPECIFICADOS EN ACCIDENTE DE TRÁNSITO | PEATÓN(A) LESIONADO(A) POR COLISIÓN CON VEHÍCULO DE TRANSPORTE PESADO O AUTOBÚS EN ACCIDENTE NO DE TRÁNSITO | EXPOSICIÓN A HUMOS FUEGOS O LLAMAS NO ESPECIFICADOS (OCURRIDA) EN UNA VIVIENDA | EXPOSICIÓN A CORRIENTE ELÉCTRICA NO ESPECIFICADA OCURRIDA EN UNA CALLE O CARRETERA | EXPOSICIÓN A CORRIENTE ELÉCTRICA NO ESPECIFICADA OCURRIDA EN UN ÁREA INDUSTRIAL O DE LA CONSTRUCCIÓN
+== LUGAR_DEFUNCION | texto | faltantes: 0 (0.00%) | distintos: 3
+   valores: Casa habitación=49720; Hospital o Clínica=46493; Otro=10175

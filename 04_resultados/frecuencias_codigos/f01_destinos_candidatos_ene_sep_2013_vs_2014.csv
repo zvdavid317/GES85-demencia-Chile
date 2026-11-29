@@ -1,0 +1,29 @@
+causa4,n_2013,n_2014,esperado_2014,exceso_2014,z,descripcion
+I694,1645,1434,1687.9,-253.9,-6.2,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I694"
+F012,123,6,126.2,-120.2,-10.7,Demencia vascular subcortical
+I64X,1934,1897,1984.4,-87.4,-2,ACV no especificado como hemorrágico o isquémico
+F019,167,85,171.4,-86.4,-6.6,"Demencia vascular, no especificada"
+G309,1330,1289,1364.7,-75.7,-2,"EA, no especificada"
+I119,437,381,448.4,-67.4,-3.2,Enfermedad cardíaca hipertensiva sin insuficiencia cardíaca
+I678,779,787,799.3,-12.3,-0.4,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I678"
+F013,21,10,21.5,-11.5,-2.5,"Demencia vascular mixta, cortical y subcortical"
+F011,7,1,7.2,-6.2,-2.3,Demencia vascular por infartos múltiples
+I671,9,3,9.2,-6.2,-2,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I671"
+I693,23,20,23.6,-3.6,-0.7,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I693"
+G319,12,9,12.3,-3.3,-0.9,"Degeneración del sistema nervioso, no especificada"
+I692,4,2,4.1,-2.1,-1,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I692"
+F03X,1105,1132,1133.8,-1.8,-0.1,"Demencia, no especificada"
+I670,1,0,1,-1,-1,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I670"
+G318,10,10,10.3,-0.3,-0.1,Otras enf. degenerativas especificadas del SN (incl. Lewy)
+I691,7,7,7.2,-0.2,-0.1,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I691"
+I690,3,3,3.1,-0.1,-0.1,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I690"
+I672,2,3,2.1,0.9,0.6,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I672"
+I677,0,1,0,1,1,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I677"
+F069,0,3,0,3,3,"Otros trastornos mentales por lesión o disfunción cerebral (categoría F06), subcategoría F069"
+I698,50,55,51.3,3.7,0.5,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I698"
+F010,3,8,3.1,4.9,2.8,Demencia vascular de comienzo agudo
+R54X,349,366,358.1,7.9,0.4,Senilidad
+I679,76,87,78,9,1,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I679"
+I639,201,234,206.2,27.8,1.9,"Infarto cerebral, no especificado"
+I10X,1258,1582,1290.8,291.2,8.1,Hipertensión esencial (primaria)
+I110,990,1427,1015.8,411.2,12.9,Enfermedad cardíaca hipertensiva con insuficiencia cardíaca

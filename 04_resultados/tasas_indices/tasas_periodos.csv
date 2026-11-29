@@ -1,0 +1,181 @@
+indicador,periodo,sexo,muertes,anios_persona,tasa_cruda,tasa_aj,li,ls
+"Demencia, total",0. 2013 (codificación previa),ambos,3622,7192656.065325869,50.357,39.753,38.458,41.084
+"Demencia, total",1. Pre-GES (ene-2014 a sep-2019),ambos,21002,44708713.02011964,46.975,34.065,33.599,34.536
+"Demencia, total",2. GES hasta fin de la pandemia (oct-2019 a dic-2022),ambos,16568,27896546.73688255,59.391,39.595,38.986,40.214
+"Demencia, total","3. GES pospandemia, definitivo (2023)",ambos,5984,8960527.871178987,66.782,43.715,42.599,44.859
+"Demencia, total","4. GES pospandemia, preliminar (2024-2025)",ambos,13929,18514796.082782574,75.232,47.325,46.53,48.133
+"Demencia, total",9. Post-GES total (oct-2019 a dic-2025),ambos,36481,55371870.6908441,65.884,42.941,42.495,43.392
+"Demencia, total",0. 2013 (codificación previa),mujer,2432,3798687.62481693,64.022,41.116,39.465,42.833
+"Demencia, total",1. Pre-GES (ene-2014 a sep-2019),mujer,13814,23567841.26417687,58.614,34.949,34.351,35.558
+"Demencia, total",2. GES hasta fin de la pandemia (oct-2019 a dic-2022),mujer,11045,14686887.279547753,75.203,41.603,40.808,42.415
+"Demencia, total","3. GES pospandemia, definitivo (2023)",mujer,4036,4715439.511081947,85.591,46.791,45.319,48.315
+"Demencia, total","4. GES pospandemia, preliminar (2024-2025)",mujer,9364,9736529.841181763,96.174,50.856,49.802,51.934
+"Demencia, total",9. Post-GES total (oct-2019 a dic-2025),mujer,24445,29138856.631811462,83.891,45.625,45.038,46.22
+"Demencia, total",0. 2013 (codificación previa),hombre,1190,3393968.4405089403,35.062,36.319,34.283,38.446
+"Demencia, total",1. Pre-GES (ene-2014 a sep-2019),hombre,7188,21140871.755942766,34,31.923,31.188,32.671
+"Demencia, total",2. GES hasta fin de la pandemia (oct-2019 a dic-2022),hombre,5523,13209659.457334794,41.81,35.59,34.655,36.545
+"Demencia, total","3. GES pospandemia, definitivo (2023)",hombre,1948,4245088.360097039,45.888,37.841,36.176,39.571
+"Demencia, total","4. GES pospandemia, preliminar (2024-2025)",hombre,4565,8778266.241600811,52.003,40.888,39.708,42.1
+"Demencia, total",9. Post-GES total (oct-2019 a dic-2025),hombre,12036,26233014.059032645,45.881,37.811,37.137,38.495
+Demencia especificada,0. 2013 (codificación previa),ambos,2151,7192656.065325869,29.906,23.889,22.881,24.934
+Demencia especificada,1. Pre-GES (ene-2014 a sep-2019),ambos,11983,44708713.02011964,26.802,19.717,19.36,20.08
+Demencia especificada,2. GES hasta fin de la pandemia (oct-2019 a dic-2022),ambos,9373,27896546.73688255,33.599,22.751,22.285,23.225
+Demencia especificada,"3. GES pospandemia, definitivo (2023)",ambos,3540,8960527.871178987,39.507,26.184,25.316,27.08
+Demencia especificada,"4. GES pospandemia, preliminar (2024-2025)",ambos,8311,18514796.082782574,44.888,28.488,27.87,29.12
+Demencia especificada,9. Post-GES total (oct-2019 a dic-2025),ambos,21224,55371870.6908441,38.33,25.295,24.951,25.644
+Demencia especificada,0. 2013 (codificación previa),mujer,1444,3798687.62481693,38.013,25.03,23.727,26.399
+Demencia especificada,1. Pre-GES (ene-2014 a sep-2019),mujer,7927,23567841.26417687,33.635,20.493,20.03,20.967
+Demencia especificada,2. GES hasta fin de la pandemia (oct-2019 a dic-2022),mujer,6257,14686887.279547753,42.603,24.158,23.545,24.789
+Demencia especificada,"3. GES pospandemia, definitivo (2023)",mujer,2417,4715439.511081947,51.257,28.655,27.492,29.871
+Demencia especificada,"4. GES pospandemia, preliminar (2024-2025)",mujer,5660,9736529.841181763,58.132,31.143,30.314,31.997
+Demencia especificada,9. Post-GES total (oct-2019 a dic-2025),mujer,14334,29138856.631811462,49.192,27.289,26.831,27.755
+Demencia especificada,0. 2013 (codificación previa),hombre,707,3393968.4405089403,20.831,21.552,19.991,23.205
+Demencia especificada,1. Pre-GES (ene-2014 a sep-2019),hombre,4056,21140871.755942766,19.186,18.088,17.535,18.655
+Demencia especificada,2. GES hasta fin de la pandemia (oct-2019 a dic-2022),hombre,3116,13209659.457334794,23.589,20.167,19.464,20.892
+Demencia especificada,"3. GES pospandemia, definitivo (2023)",hombre,1123,4245088.360097039,26.454,21.875,20.612,23.203
+Demencia especificada,"4. GES pospandemia, preliminar (2024-2025)",hombre,2651,8778266.241600811,30.2,23.834,22.933,24.766
+Demencia especificada,9. Post-GES total (oct-2019 a dic-2025),hombre,6890,26233014.059032645,26.265,21.729,21.218,22.251
+Alzheimer (G30),0. 2013 (codificación previa),ambos,1756,7192656.065325869,24.414,19.595,18.682,20.547
+Alzheimer (G30),1. Pre-GES (ene-2014 a sep-2019),ambos,10841,44708713.02011964,24.248,17.78,17.442,18.124
+Alzheimer (G30),2. GES hasta fin de la pandemia (oct-2019 a dic-2022),ambos,8444,27896546.73688255,30.269,20.353,19.915,20.801
+Alzheimer (G30),"3. GES pospandemia, definitivo (2023)",ambos,3120,8960527.871178987,34.819,22.818,22.013,23.65
+Alzheimer (G30),"4. GES pospandemia, preliminar (2024-2025)",ambos,7270,18514796.082782574,39.266,24.658,24.087,25.243
+Alzheimer (G30),9. Post-GES total (oct-2019 a dic-2025),ambos,18834,55371870.6908441,34.014,22.245,21.924,22.571
+Alzheimer (G30),0. 2013 (codificación previa),mujer,1178,3798687.62481693,31.011,20.566,19.382,21.816
+Alzheimer (G30),1. Pre-GES (ene-2014 a sep-2019),mujer,7311,23567841.26417687,31.021,18.845,18.402,19.299
+Alzheimer (G30),2. GES hasta fin de la pandemia (oct-2019 a dic-2022),mujer,5753,14686887.279547753,39.171,22.081,21.497,22.681
+Alzheimer (G30),"3. GES pospandemia, definitivo (2023)",mujer,2196,4715439.511081947,46.57,25.8,24.703,26.949
+Alzheimer (G30),"4. GES pospandemia, preliminar (2024-2025)",mujer,5111,9736529.841181763,52.493,27.842,27.063,28.645
+Alzheimer (G30),9. Post-GES total (oct-2019 a dic-2025),mujer,13060,29138856.631811462,44.82,24.662,24.229,25.104
+Alzheimer (G30),0. 2013 (codificación previa),hombre,578,3393968.4405089403,17.03,17.61,16.202,19.109
+Alzheimer (G30),1. Pre-GES (ene-2014 a sep-2019),hombre,3530,21140871.755942766,16.698,15.738,15.223,16.268
+Alzheimer (G30),2. GES hasta fin de la pandemia (oct-2019 a dic-2022),hombre,2691,13209659.457334794,20.371,17.359,16.708,18.032
+Alzheimer (G30),"3. GES pospandemia, definitivo (2023)",hombre,924,4245088.360097039,21.766,17.886,16.75,19.089
+Alzheimer (G30),"4. GES pospandemia, preliminar (2024-2025)",hombre,2159,8778266.241600811,24.595,19.303,18.495,20.142
+Alzheimer (G30),9. Post-GES total (oct-2019 a dic-2025),hombre,5774,26233014.059032645,22.01,18.13,17.664,18.606
+Vascular (F01),0. 2013 (codificación previa),ambos,382,7192656.065325869,5.311,4.13,3.723,4.574
+Vascular (F01),1. Pre-GES (ene-2014 a sep-2019),ambos,898,44708713.02011964,2.009,1.465,1.369,1.566
+Vascular (F01),2. GES hasta fin de la pandemia (oct-2019 a dic-2022),ambos,679,27896546.73688255,2.434,1.693,1.566,1.83
+Vascular (F01),"3. GES pospandemia, definitivo (2023)",ambos,283,8960527.871178987,3.158,2.161,1.913,2.439
+Vascular (F01),"4. GES pospandemia, preliminar (2024-2025)",ambos,693,18514796.082782574,3.743,2.43,2.25,2.625
+Vascular (F01),9. Post-GES total (oct-2019 a dic-2025),ambos,1655,55371870.6908441,2.989,2.025,1.927,2.128
+Vascular (F01),0. 2013 (codificación previa),mujer,259,3798687.62481693,6.818,4.299,3.782,4.883
+Vascular (F01),1. Pre-GES (ene-2014 a sep-2019),mujer,500,23567841.26417687,2.122,1.243,1.133,1.364
+Vascular (F01),2. GES hasta fin de la pandemia (oct-2019 a dic-2022),mujer,374,14686887.279547753,2.546,1.447,1.299,1.613
+Vascular (F01),"3. GES pospandemia, definitivo (2023)",mujer,159,4715439.511081947,3.372,1.902,1.609,2.252
+Vascular (F01),"4. GES pospandemia, preliminar (2024-2025)",mujer,375,9736529.841181763,3.851,2.093,1.881,2.332
+Vascular (F01),9. Post-GES total (oct-2019 a dic-2025),mujer,908,29138856.631811462,3.116,1.744,1.629,1.868
+Vascular (F01),0. 2013 (codificación previa),hombre,123,3393968.4405089403,3.624,3.755,3.12,4.483
+Vascular (F01),1. Pre-GES (ene-2014 a sep-2019),hombre,398,21140871.755942766,1.883,1.768,1.598,1.951
+Vascular (F01),2. GES hasta fin de la pandemia (oct-2019 a dic-2022),hombre,305,13209659.457334794,2.309,2.001,1.782,2.241
+Vascular (F01),"3. GES pospandemia, definitivo (2023)",hombre,124,4245088.360097039,2.921,2.454,2.041,2.936
+Vascular (F01),"4. GES pospandemia, preliminar (2024-2025)",hombre,318,8778266.241600811,3.623,2.881,2.572,3.222
+Vascular (F01),9. Post-GES total (oct-2019 a dic-2025),hombre,747,26233014.059032645,2.848,2.383,2.214,2.562
+Frontotemporal (G31.0),0. 2013 (codificación previa),ambos,2,7192656.065325869,0.028,0.024,0.003,0.096
+Frontotemporal (G31.0),1. Pre-GES (ene-2014 a sep-2019),ambos,88,44708713.02011964,0.197,0.182,0.146,0.225
+Frontotemporal (G31.0),2. GES hasta fin de la pandemia (oct-2019 a dic-2022),ambos,101,27896546.73688255,0.362,0.305,0.248,0.373
+Frontotemporal (G31.0),"3. GES pospandemia, definitivo (2023)",ambos,59,8960527.871178987,0.658,0.556,0.422,0.724
+Frontotemporal (G31.0),"4. GES pospandemia, preliminar (2024-2025)",ambos,150,18514796.082782574,0.81,0.633,0.534,0.747
+Frontotemporal (G31.0),9. Post-GES total (oct-2019 a dic-2025),ambos,310,55371870.6908441,0.56,0.459,0.409,0.514
+Frontotemporal (G31.0),0. 2013 (codificación previa),mujer,2,3798687.62481693,0.053,0.042,0.004,0.178
+Frontotemporal (G31.0),1. Pre-GES (ene-2014 a sep-2019),mujer,48,23567841.26417687,0.204,0.186,0.137,0.25
+Frontotemporal (G31.0),2. GES hasta fin de la pandemia (oct-2019 a dic-2022),mujer,51,14686887.279547753,0.347,0.282,0.209,0.377
+Frontotemporal (G31.0),"3. GES pospandemia, definitivo (2023)",mujer,23,4715439.511081947,0.488,0.395,0.247,0.613
+Frontotemporal (G31.0),"4. GES pospandemia, preliminar (2024-2025)",mujer,76,9736529.841181763,0.781,0.567,0.443,0.722
+Frontotemporal (G31.0),9. Post-GES total (oct-2019 a dic-2025),mujer,150,29138856.631811462,0.515,0.398,0.336,0.471
+Frontotemporal (G31.0),0. 2013 (codificación previa),hombre,0,3393968.4405089403,0,0,0,0.118
+Frontotemporal (G31.0),1. Pre-GES (ene-2014 a sep-2019),hombre,40,21140871.755942766,0.189,0.183,0.131,0.251
+Frontotemporal (G31.0),2. GES hasta fin de la pandemia (oct-2019 a dic-2022),hombre,50,13209659.457334794,0.379,0.342,0.253,0.453
+Frontotemporal (G31.0),"3. GES pospandemia, definitivo (2023)",hombre,36,4245088.360097039,0.848,0.749,0.524,1.047
+Frontotemporal (G31.0),"4. GES pospandemia, preliminar (2024-2025)",hombre,74,8778266.241600811,0.843,0.714,0.56,0.902
+Frontotemporal (G31.0),9. Post-GES total (oct-2019 a dic-2025),hombre,160,26233014.059032645,0.61,0.536,0.456,0.628
+Lewy y otras (G31.8),0. 2013 (codificación previa),ambos,11,7192656.065325869,0.153,0.139,0.069,0.255
+Lewy y otras (G31.8),1. Pre-GES (ene-2014 a sep-2019),ambos,156,44708713.02011964,0.349,0.29,0.246,0.341
+Lewy y otras (G31.8),2. GES hasta fin de la pandemia (oct-2019 a dic-2022),ambos,149,27896546.73688255,0.534,0.399,0.337,0.472
+Lewy y otras (G31.8),"3. GES pospandemia, definitivo (2023)",ambos,78,8960527.871178987,0.87,0.649,0.512,0.819
+Lewy y otras (G31.8),"4. GES pospandemia, preliminar (2024-2025)",ambos,198,18514796.082782574,1.069,0.767,0.662,0.886
+Lewy y otras (G31.8),9. Post-GES total (oct-2019 a dic-2025),ambos,425,55371870.6908441,0.768,0.566,0.513,0.625
+Lewy y otras (G31.8),0. 2013 (codificación previa),mujer,5,3798687.62481693,0.132,0.123,0.04,0.299
+Lewy y otras (G31.8),1. Pre-GES (ene-2014 a sep-2019),mujer,68,23567841.26417687,0.289,0.219,0.168,0.282
+Lewy y otras (G31.8),2. GES hasta fin de la pandemia (oct-2019 a dic-2022),mujer,79,14686887.279547753,0.538,0.349,0.274,0.444
+Lewy y otras (G31.8),"3. GES pospandemia, definitivo (2023)",mujer,39,4715439.511081947,0.827,0.558,0.394,0.787
+Lewy y otras (G31.8),"4. GES pospandemia, preliminar (2024-2025)",mujer,98,9736529.841181763,1.007,0.642,0.517,0.795
+Lewy y otras (G31.8),9. Post-GES total (oct-2019 a dic-2025),mujer,216,29138856.631811462,0.741,0.484,0.42,0.558
+Lewy y otras (G31.8),0. 2013 (codificación previa),hombre,6,3393968.4405089403,0.177,0.187,0.069,0.409
+Lewy y otras (G31.8),1. Pre-GES (ene-2014 a sep-2019),hombre,88,21140871.755942766,0.416,0.398,0.319,0.491
+Lewy y otras (G31.8),2. GES hasta fin de la pandemia (oct-2019 a dic-2022),hombre,70,13209659.457334794,0.53,0.466,0.363,0.592
+Lewy y otras (G31.8),"3. GES pospandemia, definitivo (2023)",hombre,39,4245088.360097039,0.919,0.785,0.558,1.084
+Lewy y otras (G31.8),"4. GES pospandemia, preliminar (2024-2025)",hombre,100,8778266.241600811,1.139,0.937,0.762,1.146
+Lewy y otras (G31.8),9. Post-GES total (oct-2019 a dic-2025),hombre,209,26233014.059032645,0.797,0.681,0.592,0.781
+"No especificada (F03, G31.1, G31.9)",0. 2013 (codificación previa),ambos,1471,7192656.065325869,20.451,15.864,15.058,16.707
+"No especificada (F03, G31.1, G31.9)",1. Pre-GES (ene-2014 a sep-2019),ambos,9019,44708713.02011964,20.173,14.348,14.049,14.652
+"No especificada (F03, G31.1, G31.9)",2. GES hasta fin de la pandemia (oct-2019 a dic-2022),ambos,7195,27896546.73688255,25.792,16.845,16.452,17.246
+"No especificada (F03, G31.1, G31.9)","3. GES pospandemia, definitivo (2023)",ambos,2444,8960527.871178987,27.275,17.531,16.834,18.257
+"No especificada (F03, G31.1, G31.9)","4. GES pospandemia, preliminar (2024-2025)",ambos,5618,18514796.082782574,30.343,18.837,18.34,19.347
+"No especificada (F03, G31.1, G31.9)",9. Post-GES total (oct-2019 a dic-2025),ambos,15257,55371870.6908441,27.554,17.646,17.363,17.933
+"No especificada (F03, G31.1, G31.9)",0. 2013 (codificación previa),mujer,988,3798687.62481693,26.009,16.087,15.083,17.154
+"No especificada (F03, G31.1, G31.9)",1. Pre-GES (ene-2014 a sep-2019),mujer,5887,23567841.26417687,24.979,14.456,14.078,14.844
+"No especificada (F03, G31.1, G31.9)",2. GES hasta fin de la pandemia (oct-2019 a dic-2022),mujer,4788,14686887.279547753,32.601,17.444,16.94,17.965
+"No especificada (F03, G31.1, G31.9)","3. GES pospandemia, definitivo (2023)",mujer,1619,4715439.511081947,34.334,18.136,17.242,19.082
+"No especificada (F03, G31.1, G31.9)","4. GES pospandemia, preliminar (2024-2025)",mujer,3704,9736529.841181763,38.042,19.712,19.065,20.385
+"No especificada (F03, G31.1, G31.9)",9. Post-GES total (oct-2019 a dic-2025),mujer,10111,29138856.631811462,34.699,18.336,17.971,18.71
+"No especificada (F03, G31.1, G31.9)",0. 2013 (codificación previa),hombre,483,3393968.4405089403,14.231,14.767,13.478,16.147
+"No especificada (F03, G31.1, G31.9)",1. Pre-GES (ene-2014 a sep-2019),hombre,3132,21140871.755942766,14.815,13.835,13.354,14.33
+"No especificada (F03, G31.1, G31.9)",2. GES hasta fin de la pandemia (oct-2019 a dic-2022),hombre,2407,13209659.457334794,18.222,15.422,14.811,16.055
+"No especificada (F03, G31.1, G31.9)","3. GES pospandemia, definitivo (2023)",hombre,825,4245088.360097039,19.434,15.966,14.894,17.105
+"No especificada (F03, G31.1, G31.9)","4. GES pospandemia, preliminar (2024-2025)",hombre,1914,8778266.241600811,21.804,17.054,16.297,17.843
+"No especificada (F03, G31.1, G31.9)",9. Post-GES total (oct-2019 a dic-2025),hombre,5146,26233014.059032645,19.617,16.082,15.644,16.529
+"ACV, total (I60-I64)",0. 2013 (codificación previa),ambos,5464,7192656.065325869,75.966,67.532,65.735,69.368
+"ACV, total (I60-I64)",1. Pre-GES (ene-2014 a sep-2019),ambos,28320,44708713.02011964,63.343,53.146,52.519,53.779
+"ACV, total (I60-I64)",2. GES hasta fin de la pandemia (oct-2019 a dic-2022),ambos,15188,27896546.73688255,54.444,42.928,42.233,43.632
+"ACV, total (I60-I64)","3. GES pospandemia, definitivo (2023)",ambos,4830,8960527.871178987,53.903,41.641,40.448,42.866
+"ACV, total (I60-I64)","4. GES pospandemia, preliminar (2024-2025)",ambos,9645,18514796.082782574,52.093,39.578,38.77,40.402
+"ACV, total (I60-I64)",9. Post-GES total (oct-2019 a dic-2025),ambos,29663,55371870.6908441,53.571,41.551,41.068,42.039
+"ACV, total (I60-I64)",0. 2013 (codificación previa),mujer,2846,3798687.62481693,74.921,58.233,56.049,60.49
+"ACV, total (I60-I64)",1. Pre-GES (ene-2014 a sep-2019),mujer,14707,23567841.26417687,62.403,45.794,45.028,46.571
+"ACV, total (I60-I64)",2. GES hasta fin de la pandemia (oct-2019 a dic-2022),mujer,7847,14686887.279547753,53.429,36.903,36.054,37.772
+"ACV, total (I60-I64)","3. GES pospandemia, definitivo (2023)",mujer,2465,4715439.511081947,52.275,35.535,34.08,37.048
+"ACV, total (I60-I64)","4. GES pospandemia, preliminar (2024-2025)",mujer,4830,9736529.841181763,49.607,33.611,32.619,34.631
+"ACV, total (I60-I64)",9. Post-GES total (oct-2019 a dic-2025),mujer,15142,29138856.631811462,51.965,35.538,34.947,36.139
+"ACV, total (I60-I64)",0. 2013 (codificación previa),hombre,2618,3393968.4405089403,77.137,78.85,75.855,81.935
+"ACV, total (I60-I64)",1. Pre-GES (ene-2014 a sep-2019),hombre,13613,21140871.755942766,64.392,62.057,61.017,63.11
+"ACV, total (I60-I64)",2. GES hasta fin de la pandemia (oct-2019 a dic-2022),hombre,7341,13209659.457334794,55.573,50.072,48.928,51.237
+"ACV, total (I60-I64)","3. GES pospandemia, definitivo (2023)",hombre,2365,4245088.360097039,55.711,48.916,46.954,50.947
+"ACV, total (I60-I64)","4. GES pospandemia, preliminar (2024-2025)",hombre,4815,8778266.241600811,54.851,46.875,45.549,48.233
+"ACV, total (I60-I64)",9. Post-GES total (oct-2019 a dic-2025),hombre,14521,26233014.059032645,55.354,48.764,47.97,49.57
+ACV no especificado (I64),0. 2013 (codificación previa),ambos,2591,7192656.065325869,36.023,30.589,29.41,31.807
+ACV no especificado (I64),1. Pre-GES (ene-2014 a sep-2019),ambos,12384,44708713.02011964,27.699,21.757,21.369,22.151
+ACV no especificado (I64),2. GES hasta fin de la pandemia (oct-2019 a dic-2022),ambos,6227,27896546.73688255,22.322,16.119,15.713,16.534
+ACV no especificado (I64),"3. GES pospandemia, definitivo (2023)",ambos,1918,8960527.871178987,21.405,15.216,14.53,15.932
+ACV no especificado (I64),"4. GES pospandemia, preliminar (2024-2025)",ambos,3718,18514796.082782574,20.081,13.92,13.467,14.388
+ACV no especificado (I64),9. Post-GES total (oct-2019 a dic-2025),ambos,11863,55371870.6908441,21.424,15.209,14.932,15.492
+ACV no especificado (I64),0. 2013 (codificación previa),mujer,1387,3798687.62481693,36.513,25.87,24.487,27.322
+ACV no especificado (I64),1. Pre-GES (ene-2014 a sep-2019),mujer,6750,23567841.26417687,28.641,18.728,18.267,19.2
+ACV no especificado (I64),2. GES hasta fin de la pandemia (oct-2019 a dic-2022),mujer,3344,14686887.279547753,22.769,13.651,13.174,14.146
+ACV no especificado (I64),"3. GES pospandemia, definitivo (2023)",mujer,988,4715439.511081947,20.952,12.426,11.635,13.272
+ACV no especificado (I64),"4. GES pospandemia, preliminar (2024-2025)",mujer,1866,9736529.841181763,19.165,11.306,10.777,11.862
+ACV no especificado (I64),9. Post-GES total (oct-2019 a dic-2025),mujer,6198,29138856.631811462,21.271,12.642,12.317,12.976
+ACV no especificado (I64),0. 2013 (codificación previa),hombre,1204,3393968.4405089403,35.475,36.508,34.472,38.633
+ACV no especificado (I64),1. Pre-GES (ene-2014 a sep-2019),hombre,5634,21140871.755942766,26.65,25.478,24.816,26.154
+ACV no especificado (I64),2. GES hasta fin de la pandemia (oct-2019 a dic-2022),hombre,2883,13209659.457334794,21.825,19.111,18.418,19.826
+ACV no especificado (I64),"3. GES pospandemia, definitivo (2023)",hombre,930,4245088.360097039,21.908,18.649,17.465,19.899
+ACV no especificado (I64),"4. GES pospandemia, preliminar (2024-2025)",hombre,1852,8778266.241600811,21.098,17.259,16.478,18.071
+ACV no especificado (I64),9. Post-GES total (oct-2019 a dic-2025),hombre,5665,26233014.059032645,21.595,18.389,17.912,18.877
+"Senilidad (R54), sensibilidad",0. 2013 (codificación previa),ambos,449,7192656.065325869,6.242,4.677,4.252,5.137
+"Senilidad (R54), sensibilidad",1. Pre-GES (ene-2014 a sep-2019),ambos,2016,44708713.02011964,4.509,2.983,2.854,3.119
+"Senilidad (R54), sensibilidad",2. GES hasta fin de la pandemia (oct-2019 a dic-2022),ambos,646,27896546.73688255,2.316,1.425,1.316,1.543
+"Senilidad (R54), sensibilidad","3. GES pospandemia, definitivo (2023)",ambos,147,8960527.871178987,1.641,0.976,0.824,1.158
+"Senilidad (R54), sensibilidad","4. GES pospandemia, preliminar (2024-2025)",ambos,348,18514796.082782574,1.88,1.069,0.959,1.193
+"Senilidad (R54), sensibilidad",9. Post-GES total (oct-2019 a dic-2025),ambos,1141,55371870.6908441,2.061,1.229,1.158,1.304
+"Senilidad (R54), sensibilidad",0. 2013 (codificación previa),mujer,318,3798687.62481693,8.371,4.927,4.396,5.521
+"Senilidad (R54), sensibilidad",1. Pre-GES (ene-2014 a sep-2019),mujer,1431,23567841.26417687,6.072,3.211,3.045,3.387
+"Senilidad (R54), sensibilidad",2. GES hasta fin de la pandemia (oct-2019 a dic-2022),mujer,441,14686887.279547753,3.003,1.475,1.339,1.627
+"Senilidad (R54), sensibilidad","3. GES pospandemia, definitivo (2023)",mujer,94,4715439.511081947,1.993,0.981,0.791,1.228
+"Senilidad (R54), sensibilidad","4. GES pospandemia, preliminar (2024-2025)",mujer,246,9736529.841181763,2.527,1.17,1.028,1.338
+"Senilidad (R54), sensibilidad",9. Post-GES total (oct-2019 a dic-2025),mujer,781,29138856.631811462,2.68,1.29,1.201,1.388
+"Senilidad (R54), sensibilidad",0. 2013 (codificación previa),hombre,131,3393968.4405089403,3.86,4.039,3.377,4.795
+"Senilidad (R54), sensibilidad",1. Pre-GES (ene-2014 a sep-2019),hombre,585,21140871.755942766,2.767,2.524,2.323,2.738
+"Senilidad (R54), sensibilidad",2. GES hasta fin de la pandemia (oct-2019 a dic-2022),hombre,205,13209659.457334794,1.552,1.286,1.116,1.479
+"Senilidad (R54), sensibilidad","3. GES pospandemia, definitivo (2023)",hombre,53,4245088.360097039,1.249,0.984,0.737,1.299
+"Senilidad (R54), sensibilidad","4. GES pospandemia, preliminar (2024-2025)",hombre,102,8778266.241600811,1.162,0.874,0.713,1.068
+"Senilidad (R54), sensibilidad",9. Post-GES total (oct-2019 a dic-2025),hombre,360,26233014.059032645,1.372,1.093,0.982,1.213

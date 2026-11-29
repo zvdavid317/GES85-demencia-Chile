@@ -1,0 +1,57 @@
+evento,serie,medida,promedio_antes,promedio_despues,cambio_nivel,li95,ls95,p
+Cambio de codificación ene-2014,dem_total,RR,301.833,278.667,0.973,0.896,1.057,0.53
+Cambio de codificación ene-2014,alzheimer,RR,146.333,149.5,0.955,0.853,1.07,0.43
+Cambio de codificación ene-2014,vascular,RR,31.833,10.583,0.368,0.22,0.617,7e-4
+Cambio de codificación ene-2014,no_especificada,RR,122.583,115.583,1.163,1.035,1.306,0.017
+Cambio de codificación ene-2014,frontotemporal,RR,0.167,1.333,NA,NA,NA,NA
+Cambio de codificación ene-2014,lewy_otras,RR,0.917,1.667,NA,NA,NA,NA
+Cambio de codificación ene-2014,acv_esp,RR,239.417,236.417,0.996,0.879,1.128,0.94
+Cambio de codificación ene-2014,acv_noesp,RR,215.917,201.375,0.995,0.879,1.127,0.94
+Cambio de codificación ene-2014,R54,RR,37.417,36.042,1.201,0.943,1.531,0.15
+Cambio de codificación ene-2014,F067,RR,0,0,NA,NA,NA,NA
+Cambio de codificación ene-2014,F059,RR,0.083,0,NA,NA,NA,NA
+Cambio de codificación ene-2014,idx_dem,OR,0.594,0.585,0.74,0.638,0.857,3.9e-4
+Cambio de codificación ene-2014,prop_alz,OR,0.485,0.536,0.952,0.817,1.11,0.54
+Cambio de codificación ene-2014,idx_acv,OR,0.526,0.54,0.998,0.83,1.199,0.98
+Cambio de codificación ene-2018,dem_total,RR,293,346.762,1.051,0.936,1.181,0.4
+Cambio de codificación ene-2018,alzheimer,RR,152.167,171.476,1.026,0.89,1.183,0.72
+Cambio de codificación ene-2018,vascular,RR,12.25,16.667,1.478,1.008,2.169,0.053
+Cambio de codificación ene-2018,no_especificada,RR,125.583,153.857,1.032,0.89,1.198,0.68
+Cambio de codificación ene-2018,frontotemporal,RR,0.875,1.667,NA,NA,NA,NA
+Cambio de codificación ene-2018,lewy_otras,RR,2.125,3.095,1.807,0.813,4.016,0.15
+Cambio de codificación ene-2018,acv_esp,RR,223.625,233.095,1.05,0.96,1.147,0.29
+Cambio de codificación ene-2018,acv_noesp,RR,177.833,156.333,0.963,0.858,1.081,0.53
+Cambio de codificación ene-2018,R54,RR,31.667,18.619,0.841,0.591,1.196,0.34
+Cambio de codificación ene-2018,F067,RR,0.042,1.19,NA,NA,NA,NA
+Cambio de codificación ene-2018,F059,RR,0,1.286,NA,NA,NA,NA
+Cambio de codificación ene-2018,idx_dem,OR,0.571,0.556,1.036,0.876,1.224,0.68
+Cambio de codificación ene-2018,prop_alz,OR,0.519,0.495,0.953,0.813,1.119,0.56
+Cambio de codificación ene-2018,idx_acv,OR,0.557,0.599,1.087,0.915,1.291,0.35
+Inicio GES N°85 oct-2019 (salto inmediato),dem_total,RR,338.458,319.8,0.897,0.788,1.021,0.12
+Inicio GES N°85 oct-2019 (salto inmediato),alzheimer,RR,168.083,158,0.888,0.764,1.032,0.13
+Inicio GES N°85 oct-2019 (salto inmediato),vascular,RR,16.042,10.8,1.043,0.677,1.606,0.85
+Inicio GES N°85 oct-2019 (salto inmediato),no_especificada,RR,149.792,147,0.895,0.759,1.056,0.2
+Inicio GES N°85 oct-2019 (salto inmediato),frontotemporal,RR,1.583,1,0.37,0.087,1.571,0.19
+Inicio GES N°85 oct-2019 (salto inmediato),lewy_otras,RR,2.958,3,1.074,0.394,2.927,0.89
+Inicio GES N°85 oct-2019 (salto inmediato),acv_esp,RR,231.375,222,1.001,0.901,1.113,0.98
+Inicio GES N°85 oct-2019 (salto inmediato),acv_noesp,RR,156.417,133,0.997,0.887,1.12,0.96
+Inicio GES N°85 oct-2019 (salto inmediato),R54,RR,20.25,14.8,1.093,0.695,1.719,0.7
+Inicio GES N°85 oct-2019 (salto inmediato),F067,RR,1.042,3.2,0.408,0.133,1.256,0.13
+Inicio GES N°85 oct-2019 (salto inmediato),F059,RR,1.125,1.6,1.454,0.359,5.889,0.6
+Inicio GES N°85 oct-2019 (salto inmediato),idx_dem,OR,0.557,0.54,1,0.838,1.194,1
+Inicio GES N°85 oct-2019 (salto inmediato),prop_alz,OR,0.497,0.494,0.976,0.816,1.166,0.79
+Inicio GES N°85 oct-2019 (salto inmediato),idx_acv,OR,0.597,0.625,1.004,0.837,1.205,0.96
+Datos preliminares ene-2024,dem_total,RR,498.667,580.375,1.085,1.005,1.171,0.045
+Datos preliminares ene-2024,alzheimer,RR,260,302.917,1.014,0.925,1.111,0.77
+Datos preliminares ene-2024,vascular,RR,23.583,28.875,1.226,0.887,1.694,0.23
+Datos preliminares ene-2024,no_especificada,RR,203.667,234.083,1.169,1.058,1.292,0.0047
+Datos preliminares ene-2024,frontotemporal,RR,4.917,6.25,1.18,0.659,2.114,0.58
+Datos preliminares ene-2024,lewy_otras,RR,6.5,8.25,0.942,0.558,1.592,0.83
+Datos preliminares ene-2024,acv_esp,RR,242.667,246.958,0.993,0.91,1.084,0.88
+Datos preliminares ene-2024,acv_noesp,RR,159.833,154.917,1.015,0.918,1.122,0.78
+Datos preliminares ene-2024,R54,RR,12.25,14.5,1.242,0.899,1.716,0.2
+Datos preliminares ene-2024,F067,RR,5.417,12.292,1.279,0.608,2.691,0.52
+Datos preliminares ene-2024,F059,RR,2.667,2.917,0.726,0.291,1.811,0.5
+Datos preliminares ene-2024,idx_dem,OR,0.592,0.597,0.884,0.779,1.003,0.065
+Datos preliminares ene-2024,prop_alz,OR,0.521,0.522,0.872,0.784,0.971,0.018
+Datos preliminares ene-2024,idx_acv,OR,0.603,0.615,0.979,0.87,1.102,0.73

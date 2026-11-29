@@ -1,0 +1,66 @@
+ARCHIVO: DEFUNCIONES_DEIS_2025_1.xlsx
+Filas: 126.466 | Columnas: 27
+
+== AÑO | numérico (leído como texto) | faltantes: 0 (0.00%) | distintos: 1
+   valores: 2025.0=126466
+== FECHA_DEF | numérico (leído como texto) | faltantes: 0 (0.00%) | distintos: 365
+   ejemplos: 45824.0 | 45942.0 | 45845.0 | 45798.0 | 45677.0 | 45888.0 | 45773.0 | 45985.0 | 45924.0 | 45831.0 | 45819.0 | 45684.0
+   rango: 45658 a 46022
+== SEXO_NOMBRE | texto | faltantes: 0 (0.00%) | distintos: 3
+   valores: Hombre=65883; Mujer=60579; Indeterminado=4
+== EDAD_TIPO | numérico (leído como texto) | faltantes: 0 (0.00%) | distintos: 4
+   valores: 1.0=125598; 4.0=330; 3.0=318; 2.0=220
+== EDAD_CANT | numérico (leído como texto) | faltantes: 0 (0.00%) | distintos: 119
+   ejemplos: 85.0 | 82.0 | 97.0 | 76.0 | 91.0 | 92.0 | 84.0 | 103.0 | 93.0 | 94.0 | 101.0 | 98.0
+   rango: 1 a 140
+== COD_COMUNA | numérico (leído como texto) | faltantes: 35 (0.03%) | distintos: 342
+   ejemplos: 5109.0 | 8303.0 | 5605.0 | 13105.0 | 13121.0 | 5501.0 | 2301.0 | 13119.0 | 16101.0 | 16109.0 | 8107.0 | 5101.0
+   rango: 1101 a 99999
+== COMUNA | texto | faltantes: 35 (0.03%) | distintos: 342
+   ejemplos: Viña del Mar | Cabrero | El Tabo | El Bosque | Pedro Aguirre Cerda | Quillota | Tocopilla | Maipú | Chillán | Yungay | Penco | Valparaíso
+== NOMBRE_REGION | texto | faltantes: 35 (0.03%) | distintos: 17
+   valores: Metropolitana de Santiago=46548; De Valparaíso=15076; Del Bíobío=11647; Del Maule=8205; De La Araucanía=7727; Del Libertador B. O'Higgins=7156; De Los Lagos=6367; De Coquimbo=5583; De Ñuble=4131; De Antofagasta=3640; De Los Ríos=3140; De Atacama=1971; De Tarapacá=1842; De Arica y Parinacota=1578; De Magallanes y de La Antártica Chilena=1191; De Aisén del Gral. C. Ibáñez del Campo=605; Ignorada=24
+== DIAG1 | texto | faltantes: 1 (0.00%) | distintos: 1.932
+   ejemplos: C509 | C920 | E039 | E116 | K920 | I619 | C349 | I694 | J189 | C541 | I10X | G309
+   >> parece CIE-10: con punto 0.0% | largo 4:126465 | con X final 19.0% | ej. demencia/ACV: F010 F011 F012 F013 F019 F03X G300 G301 G309 G310 G312 G318 G319 I600 I601 I602 I603 I604 I605 I607 I608 I609 I610 I611 I612
+== CAPITULO_DIAG1 | texto | faltantes: 2 (0.00%) | distintos: 21
+   valores: I00-I99=31673; C00-D48=31595; J00-J99=15876; K00-K93=9039; S00-T98=7737; G00-G99=6926; E00-E90=5165; R00-R99=4323; N00-N99=3792; F00-F99=3676; A00-B99=2801; L00-L99=1138; M00-M99=804; D50-D89=573; Q00-Q99=546; P00-P96=468; U00-U99=295; O00-O99=22; H00-H59=6; H60-H95=6; V01-Y98=3
+== GLOSA_CAPITULO_DIAG1 | texto | faltantes: 2 (0.00%) | distintos: 21
+   valores: Enfermedades del sistema circulatorio=31673; Tumores [Neoplasias]=31595; Enfermedades del sistema respiratorio=15876; Enfermedades del sistema digestivo=9039; Traumatismos, envenenamientos y algunas otras consecuencias de causas externas=7737; Enfermedades del sistema nervioso central=6926; Enfermedades endocrinas, nutricionales y metabólicas=5165; Síntomas, signos y hallazgos anormales clínicos y de laboratorio, no clasificados en otra parte=4323; Enfermedades del sistema genitourinario=3792; Trastornos mentales y del comportamiento=3676; Ciertas enfermedades infecciosas y parasitarias=2801; Enfermedades de la piel y del tejido subcutáneo=1138; Enfermedades del sistema osteomuscular y del tejido conjuntivo=804; Enfermedades de la sangre y de los órganos hematopoyéticos, y ciertos trastornos que afectan el mecanismo de la inmunidad=573; Malformaciones congénitas, deformidades y anomalías cromosómicas=546; Ciertas afecciones originadas en el período perinatal=468; Códigos para propósitos especiales=295; Embarazo, parto y puerperio=22; Enfermedades del oído y de la apófisis mastoides=6; Enfermedades del ojo y sus anexos=6; Causas externas de morbilidad y de mortalidad=3
+== CODIGO_GRUPO_DIAG1 | texto | faltantes: 2 (0.00%) | distintos: 190
+   ejemplos: C50 | C81-C96 | E00-E07 | E10-E14 | K90-K93 | I60-I69 | C30-C39 | J09-J18 | C51-C58 | I10-I15 | G30-G32 | I26-I28
+== GLOSA_GRUPO_DIAG1 | texto | faltantes: 2 (0.00%) | distintos: 190
+   ejemplos: Tumor maligno de la mama | Tumores [neoplasias] malignos del tejido linfático, de los órganos hematopoyéticos y de tejidos afines | Trastornos de la glándula tiroides | Diabetes mellitus | Otras enfermedades del sistema digestivo | Enfermedades cerebrovasculares | Tumores malignos de los órganos respiratorios e intratorácicos | Influenza [gripe] y neumonía | Tumores malignos de los órganos genitales femeninos | Enfermedades hipertensivas | Otras enfermedades degenerativas del sistema nervioso | Enfermedad cardiopulmonar y enfermedades de la circulación pulmonar
+== CODIGO_CATEGORIA_DIAG1 | texto | faltantes: 2 (0.00%) | distintos: 787
+   ejemplos: C50 | C92 | E03 | E11 | K92 | I61 | C34 | I69 | J18 | C54 | I10 | G30
+   >> parece CIE-10: con punto 0.0% | largo 3:126464 | con X final 0.0% | ej. demencia/ACV: F01 F03 G30 G31 I60 I61 I62 I63 I64
+== GLOSA_CATEGORIA_DIAG1 | texto | faltantes: 2 (0.00%) | distintos: 786
+   ejemplos: Tumor maligno de la mama | Leucemia mieloide | Otros hipotiroidismos | Diabetes mellitus no insulinodependiente | Otras enfermedades del sistema digestivo | Hemorragia intraencefálica | Tumor maligno de los bronquios y del pulmón | Secuelas de enfermedad cerebrovascular | Neumonía, organismo no especificado | Tumor maligno del cuerpo del útero | Hipertensión esencial (primaria) | Enfermedad de Alzheimer
+== CODIGO_SUBCATEGORIA_DIAG1 | texto | faltantes: 2 (0.00%) | distintos: 1.931
+   ejemplos: C509 | C920 | E039 | E116 | K920 | I619 | C349 | I694 | J189 | C541 | I10X | G309
+   >> parece CIE-10: con punto 0.0% | largo 4:126464 | con X final 19.0% | ej. demencia/ACV: F010 F011 F012 F013 F019 F03X G300 G301 G309 G310 G312 G318 G319 I600 I601 I602 I603 I604 I605 I607 I608 I609 I610 I611 I612
+== GLOSA_SUBCATEGORIA_DIAG1 | texto | faltantes: 2 (0.00%) | distintos: 1.930
+   ejemplos: TUMOR MALIGNO DE LA MAMA PARTE NO ESPECIFICADA | LEUCEMIA MIELOBLÁSTICA AGUDA AML O LMA | HIPOTIROIDISMO NO ESPECIFICADO | DIABETES MELLITUS NO INSULINODEPENDIENTE CON OTRAS COMPLICACIONES ESPECIFICADAS | HEMATEMESIS | HEMORRAGIA INTRAENCEFALICA NO ESPECIFICADA | TUMOR MALIGNO DE LOS BRONQUIOS O DEL PULMÓN PARTE NO ESPECIFICADA | SECUELAS DE ENFERMEDAD CEREBROVASCULAR NO ESPECIFICADA COMO HEMORRAGICA U OCLUSIVA | NEUMONIA NO ESPECIFICADA | TUMOR MALIGNO DEL ENDOMETRIO | HIPERTENSION ESENCIAL (PRIMARIA) | ENFERMEDAD DE ALZHEIMER NO ESPECIFICADA
+== DIAG2 | texto | faltantes: 118.726 (93.88%) | distintos: 262
+   ejemplos: W199 | X599 | X000 | W190 | V892 | X590 | X099 | X449 | W180 | X530 | Y899 | X709
+   >> parece CIE-10: con punto 0.0% | largo 4:7740 | con X final 0.1% | ej. demencia/ACV: 
+== CAPITULO_DIAG2 | texto | faltantes: 118.726 (93.88%) | distintos: 3
+   valores: V01-Y98=7738; A00-B99=1; S00-T98=1
+== GLOSA_CAPITULO_DIAG2 | texto | faltantes: 118.726 (93.88%) | distintos: 3
+   valores: Causas externas de morbilidad y de mortalidad=7738; Ciertas enfermedades infecciosas y parasitarias=1; Traumatismos, envenenamientos y algunas otras consecuencias de causas externas=1
+== CODIGO_GRUPO_DIAG2 | texto | faltantes: 118.726 (93.88%) | distintos: 31
+   ejemplos: W00-W19 | X58-X59 | X00-X09 | V80-V89 | X40-X49 | X50-X57 | Y85-Y89 | X60-X84 | W75-W84 | V01-V09 | W50-W64 | X30-X39
+== GLOSA_GRUPO_DIAG2 | texto | faltantes: 118.726 (93.88%) | distintos: 31
+   ejemplos: Caídas | Exposición accidental a otros factores y a los no especificados | Exposición al humo, fuego y llamas | Otros accidentes de transporte terrestre | Envenenamiento accidental por, y exposicion a sustancias nocivas | Exceso de esfuerzo, viajes y privación | Secuelas de causa externa de morbilidad y de mortalidad | Lesiones autoinfligidas intencionalmente | Otros accidentes que obstruyen la respración | Peatón lesionado en accidente de transporte | Exposición a fuerzas mecánicas animadas | Exposición a fuerzas de la naturaleza
+== CODIGO_CATEGORIA_DIAG2 | texto | faltantes: 118.726 (93.88%) | distintos: 120
+   ejemplos: W19 | X59 | X00 | V89 | X09 | X44 | W18 | X53 | Y89 | X70 | W79 | V05
+   >> parece CIE-10: con punto 0.0% | largo 3:7740 | con X final 0.0% | ej. demencia/ACV: 
+== GLOSA_CATEGORIA_DIAG2 | texto | faltantes: 118.726 (93.88%) | distintos: 120
+   ejemplos: Caída no especificada | Exposición a factores no especificados | Exposición a fuego no controlado en edificio u otra construcción | Accidente de vehículo de motor o sin motor, tipo de vehículo no especificado | Exposición a humos, fuegos o llamas no especificados | Envenenamiento accidental por, y exposición a otras drogas, medicamentos y sustancias biológicas, y los no especificados | Otras caídas en el mismo nivel | Privación de alimentos | Secuelas de otras causas externas | Lesión autoinfligida intencionalmente por ahorcamiento, estrangulamiento o sofocación | Inhalación e ingestión de alimento que causa obstrucción de las vías respiratorias | Peatón lesionado por colisión con tren o vehículo de rieles
+== CODIGO_SUBCATEGORIA_DIAG2 | texto | faltantes: 118.726 (93.88%) | distintos: 262
+   ejemplos: W199 | X599 | X000 | W190 | V892 | X590 | X099 | X449 | W180 | X530 | Y899 | X709
+   >> parece CIE-10: con punto 0.0% | largo 4:7740 | con X final 0.1% | ej. demencia/ACV: 
+== GLOSA_SUBCATEGORIA_DIAG2 | texto | faltantes: 118.726 (93.88%) | distintos: 261
+   ejemplos: CAÍDA NO ESPECIFICADA OCURRIDA EN UN LUGAR NO ESPECIFICADO | EXPOSICIÓN A FACTORES NO ESPECIFICADOS QUE CAUSAN OTRAS LESIONES Y LAS NO ESPECIFICADAS | EXPOSICIÓN A FUEGO NO CONTROLADO EN EDIFICIO O EN OTRA CONSTRUCCIÓN (OCURRIDA) EN UNA VIVIENDA | CAÍDA NO ESPECIFICADA OCURRIDA EN UNA VIVIENDA | PERSONA LESIONADA EN ACCIDENTE DE TRÁNSITO DE VEHÍCULO DE MOTOR NO ESPECIFICADO | EXPOSICIÓN A FACTORES NO ESPECIFICADOS QUE CAUSAN FRACTURAS | EXPOSICIÓN A HUMOS FUEGOS O LLAMAS NO ESPECIFICADOS (OCURRIDA) EN UN LUGAR NO ESPECIFICADO | ENVENENAMIENTO ACCIDENTAL POR Y EXPOSICIÓN A OTRAS DROGAS MEDICAMENTOS Y SUSTANCIAS BIOLÓGICAS Y A LOS NO ESPECIFICADOS OCURRIDOS EN UN LUGAR NO ESPECIFICADO | OTRA CAÍDA EN EL MISMO NIVEL OCURRIDA EN UNA VIVIENDA | PRIVACIÓN DE ALIMENTOS EN UNA VIVIENDA | SECUELAS DE CAUSA EXTERNA NO ESPECIFICADA | LESIÓN AUTOINFLIGIDA INTENCIONALMENTE POR AHORCAMIENTO ESTRANGULAMIENTO O SOFOCACIÓN EN UN LUGAR NO ESPECIFICADO
+== LUGAR_DEFUNCION | texto | faltantes: 0 (0.00%) | distintos: 3
+   valores: Casa habitación=63641; Hospital o Clínica=51581; Otro=11244

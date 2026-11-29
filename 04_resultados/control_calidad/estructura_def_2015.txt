@@ -1,0 +1,65 @@
+ARCHIVO: DEIS_def_2015.xlsx
+Filas: 103.327 | Columnas: 27
+
+== AÑO | numérico (leído como texto) | faltantes: 0 (0.00%) | distintos: 1
+   valores: 2015=103327
+== FECHA_DEF | numérico (leído como texto) | faltantes: 6 (0.01%) | distintos: 365
+   ejemplos: 42015 | 42052 | 42007 | 42239 | 42310 | 42141 | 42175 | 42288 | 42256 | 42361 | 42092 | 42315
+   rango: 42005 a 42369
+== SEXO_NOMBRE | texto | faltantes: 0 (0.00%) | distintos: 3
+   valores: Hombre=54693; Mujer=48615; Indeterminado=19
+== EDAD_TIPO | numérico (leído como texto) | faltantes: 2 (0.00%) | distintos: 4
+   valores: 1=101642; 4=662; 3=617; 2=404
+== EDAD_CANT | numérico (leído como texto) | faltantes: 2 (0.00%) | distintos: 111
+   ejemplos: 4 | 19 | 18 | 28 | 24 | 1 | 38 | 13 | 14 | 2 | 8 | 20
+   rango: 1 a 123
+== COD_COMUNA | numérico (leído como texto) | faltantes: 0 (0.00%) | distintos: 340
+   ejemplos: 13127 | 13119 | 13115 | 6101 | 13605 | 1101 | 3101 | 13106 | 13101 | 8102 | 13112 | 13110
+   rango: 1101 a 16305
+== COMUNA | texto | faltantes: 0 (0.00%) | distintos: 340
+   ejemplos: Recoleta | Maipú | Lo Barnechea | Rancagua | Peñaflor | Iquique | Copiapó | Estación Central | Santiago | Coronel | La Pintana | La Florida
+== NOMBRE_REGION | texto | faltantes: 0 (0.00%) | distintos: 16
+   valores: Metropolitana de Santiago=39084; De Valparaíso=12274; Del Bíobío=9501; De La Araucanía=6502; Del Maule=6491; Del Libertador B. O'Higgins=5431; De Los Lagos=5108; De Coquimbo=4158; De Ñuble=3413; De Antofagasta=3033; De Los Ríos=2590; De Atacama=1554; De Tarapacá=1412; De Arica y Parinacota=1245; De Magallanes y de La Antártica Chilena=1033; De Aisén del Gral. C. Ibáñez del Campo=498
+== DIAG1 | texto | faltantes: 103.327 (100.00%) | distintos: 0
+   valores: 
+== CAPITULO_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 19
+   valores: I00-I99=28321; C00-D48=26866; J00-J99=9934; S00-T98=7869; K00-K93=7666; E00-E90=5858; G00-G99=3795; N00-N99=3125; A00-B99=2573; R00-R99=2324; F00-F99=1662; Q00-Q99=928; P00-P96=809; M00-M99=584; D50-D89=489; L00-L99=456; O00-O99=56; H00-H59=8; H60-H95=4
+== GLOSA_CAPITULO_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 19
+   valores: Enfermedades del sistema circulatorio=28321; Tumores [Neoplasias]=26866; Enfermedades del sistema respiratorio=9934; Traumatismos, envenenamientos y algunas otras consecuencias de causas externas=7869; Enfermedades del sistema digestivo=7666; Enfermedades endocrinas, nutricionales y metabólicas=5858; Enfermedades del sistema nervioso central=3795; Enfermedades del sistema genitourinario=3125; Ciertas enfermedades infecciosas y parasitarias=2573; Síntomas, signos y hallazgos anormales clínicos y de laboratorio, no clasificados en otra parte=2324; Trastornos mentales y del comportamiento=1662; Malformaciones congénitas, deformidades y anomalías cromosómicas=928; Ciertas afecciones originadas en el período perinatal=809; Enfermedades del sistema osteomuscular y del tejido conjuntivo=584; Enfermedades de la sangre y de los órganos hematopoyéticos, y ciertos trastornos que afectan el mecanismo de la inmunidad=489; Enfermedades de la piel y del tejido subcutáneo=456; Embarazo, parto y puerperio=56; Enfermedades del ojo y sus anexos=8; Enfermedades del oído y de la apófisis mastoides=4
+== CODIGO_GRUPO_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 174
+   ejemplos: T66-T78 | T00-T07 | S00-S09 | S20-S29 | T20-T32 | T15-T19 | S10-S19 | S70-S79 | T08-T14 | T51-T65 | T36-T50 | T90-T98
+== GLOSA_GRUPO_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 174
+   ejemplos: Otros efectos y los no especificados de causas externas | Traumatismos que afectan múltiples regiones del cuerpo | Traumatismos de la cabeza | Traumatismos del tórax | Quemaduras y corrosiones | Efectos de cuerpos extraños que penetran por orificios naturales | Traumatismos del cuello | Traumatismos de la cadera y del muslo | Traumatismos de parte no especificada del tronco, miembro o región del cuerpo | Efectos tóxicos de sustancias de procedencia principalmente no medicinal | Envenenamiento por drogas, medicamentos y sustancias biológicas | Secuelas de traumatismos, de envenamiento y de otras consecuencias de causas externas
+== CODIGO_CATEGORIA_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 741
+   ejemplos: T71 | T06 | T07 | S06 | S21 | T25 | T17 | T31 | S28 | S11 | S27 | T01
+   >> parece CIE-10: con punto 0.0% | largo 3:103327 | con X final 0.0% | ej. demencia/ACV: F01 F03 G30 G31 I60 I61 I62 I63 I64
+== GLOSA_CATEGORIA_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 740
+   ejemplos: Asfixia | Otros traumatismos que afectan múltiples regiones del cuerpo, no clasificados en otra parte | Traumatismos múltiples, no especificados | Traumatismo intracraneal | Herida del tórax | Quemadura y corrosión del tobillo y del pie | Cuerpo extraño en las vías respiratorias | Quemaduras clasificadas según la extensión de la superficie del cuerpo afectada | Traumatismo por aplastamiento del tórax y amputación traumática de parte del tórax | Herida del cuello | Traumatismo de otros órganos intratorácicos y de los no especificados | Heridas que afectan múltiples regiones del cuerpo
+== CODIGO_SUBCATEGORIA_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 1.763
+   ejemplos: T71X | T068 | T07X | S069 | S219 | T250 | T179 | T319 | S280 | S118 | S271 | T011
+   >> parece CIE-10: con punto 0.0% | largo 4:103327 | con X final 17.9% | ej. demencia/ACV: F011 F013 F019 F03X G301 G309 G310 G312 G318 G319 I600 I601 I602 I603 I606 I607 I608 I609 I611 I612 I613 I614 I615 I618 I619
+== GLOSA_SUBCATEGORIA_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 1.762
+   ejemplos: ASFIXIA | OTROS TRAUMATISMOS ESPECIFICADOS QUE AFECTAN MULTIPLES REGIONES DEL CUERPO | TRAUMATISMOS MULTIPLES NO ESPECIFICADOS | TRAUMATISMO INTRACRANEAL NO ESPECIFICADO | HERIDA DEL TORAX PARTE NO ESPECIFICADA | QUEMADURA DEL TOBILLO Y DEL PIE GRADO NO ESPECIFICADO | CUERPO EXTRAÑO EN LAS VÍAS RESPIRATORIAS PARTE NO ESPECIFICADA | QUEMADURAS QUE AFECTAN EL 90 O MAS DE LA SUPERFICIE DEL CUERPO | APLASTAMIENTO DEL TORAX | HERIDAS DE OTRAS PARTES DEL CUELLO | HEMOTORAX TRAUMATICO | HERIDAS QUE AFECTAN EL TORAX CON EL ABDOMEN LA REGION LUMBOSACRA Y LA PELVIS
+== DIAG2 | texto | faltantes: 95.458 (92.38%) | distintos: 394
+   ejemplos: W840 | V899 | X954 | X998 | Y010 | X709 | V184 | W809 | X090 | W176 | X959 | X479
+   >> parece CIE-10: con punto 0.0% | largo 4:7869 | con X final 0.1% | ej. demencia/ACV: 
+== CAPITULO_DIAG2 | texto | faltantes: 95.458 (92.38%) | distintos: 1
+   valores: V01-Y98=7869
+== GLOSA_CAPITULO_DIAG2 | texto | faltantes: 95.458 (92.38%) | distintos: 1
+   valores: Causas externas de morbilidad y de mortalidad=7869
+== CODIGO_GRUPO_DIAG2 | texto | faltantes: 95.458 (92.38%) | distintos: 29
+   ejemplos: W75-W84 | V80-V89 | X85-Y09 | X60-X84 | V10-V19 | X00-X09 | W00-W19 | X40-X49 | W65-W74 | V01-V09 | X30-X39 | W85-W99
+== GLOSA_GRUPO_DIAG2 | texto | faltantes: 95.458 (92.38%) | distintos: 29
+   ejemplos: Otros accidentes que obstruyen la respración | Otros accidentes de transporte terrestre | Agresiones | Lesiones autoinfligidas intencionalmente | Ciclista lesionado en accidente de transporte | Exposición al humo, fuego y llamas | Caídas | Envenenamiento accidental por, y exposicion a sustancias nocivas | Ahogamiento y sumersión accidentales | Peatón lesionado en accidente de transporte | Exposición a fuerzas de la naturaleza | Exposición a la corriente eléctrica, radiación y temperatura, y presión del aire ambientales extremas
+== CODIGO_CATEGORIA_DIAG2 | texto | faltantes: 95.458 (92.38%) | distintos: 150
+   ejemplos: W84 | V89 | X95 | X99 | Y01 | X70 | V18 | W80 | X09 | W17 | X47 | W74
+   >> parece CIE-10: con punto 0.0% | largo 3:7869 | con X final 0.0% | ej. demencia/ACV: 
+== GLOSA_CATEGORIA_DIAG2 | texto | faltantes: 95.458 (92.38%) | distintos: 150
+   ejemplos: Obstrucción no especificada de la respiración | Accidente de vehículo de motor o sin motor, tipo de vehículo no especificado | Agresión con disparo de otras armas de fuego, y las no especificadas | Agresión con objeto cortante | Agresión por empujón desde un lugar elevado | Lesión autoinfligida intencionalmente por ahorcamiento, estrangulamiento o sofocación | Ciclista lesionado en accidente de transporte sin colisión | Inhalación e ingestión de otros objetos que causan obstrucción de las vías respiratorias | Exposición a humos, fuegos o llamas no especificados | Otras caídas de un nivel a otro | Envenenamiento accidental por, y exposición a otros gases y vapores | Ahogamiento y sumersión no especificados
+== CODIGO_SUBCATEGORIA_DIAG2 | texto | faltantes: 95.458 (92.38%) | distintos: 394
+   ejemplos: W840 | V899 | X954 | X998 | Y010 | X709 | V184 | W809 | X090 | W176 | X959 | X479
+   >> parece CIE-10: con punto 0.0% | largo 4:7869 | con X final 0.1% | ej. demencia/ACV: 
+== GLOSA_SUBCATEGORIA_DIAG2 | texto | faltantes: 95.458 (92.38%) | distintos: 394
+   ejemplos: OBSTRUCCIÓN NO ESPECIFICADA DE LA RESPIRACIÓN OCURRIDA EN UNA VIVIENDA | PERSONA LESIONADA EN ACCIDENTE DE VEHÍCULO NO ESPECIFICADO | AGRESIÓN CON DISPARO DE OTRAS ARMAS DE FUEGO Y DE LAS NO ESPECIFICADAS OCURRIDA EN UNA CALLE O CARRETERA | AGRESIÓN CON OBJETO CORTANTE OCURRIDA EN OTRO LUGAR ESPECIFICADO | AGRESIÓN POR EMPUJÓN DESDE LUGAR ELEVADO OCURRIDA EN UNA VIVIENDA | LESIÓN AUTOINFLIGIDA INTENCIONALMENTE POR AHORCAMIENTO ESTRANGULAMIENTO O SOFOCACIÓN EN UN LUGAR NO ESPECIFICADO | CONDUCTOR(A) DE VEHÍCULO DE PEDAL (CICLISTA) LESIONADO(A) EN ACCIDENTE DE TRÁNSITO DE VEHÍCULO DE PEDAL SIN COLISIÓN | INHALACIÓN E INGESTIÓN DE OTROS OBJETOS QUE CAUSAN OBSTRUCCIÓN DE LAS VÍAS RESPIRATORIAS OCURRIDAS EN UN LUGAR NO ESPECIFICADO | EXPOSICIÓN A HUMOS FUEGOS O LLAMAS NO ESPECIFICADOS (OCURRIDA) EN UNA VIVIENDA | OTRA CAÍDA DESDE UN NIVEL A OTRO OCURRIDA EN UN ÁREA INDUSTRIAL O DE LA CONSTRUCCIÓN | AGRESIÓN CON DISPARO DE OTRAS ARMAS DE FUEGO Y DE LAS NO ESPECIFICADAS OCURRIDA EN UN LUGAR NO ESPECIFICADO | ENVENENAMIENTO ACCIDENTAL POR Y EXPOSICIÓN A OTROS GASES Y VAPORES OCURRIDOS EN UN LUGAR NO ESPECIFICADO
+== LUGAR_DEFUNCION | texto | faltantes: 0 (0.00%) | distintos: 3
+   valores: Casa habitación=48838; Hospital o Clínica=45129; Otro=9360

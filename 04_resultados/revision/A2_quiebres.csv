@@ -1,0 +1,21 @@
+serie,variante,metodo,modelo,quiebre,fecha,li,ls
+demencia,estacionalidad,strucchange (nivel + pendiente),1 quiebre(s),1,02-2019,08-2018,05-2019
+demencia,estacionalidad,strucchange (nivel + pendiente),2 quiebre(s) [óptimo BIC],1,12-2015,11-2015,09-2016
+demencia,estacionalidad,strucchange (nivel + pendiente),2 quiebre(s) [óptimo BIC],2,06-2021,04-2021,05-2023
+demencia,estacionalidad,segmented (pendiente),"1 quiebre(s); Davies p=0,000",1,12-2019,10-2018,02-2021
+demencia,estacionalidad,segmented (pendiente),"2 quiebre(s); Davies p=0,000",1,11-2019,08-2018,02-2021
+demencia,estacionalidad,segmented (pendiente),"2 quiebre(s); Davies p=0,000",2,05-2025,05-2024,12-2025
+demencia,estacionalidad + pandemia,strucchange (nivel + pendiente),1 quiebre(s),1,03-2021,01-2021,07-2023
+demencia,estacionalidad + pandemia,strucchange (nivel + pendiente),2 quiebre(s) [óptimo BIC],1,12-2015,11-2015,09-2016
+demencia,estacionalidad + pandemia,strucchange (nivel + pendiente),2 quiebre(s) [óptimo BIC],2,03-2021,01-2021,09-2022
+demencia,estacionalidad + pandemia,segmented (pendiente),"1 quiebre(s); Davies p=0,000",1,04-2020,08-2018,12-2021
+demencia,estacionalidad + pandemia,segmented (pendiente),"2 quiebre(s); Davies p=0,000",1,03-2015,08-2014,10-2015
+demencia,estacionalidad + pandemia,segmented (pendiente),"2 quiebre(s); Davies p=0,000",2,11-2019,09-2018,01-2021
+ACV,estacionalidad,strucchange (nivel + pendiente),1 quiebre(s) [óptimo BIC],1,03-2020,01-2020,02-2023
+ACV,estacionalidad,segmented (pendiente),"1 quiebre(s); Davies p=0,010",1,06-2019,05-2017,06-2021
+ACV,estacionalidad,segmented (pendiente),"2 quiebre(s); Davies p=0,010",1,10-2019,08-2018,11-2020
+ACV,estacionalidad,segmented (pendiente),"2 quiebre(s); Davies p=0,010",2,08-2022,05-2021,11-2023
+ACV,estacionalidad + pandemia,strucchange (nivel + pendiente),1 quiebre(s) [óptimo BIC],1,02-2022,11-2021,07-2022
+ACV,estacionalidad + pandemia,segmented (pendiente),"1 quiebre(s); Davies p=0,000",1,10-2020,05-2019,03-2022
+ACV,estacionalidad + pandemia,segmented (pendiente),"2 quiebre(s); Davies p=0,000",1,05-2021,07-2020,02-2022
+ACV,estacionalidad + pandemia,segmented (pendiente),"2 quiebre(s); Davies p=0,000",2,11-2022,08-2021,02-2024

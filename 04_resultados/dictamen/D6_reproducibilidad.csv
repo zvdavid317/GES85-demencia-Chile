@@ -1,0 +1,12 @@
+dato,valor_txt
+Meses en el modelo,144
+Meses antes del GES,69
+Grupos de edad,10
+Celdas posibles (mes × sexo × edad),2880
+Celdas en el modelo de especificidad (con al menos una muerte por demencia),1928
+Celdas en el modelo de mortalidad,2880
+Rezago de Driscoll–Kraay (floor(4·(T/100)^(2/9))),4
+"Ljung–Box (12 rezagos), residuos mensuales, especificidad: p",0.2186
+"Ljung–Box (12 rezagos), residuos mensuales, mortalidad: p",0.0016
+"Dispersión de Pearson, especificidad",1.0329
+Grupos de edad (detalle),40-44; 45-49; 50-54; 55-59; 60-64; 65-69; 70-74; 75-79; 80-84; 85+

@@ -1,0 +1,65 @@
+ARCHIVO: DEFUNCIONES_DEIS_2022.xlsx
+Filas: 136.972 | Columnas: 27
+
+== AÑO | numérico (leído como texto) | faltantes: 0 (0.00%) | distintos: 1
+   valores: 2022.0=136972
+== FECHA_DEF | numérico (leído como texto) | faltantes: 2 (0.00%) | distintos: 365
+   ejemplos: 44652.0 | 44612.0 | 44730.0 | 44826.0 | 44631.0 | 44864.0 | 44764.0 | 44599.0 | 44846.0 | 44924.0 | 44608.0 | 44568.0
+   rango: 44562 a 44926
+== SEXO_NOMBRE | texto | faltantes: 0 (0.00%) | distintos: 3
+   valores: Hombre=71687; Mujer=65278; Indeterminado=7
+== EDAD_TIPO | numérico (leído como texto) | faltantes: 3 (0.00%) | distintos: 4
+   valores: 1.0=135859; 3.0=436; 4.0=423; 2.0=251
+== EDAD_CANT | numérico (leído como texto) | faltantes: 3 (0.00%) | distintos: 114
+   ejemplos: 101.0 | 98.0 | 94.0 | 96.0 | 97.0 | 100.0 | 103.0 | 88.0 | 93.0 | 99.0 | 82.0 | 92.0
+   rango: 1 a 121
+== COD_COMUNA | numérico (leído como texto) | faltantes: 0 (0.00%) | distintos: 339
+   ejemplos: 14101.0 | 7101.0 | 4101.0 | 15101.0 | 13102.0 | 7407.0 | 9209.0 | 10305.0 | 13129.0 | 13101.0 | 13106.0 | 8107.0
+   rango: 1101 a 16305
+== COMUNA | texto | faltantes: 0 (0.00%) | distintos: 339
+   ejemplos: Valdivia | Talca | La Serena | Arica | Cerrillos | Villa Alegre | Renaico | Río Negro | San Joaquín | Santiago | Estación Central | Penco
+== NOMBRE_REGION | texto | faltantes: 0 (0.00%) | distintos: 16
+   valores: Metropolitana de Santiago=49967; De Valparaíso=16473; Del Bíobío=12785; Del Maule=8967; De La Araucanía=8513; Del Libertador B. O'Higgins=7520; De Los Lagos=7163; De Coquimbo=5892; De Ñuble=4524; De Antofagasta=3752; De Los Ríos=3648; De Atacama=1981; De Tarapacá=1975; De Arica y Parinacota=1863; De Magallanes y de La Antártica Chilena=1254; De Aisén del Gral. C. Ibáñez del Campo=695
+== DIAG1 | texto | faltantes: 136.972 (100.00%) | distintos: 0
+   valores: 
+== CAPITULO_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 20
+   valores: I00-I99=33503; C00-D48=29931; J00-J99=13560; U00-U99=13433; K00-K93=9517; S00-T98=9049; G00-G99=5722; E00-E90=5691; N00-N99=3613; R00-R99=3279; F00-F99=3240; A00-B99=2673; L00-L99=1054; M00-M99=760; Q00-Q99=662; D50-D89=649; P00-P96=568; O00-O99=56; H60-H95=9; H00-H59=3
+== GLOSA_CAPITULO_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 20
+   valores: Enfermedades del sistema circulatorio=33503; Tumores [Neoplasias]=29931; Enfermedades del sistema respiratorio=13560; Códigos para propósitos especiales=13433; Enfermedades del sistema digestivo=9517; Traumatismos, envenenamientos y algunas otras consecuencias de causas externas=9049; Enfermedades del sistema nervioso central=5722; Enfermedades endocrinas, nutricionales y metabólicas=5691; Enfermedades del sistema genitourinario=3613; Síntomas, signos y hallazgos anormales clínicos y de laboratorio, no clasificados en otra parte=3279; Trastornos mentales y del comportamiento=3240; Ciertas enfermedades infecciosas y parasitarias=2673; Enfermedades de la piel y del tejido subcutáneo=1054; Enfermedades del sistema osteomuscular y del tejido conjuntivo=760; Malformaciones congénitas, deformidades y anomalías cromosómicas=662; Enfermedades de la sangre y de los órganos hematopoyéticos, y ciertos trastornos que afectan el mecanismo de la inmunidad=649; Ciertas afecciones originadas en el período perinatal=568; Embarazo, parto y puerperio=56; Enfermedades del oído y de la apófisis mastoides=9; Enfermedades del ojo y sus anexos=3
+== CODIGO_GRUPO_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 180
+   ejemplos: A30-A49 | E70-E90 | D55-D59 | C43-C44 | E10-E14 | C45-C49 | C64-C68 | C15-C26 | C81-C96 | A00-A09 | I20-I25 | C00-C14
+== GLOSA_GRUPO_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 180
+   ejemplos: Otras enfermedades bacterianas | Trastornos metabólicos | Anemias hemolíticas | Melanoma y otros tumores malignos de la piel | Diabetes mellitus | Tumores malignos de los tejidos mesoteliales y de los tejidos blandos | Tumores malignos de las vías urinarias | Tumores malignos de los órganos digestivos | Tumores [neoplasias] malignos del tejido linfático, de los órganos hematopoyéticos y de tejidos afines | Enfermedades infecciosas intestinales | Enfermedades isquémicas del corazón | Tumores malignos del labio, de la cavidad bucal y de la faringe
+== CODIGO_CATEGORIA_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 779
+   ejemplos: A41 | E87 | D58 | C44 | E11 | C49 | C64 | C26 | C25 | C85 | A09 | I25
+   >> parece CIE-10: con punto 0.0% | largo 3:136972 | con X final 0.0% | ej. demencia/ACV: F01 F03 G30 G31 I60 I61 I62 I63 I64
+== GLOSA_CATEGORIA_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 778
+   ejemplos: Otras septicemias | Otros trastornos de los líquidos, de los electrólitos y del equilibrio ácido-básico | Otras anemias hemolíticas hereditarias | Otros tumores malignos de la piel | Diabetes mellitus no insulinodependiente | Tumor maligno de otros tejidos conjuntivos y de tejidos blandos | Tumor maligno del riñón, excepto de la pelvis renal | Tumor maligno de otros sitios y de los mal definidos de los órganos digestivos | Tumor maligno del páncreas | Linfoma no Hodgkin de otro tipo y el no especificado | Otras gastroenteritis y colitis de origen infeccioso y no especificado | Enfermedad isquémica crónica del corazón
+== CODIGO_SUBCATEGORIA_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 1.985
+   ejemplos: A419 | E875 | D589 | C449 | E117 | C499 | C64X | C269 | C259 | C859 | A099 | I259
+   >> parece CIE-10: con punto 0.0% | largo 4:136972 | con X final 17.2% | ej. demencia/ACV: F010 F011 F012 F013 F019 F03X G309 G310 G311 G312 G318 G319 I600 I601 I602 I603 I604 I607 I608 I609 I610 I611 I612 I613 I614
+== GLOSA_SUBCATEGORIA_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 1.984
+   ejemplos: SEPTICEMIA NO ESPECIFICADA | HIPERPOTASEMIA | ANEMIA HEMOLÍTICA HEREDITARIA SIN OTRA ESPECIFICACIÓN | TUMOR MALIGNO DE LA PIEL SITIO NO ESPECIFICADO | DIABETES MELLITUS NO INSULINODEPENDIENTE CON COMPLICACIONES MÚLTIPLES | TUMOR MALIGNO DEL TEJIDO CONJUNTIVO Y TEJIDO BLANDO DE SITIO NO ESPECIFICADO | TUMOR MALIGNO DEL RIÑÓN EXCEPTO DE LA PELVIS RENAL | TUMOR MALIGNO DE SITIOS MAL DEFINIDOS DE LOS ÓRGANOS DIGESTIVOS | TUMOR MALIGNO DEL PÁNCREAS PARTE NO ESPECIFICADA | LINFOMA NO HODGKIN NO ESPECIFICADO | GASTROENTERITIS Y COLITIS DE ORIGEN NO ESPECIFICADO | ENFERMEDAD ISQUEMICA CRONICA DEL CORAZÓN NO ESPECIFICADA
+== DIAG2 | texto | faltantes: 127.923 (93.39%) | distintos: 408
+   ejemplos: V294 | X649 | V645 | X959 | V595 | X709 | X499 | W226 | W206 | X700 | W269 | X590
+   >> parece CIE-10: con punto 0.0% | largo 4:9049 | con X final 0.0% | ej. demencia/ACV: 
+== CAPITULO_DIAG2 | texto | faltantes: 127.923 (93.39%) | distintos: 1
+   valores: V01-Y98=9049
+== GLOSA_CAPITULO_DIAG2 | texto | faltantes: 127.923 (93.39%) | distintos: 1
+   valores: Causas externas de morbilidad y de mortalidad=9049
+== CODIGO_GRUPO_DIAG2 | texto | faltantes: 127.923 (93.39%) | distintos: 31
+   ejemplos: V20-V29 | X60-X84 | V60-V69 | X85-Y09 | V50-V59 | X40-X49 | W20-W49 | X58-X59 | W00-W19 | V40-V49 | X10-X19 | V70-V79
+== GLOSA_GRUPO_DIAG2 | texto | faltantes: 127.923 (93.39%) | distintos: 31
+   ejemplos: Motociclista lesionado en accidente de transporte | Lesiones autoinfligidas intencionalmente | Ocupante de vehículo de transporte pesado  lesionado en accidente de transporte | Agresiones | Ocupante de camioneta o furgoneta  lesionado en accidente de transporte | Envenenamiento accidental por, y exposicion a sustancias nocivas | Exposición a fuerzas mecánicas inanimadas | Exposición accidental a otros factores y a los no especificados | Caídas | Ocupante de automovil  lesionado en accidente de transporte | Contacto con calor y sustancias calientes | Ocupante de autobús   lesionado en accidente de transporte
+== CODIGO_CATEGORIA_DIAG2 | texto | faltantes: 127.923 (93.39%) | distintos: 172
+   ejemplos: V29 | X64 | V64 | X95 | V59 | X70 | X49 | W22 | W20 | W26 | X59 | W17
+   >> parece CIE-10: con punto 0.0% | largo 3:9049 | con X final 0.0% | ej. demencia/ACV: 
+== GLOSA_CATEGORIA_DIAG2 | texto | faltantes: 127.923 (93.39%) | distintos: 172
+   ejemplos: Motociclista lesionado en otros accidentes de transporte, y en los no especificados | Envenenamiento autoinfligido intencionalmente por, y exposición a otras drogas, medicamentos y sustancias biológicas, y los no especificados | Ocupante de vehículo de transporte pesado lesionado por colisión con otro vehículo de transporte pesado o autobús | Agresión con disparo de otras armas de fuego, y las no especificadas | Ocupante de camioneta o furgoneta lesionado en otros accidentes de transporte, y en los no especificados | Lesión autoinfligida intencionalmente por ahorcamiento, estrangulamiento o sofocación | Envenenamiento accidental por, y exposición a otros productos químicos y sustancias nocivas, y los no especificados | Golpe contra o golpeado por otros objetos | Golpe por objeto arrojado, proyectado o que cae | Contacto con otros objetos afilados | Exposición a factores no especificados | Otras caídas de un nivel a otro
+== CODIGO_SUBCATEGORIA_DIAG2 | texto | faltantes: 127.923 (93.39%) | distintos: 408
+   ejemplos: V294 | X649 | V645 | X959 | V595 | X709 | X499 | W226 | W206 | X700 | W269 | X590
+   >> parece CIE-10: con punto 0.0% | largo 4:9049 | con X final 0.0% | ej. demencia/ACV: 
+== GLOSA_SUBCATEGORIA_DIAG2 | texto | faltantes: 127.923 (93.39%) | distintos: 408
+   ejemplos: CONDUCTOR(A) DE MOTOCICLETA LESIONADO(A) POR COLISIÓN CON OTROS VEHÍCULOS DE MOTOR Y CON LOS NO ESPECIFICADOS EN ACCIDENTE DE TRÁNSITO | ENVENENAMIENTO AUTOINFLIGIDO INTENCIONALMENTE POR Y EXPOSICIÓN A OTRAS DROGAS MEDICAMENTOS Y SUSTANCIAS BIOLÓGICAS Y A LOS NO ESPECIFICADOS OCURRIDOS EN UN LUGAR NO ESPECIFICADO | CONDUCTOR(A) DE VEHÍCULO DE TRANSPORTE PESADO LESIONADO(A) POR COLISIÓN CON OTRO VEHÍCULO DE TRANSPORTE PESADO O CON AUTOBÚS EN ACCIDENTE DE TRÁNSITO | AGRESIÓN CON DISPARO DE OTRAS ARMAS DE FUEGO Y DE LAS NO ESPECIFICADAS OCURRIDA EN UN LUGAR NO ESPECIFICADO | PASAJERO(A) DE CAMIONETA O FURGONETA LESIONADO(A) POR COLISIÓN CON OTROS VEHÍCULOS DE MOTOR Y CON LOS NO ESPECIFICADOS EN ACCIDENTE DE TRÁNSITO | LESIÓN AUTOINFLIGIDA INTENCIONALMENTE POR AHORCAMIENTO ESTRANGULAMIENTO O SOFOCACIÓN EN UN LUGAR NO ESPECIFICADO | ENVENENAMIENTO ACCIDENTAL POR Y EXPOSICIÓN A OTROS PRODUCTOS QUÍMICOS Y SUSTANCIAS NOCIVAS Y A LOS NO ESPECIFICADOS OCURRIDOS EN UN LUGAR NO ESPECIFICADO | GOLPE CONTRA O GOLPEADO(A) POR OTROS OBJETOS OCURRIDO EN UN ÁREA INDUSTRIAL O DE LA CONSTRUCCIÓN | GOLPE POR OBJETO ARROJADO PROYECTADO O QUE CAE OCURRIDO EN UN ÁREA INDUSTRIAL O DE LA CONSTRUCCIÓN | LESIÓN AUTOINFLIGIDA INTENCIONALMENTE POR AHORCAMIENTO ESTRANGULAMIENTO O SOFOCACIÓN EN UNA VIVIENDA | CONTACTO CON OBJETOS PUNTIAGUDOS NO ESPECIFICADOS | EXPOSICIÓN A FACTORES NO ESPECIFICADOS QUE CAUSAN FRACTURAS
+== LUGAR_DEFUNCION | texto | faltantes: 0 (0.00%) | distintos: 3
+   valores: Casa habitación=69390; Hospital o Clínica=58138; Otro=9444

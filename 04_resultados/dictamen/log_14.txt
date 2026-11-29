@@ -1,0 +1,196 @@
+Control de totales mensuales frente a la etapa 2: OK (156 meses)
+
+Modelo principal reconstruido: OK
+
+
+########## D1. CONTRASTE CON DIABETES EN SENSIBILIDAD ##########
+Contraste principal con diabetes = A5 del script 11: OK
+   analisis                                    resultado                                  termino                       txt                        
+1  Modelo principal (ene-2014 a dic-2025)      Especificidad demencia                     Cambio de pendiente (por año) 1,077 (1,047–1,109) p<0,001
+2  Modelo principal (ene-2014 a dic-2025)      Control: diabetes especificada             Cambio de pendiente (por año) 1,037 (1,003–1,072) p=0,035
+3  Modelo principal (ene-2014 a dic-2025)      Contraste demencia / diabetes especificada Cambio de pendiente (por año) 1,039 (0,993–1,087) p=0,098
+4  Sin 2024–2025 (preliminares)                Especificidad demencia                     Cambio de pendiente (por año) 1,094 (1,059–1,130) p<0,001
+5  Sin 2024–2025 (preliminares)                Control: diabetes especificada             Cambio de pendiente (por año) 1,076 (1,042–1,112) p<0,001
+6  Sin 2024–2025 (preliminares)                Contraste demencia / diabetes especificada Cambio de pendiente (por año) 1,016 (0,968–1,067) p=0,518
+7  Sin 2020–2021 (pandemia)                    Especificidad demencia                     Cambio de pendiente (por año) 1,076 (1,042–1,111) p<0,001
+8  Sin 2020–2021 (pandemia)                    Control: diabetes especificada             Cambio de pendiente (por año) 1,023 (0,980–1,068) p=0,293
+9  Sin 2020–2021 (pandemia)                    Contraste demencia / diabetes especificada Cambio de pendiente (por año) 1,051 (1,002–1,102) p=0,039
+10 Sin mar-2020 a dic-2022 (pandemia completa) Especificidad demencia                     Cambio de pendiente (por año) 1,072 (1,040–1,105) p<0,001
+11 Sin mar-2020 a dic-2022 (pandemia completa) Control: diabetes especificada             Cambio de pendiente (por año) 1,030 (0,991–1,069) p=0,129
+12 Sin mar-2020 a dic-2022 (pandemia completa) Contraste demencia / diabetes especificada Cambio de pendiente (por año) 1,041 (0,994–1,091) p=0,091
+13 Sin oct-2019 a feb-2020 (estallido social)  Especificidad demencia                     Cambio de pendiente (por año) 1,080 (1,040–1,121) p<0,001
+14 Sin oct-2019 a feb-2020 (estallido social)  Control: diabetes especificada             Cambio de pendiente (por año) 1,018 (0,973–1,066) p=0,436
+15 Sin oct-2019 a feb-2020 (estallido social)  Contraste demencia / diabetes especificada Cambio de pendiente (por año) 1,060 (1,006–1,117) p=0,028
+16 Intervención en ene-2020                    Especificidad demencia                     Cambio de pendiente (por año) 1,077 (1,045–1,110) p<0,001
+17 Intervención en ene-2020                    Control: diabetes especificada             Cambio de pendiente (por año) 1,030 (0,991–1,069) p=0,134
+18 Intervención en ene-2020                    Contraste demencia / diabetes especificada Cambio de pendiente (por año) 1,046 (0,996–1,099) p=0,074
+19 R54 en el denominador de la demencia        Especificidad demencia                     Cambio de pendiente (por año) 1,043 (1,015–1,072) p=0,002
+20 R54 en el denominador de la demencia        Control: diabetes especificada             Cambio de pendiente (por año) 1,037 (1,003–1,072) p=0,035
+21 R54 en el denominador de la demencia        Contraste demencia / diabetes especificada Cambio de pendiente (por año) 1,006 (0,963–1,052) p=0,781
+22 Tendencia previa desde ene-2016             Especificidad demencia                     Cambio de pendiente (por año) 1,086 (1,049–1,124) p<0,001
+23 Tendencia previa desde ene-2016             Control: diabetes especificada             Cambio de pendiente (por año) 1,045 (0,995–1,097) p=0,082
+24 Tendencia previa desde ene-2016             Contraste demencia / diabetes especificada Cambio de pendiente (por año) 1,039 (0,996–1,085) p=0,074
+25 Tendencia previa desde ene-2017             Especificidad demencia                     Cambio de pendiente (por año) 1,129 (1,093–1,166) p<0,001
+26 Tendencia previa desde ene-2017             Control: diabetes especificada             Cambio de pendiente (por año) 1,138 (1,086–1,194) p<0,001
+27 Tendencia previa desde ene-2017             Contraste demencia / diabetes especificada Cambio de pendiente (por año) 0,992 (0,925–1,063) p=0,813
+28 Mujeres                                     Especificidad demencia                     Cambio de pendiente (por año) 1,077 (1,042–1,113) p<0,001
+29 Mujeres                                     Control: diabetes especificada             Cambio de pendiente (por año) 1,026 (0,984–1,070) p=0,228
+30 Mujeres                                     Contraste demencia / diabetes especificada Cambio de pendiente (por año) 1,050 (0,993–1,110) p=0,088
+31 Hombres                                     Especificidad demencia                     Cambio de pendiente (por año) 1,077 (1,037–1,120) p<0,001
+32 Hombres                                     Control: diabetes especificada             Cambio de pendiente (por año) 1,048 (1,014–1,083) p=0,005
+33 Hombres                                     Contraste demencia / diabetes especificada Cambio de pendiente (por año) 1,028 (0,981–1,077) p=0,243
+34 Diabetes con escalón en ene-2018            Especificidad demencia                     Cambio de pendiente (por año) 1,077 (1,047–1,109) p<0,001
+35 Diabetes con escalón en ene-2018            Control: diabetes especificada             Cambio de pendiente (por año) 1,012 (0,961–1,066) p=0,656
+36 Diabetes con escalón en ene-2018            Contraste demencia / diabetes especificada Cambio de pendiente (por año) 1,065 (0,999–1,135) p=0,054
+37 Driscoll–Kraay con rezago de 12 meses       Especificidad demencia                     Cambio de pendiente (por año) 1,077 (1,045–1,111) p<0,001
+38 Driscoll–Kraay con rezago de 12 meses       Control: diabetes especificada             Cambio de pendiente (por año) 1,037 (1,001–1,074) p=0,043
+39 Driscoll–Kraay con rezago de 12 meses       Contraste demencia / diabetes especificada Cambio de pendiente (por año) 1,039 (0,997–1,083) p=0,068
+Diabetes 2025, diferencia con su valor esperado sin GES: +7,3 pp (1,8 a 12,7) 
+
+
+########## D2. TASAS DE DEMENCIA ESPECIFICADA Y NO ESPECIFICADA ##########
+   ventana               resultado                                      termino                        txt                
+1  Principal (2014–2025) Demencia especificada (G30, F01, G31.0, G31.8) Tendencia previa (por año)     0,998 (0,982–1,014)
+2  Principal (2014–2025) Demencia especificada (G30, F01, G31.0, G31.8) Cambio de nivel (oct-2019)     0,931 (0,854–1,015)
+3  Principal (2014–2025) Demencia especificada (G30, F01, G31.0, G31.8) Cambio de pendiente (por año)  1,094 (1,071–1,118)
+4  Principal (2014–2025) Demencia especificada (G30, F01, G31.0, G31.8) Tendencia posterior (por año)  1,092 (1,076–1,109)
+5  Principal (2014–2025) Demencia especificada (G30, F01, G31.0, G31.8) Pandemia (mar-2020 a dic-2022) 1,098 (1,022–1,180)
+6  Principal (2014–2025) Demencia no especificada (F03, G31.1, G31.9)   Tendencia previa (por año)     1,022 (0,989–1,057)
+7  Principal (2014–2025) Demencia no especificada (F03, G31.1, G31.9)   Cambio de nivel (oct-2019)     1,001 (0,908–1,103)
+8  Principal (2014–2025) Demencia no especificada (F03, G31.1, G31.9)   Cambio de pendiente (por año)  1,018 (0,984–1,054)
+9  Principal (2014–2025) Demencia no especificada (F03, G31.1, G31.9)   Tendencia posterior (por año)  1,041 (1,028–1,054)
+10 Principal (2014–2025) Demencia no especificada (F03, G31.1, G31.9)   Pandemia (mar-2020 a dic-2022) 1,049 (1,010–1,089)
+11 Principal (2014–2025) No especificada + senilidad (R54)              Tendencia previa (por año)     0,983 (0,955–1,012)
+12 Principal (2014–2025) No especificada + senilidad (R54)              Cambio de nivel (oct-2019)     1,007 (0,922–1,100)
+13 Principal (2014–2025) No especificada + senilidad (R54)              Cambio de pendiente (por año)  1,052 (1,020–1,085)
+14 Principal (2014–2025) No especificada + senilidad (R54)              Tendencia posterior (por año)  1,034 (1,022–1,047)
+15 Principal (2014–2025) No especificada + senilidad (R54)              Pandemia (mar-2020 a dic-2022) 1,053 (1,012–1,095)
+16 Principal (2014–2025) Alzheimer (G30)                                Tendencia previa (por año)     0,990 (0,974–1,006)
+17 Principal (2014–2025) Alzheimer (G30)                                Cambio de nivel (oct-2019)     0,939 (0,861–1,024)
+18 Principal (2014–2025) Alzheimer (G30)                                Cambio de pendiente (por año)  1,097 (1,074–1,121)
+19 Principal (2014–2025) Alzheimer (G30)                                Tendencia posterior (por año)  1,086 (1,070–1,103)
+20 Principal (2014–2025) Alzheimer (G30)                                Pandemia (mar-2020 a dic-2022) 1,114 (1,032–1,203)
+21 Inicio en 2016        Demencia especificada (G30, F01, G31.0, G31.8) Tendencia previa (por año)     1,023 (1,005–1,042)
+22 Inicio en 2016        Demencia especificada (G30, F01, G31.0, G31.8) Cambio de nivel (oct-2019)     0,892 (0,820–0,971)
+23 Inicio en 2016        Demencia especificada (G30, F01, G31.0, G31.8) Cambio de pendiente (por año)  1,069 (1,045–1,094)
+24 Inicio en 2016        Demencia especificada (G30, F01, G31.0, G31.8) Tendencia posterior (por año)  1,094 (1,078–1,110)
+25 Inicio en 2016        Demencia especificada (G30, F01, G31.0, G31.8) Pandemia (mar-2020 a dic-2022) 1,103 (1,029–1,183)
+26 Inicio en 2016        Demencia no especificada (F03, G31.1, G31.9)   Tendencia previa (por año)     1,063 (1,029–1,098)
+27 Inicio en 2016        Demencia no especificada (F03, G31.1, G31.9)   Cambio de nivel (oct-2019)     0,933 (0,870–1,001)
+28 Inicio en 2016        Demencia no especificada (F03, G31.1, G31.9)   Cambio de pendiente (por año)  0,981 (0,947–1,016)
+29 Inicio en 2016        Demencia no especificada (F03, G31.1, G31.9)   Tendencia posterior (por año)  1,043 (1,030–1,055)
+30 Inicio en 2016        Demencia no especificada (F03, G31.1, G31.9)   Pandemia (mar-2020 a dic-2022) 1,055 (1,018–1,094)
+31 Inicio en 2017        Demencia especificada (G30, F01, G31.0, G31.8) Tendencia previa (por año)     1,014 (0,981–1,047)
+32 Inicio en 2017        Demencia especificada (G30, F01, G31.0, G31.8) Cambio de nivel (oct-2019)     0,898 (0,821–0,982)
+33 Inicio en 2017        Demencia especificada (G30, F01, G31.0, G31.8) Cambio de pendiente (por año)  1,080 (1,043–1,117)
+34 Inicio en 2017        Demencia especificada (G30, F01, G31.0, G31.8) Tendencia posterior (por año)  1,094 (1,078–1,111)
+35 Inicio en 2017        Demencia especificada (G30, F01, G31.0, G31.8) Pandemia (mar-2020 a dic-2022) 1,104 (1,028–1,185)
+36 Inicio en 2017        Demencia no especificada (F03, G31.1, G31.9)   Tendencia previa (por año)     1,093 (1,061–1,126)
+37 Inicio en 2017        Demencia no especificada (F03, G31.1, G31.9)   Cambio de nivel (oct-2019)     0,901 (0,846–0,961)
+38 Inicio en 2017        Demencia no especificada (F03, G31.1, G31.9)   Cambio de pendiente (por año)  0,954 (0,924–0,985)
+39 Inicio en 2017        Demencia no especificada (F03, G31.1, G31.9)   Tendencia posterior (por año)  1,043 (1,030–1,056)
+40 Inicio en 2017        Demencia no especificada (F03, G31.1, G31.9)   Pandemia (mar-2020 a dic-2022) 1,056 (1,021–1,092)
+                                       resultado observado ajustado contrafactual razon razon_li razon_ls
+1 Demencia especificada (G30, F01, G31.0, G31.8)      4346 4451.096      2851.522 1.561    1.352    1.801
+2   Demencia no especificada (F03, G31.1, G31.9)      2807 2921.173      2629.705 1.111    0.843    1.436
+
+
+########## D3. MUERTES ANUALES POR SUBTIPO Y R54 ##########
+   anio demencia_total especificada no_especificada alzheimer senilidad_R54 pct_especificada pct_especificada_con_R54
+1  2013           3622         2151            1471      1756           449             59.4                     52.8
+2  2014           3433         1933            1500      1765           470             56.3                     49.5
+3  2015           3255         1981            1274      1823           395             60.9                     54.3
+4  2016           3378         1919            1459      1750           418             56.8                     50.6
+5  2017           3654         2099            1555      1902           342             57.4                     52.5
+6  2018           4038         2290            1748      2013           235             56.7                     53.6
+7  2019           4185         2255            1930      2036           204             53.9                     51.4
+8  2020           4429         2421            2008      2180           198             54.7                     52.3
+9  2021           5290         3011            2279      2711           189             56.9                     55.0
+10 2022           5908         3447            2461      3105           211             58.3                     56.3
+11 2023           5984         3540            2444      3120           147             59.2                     57.7
+12 2024           6776         3965            2811      3460           179             58.5                     57.0
+13 2025           7153         4346            2807      3810           169             60.8                     59.4
+
+
+########## D4. DIABETES POR CÓDIGO, 2016–2019 ##########
+   causa4 2016 2017 2018 2019 cambio_2017_2018
+1    E119 1495 1470  474  448             -996
+2    E149 1187 1091  453  463             -638
+3    E116   69  144  393  478              249
+4    E112  712  752  506  429             -246
+5    E146   45   83  259  279              176
+6    E142  544  446  382  313              -64
+7    E115  166  162   99   89              -63
+8    E117   76  108  156  143               48
+9    E129   33   38    1    1              -37
+10   E145  188  146  122  111              -24
+11   E147   59  104  128  120               24
+12   E111   37   39   48   40                9
+13   E113    3   10    1    2               -9
+14   E106    1    3   10   12                7
+15   E110   31   27   21   24               -6
+16   E141   76   52   58   62                6
+17   E109   14   19   24   18                5
+18   E118    0    0    5    4                5
+19   E148    0    0    5    2                5
+20   E102    6    6    2    6               -4
+   c3 2016 2017 2018 2019
+1 E10   25   41   39   40
+2 E11 2590 2713 1704 1659
+3 E12   51   47    2    1
+4 E14 2130 1949 1438 1379
+
+
+########## D5. CON Y SIN 2024–2025 ##########
+  resultado                                  ventana       txt                
+1 Especificidad demencia                     Con 2024–2025 1,077 (1,047–1,109)
+2 Especificidad demencia                     Sin 2024–2025 1,094 (1,059–1,130)
+3 Mortalidad por demencia                    Con 2024–2025 1,062 (1,039–1,086)
+4 Mortalidad por demencia                    Sin 2024–2025 1,080 (1,052–1,110)
+5 Control: causas bien definidas             Con 2024–2025 0,931 (0,894–0,970)
+6 Control: causas bien definidas             Sin 2024–2025 0,993 (0,960–1,027)
+7 Contraste demencia / diabetes especificada Con 2024–2025 1,039 (0,993–1,087)
+8 Contraste demencia / diabetes especificada Sin 2024–2025 1,016 (0,968–1,067)
+
+
+########## D6. REPRODUCIBILIDAD ##########
+   dato                                                                        valor_txt                                                         
+1  Meses en el modelo                                                          144                                                               
+2  Meses antes del GES                                                         69                                                                
+3  Grupos de edad                                                              10                                                                
+4  Celdas posibles (mes × sexo × edad)                                         2880                                                              
+5  Celdas en el modelo de especificidad (con al menos una muerte por demencia) 1928                                                              
+6  Celdas en el modelo de mortalidad                                           2880                                                              
+7  Rezago de Driscoll–Kraay (floor(4·(T/100)^(2/9)))                           4                                                                 
+8  Ljung–Box (12 rezagos), residuos mensuales, especificidad: p                0.2186                                                            
+9  Ljung–Box (12 rezagos), residuos mensuales, mortalidad: p                   0.0016                                                            
+10 Dispersión de Pearson, especificidad                                        1.0329                                                            
+11 Grupos de edad (detalle)                                                    40-44; 45-49; 50-54; 55-59; 60-64; 65-69; 70-74; 75-79; 80-84; 85+
+
+R version 4.3.3 (2024-02-29)
+Platform: x86_64-pc-linux-gnu (64-bit)
+Running under: Ubuntu 24.04.5 LTS
+
+Matrix products: default
+BLAS:   /usr/lib/x86_64-linux-gnu/blas/libblas.so.3.12.0 
+LAPACK: /usr/lib/x86_64-linux-gnu/lapack/liblapack.so.3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8        LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8    LC_PAPER=C.UTF-8       LC_NAME=C             
+ [9] LC_ADDRESS=C           LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: America/Santiago
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] readr_2.1.5 tidyr_1.3.1 dplyr_1.1.4
+
+loaded via a namespace (and not attached):
+ [1] crayon_1.5.2     vctrs_0.6.5      cli_3.6.2        rlang_1.1.3      purrr_1.0.2      generics_0.1.3   glue_1.7.0       zoo_1.8-12       bit_4.0.5        hms_1.1.3        fansi_1.0.5     
+[12] grid_4.3.3       tibble_3.2.1     MASS_7.3-60.0.1  tzdb_0.4.0       lifecycle_1.0.4  compiler_4.3.3   sandwich_3.1-0   pkgconfig_2.0.3  lattice_0.22-5   R6_2.5.1         tidyselect_1.2.0
+[23] utf8_1.2.4       parallel_4.3.3   vroom_1.6.5      pillar_1.9.0     magrittr_2.0.3   withr_2.5.0      tools_4.3.3      bit64_4.0.5     
+
+Fin del script 14.

@@ -1,0 +1,31 @@
+causa4,n_2013,n_2014,esperado_2014,exceso_2014,z,descripcion,lista
+I48X,761,0,780.8,-780.8,-27.9,Fibrilación y aleteo auricular (sin subcategoría),mayores descensos
+I251,943,285,967.6,-682.6,-21.9,Enfermedad cardíaca aterosclerótica,mayores descensos
+I500,507,213,520.2,-307.2,-13.5,Insuficiencia cardíaca congestiva,mayores descensos
+E116,361,79,370.4,-291.4,-15.1,DM no insulinodependiente con otras complicaciones especificadas,mayores descensos
+E146,291,32,298.6,-266.6,-15.4,DM no especificada con otras complicaciones especificadas,mayores descensos
+I694,1645,1434,1687.9,-253.9,-6.2,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I694",mayores descensos
+I509,743,553,762.4,-209.4,-7.6,"Insuficiencia cardíaca, no especificada",mayores descensos
+J984,252,138,258.6,-120.6,-7.5,NA,mayores descensos
+F012,123,6,126.2,-120.2,-10.7,Demencia vascular subcortical,mayores descensos
+C97X,113,0,115.9,-115.9,-10.8,Tumores malignos de sitios múltiples independientes (primarios),mayores descensos
+G20X,587,496,602.3,-106.3,-4.3,NA,mayores descensos
+L899,148,48,151.9,-103.9,-8.4,NA,mayores descensos
+K746,702,617,720.3,-103.3,-3.8,NA,mayores descensos
+I64X,1934,1897,1984.4,-87.4,-2,ACV no especificado como hemorrágico o isquémico,mayores descensos
+F019,167,85,171.4,-86.4,-6.6,"Demencia vascular, no especificada",mayores descensos
+I259,207,1024,212.4,811.6,55.7,"Enfermedad isquémica crónica del corazón, no especificada",mayores aumentos
+I489,0,764,0,764,764,"Fibrilación y aleteo auricular, no especificado",mayores aumentos
+E119,451,926,462.8,463.2,21.5,DM no insulinodependiente sin mención de complicación,mayores aumentos
+I110,990,1427,1015.8,411.2,12.9,Enfermedad cardíaca hipertensiva con insuficiencia cardíaca,mayores aumentos
+E149,418,732,428.9,303.1,14.6,DM no especificada sin mención de complicación,mayores aumentos
+I10X,1258,1582,1290.8,291.2,8.1,Hipertensión esencial (primaria),mayores aumentos
+I619,1156,1306,1186.1,119.9,3.5,"Hemorragia intraencefálica, no especificada",mayores aumentos
+R98X,5,120,5.1,114.9,50.9,Muerte sin asistencia,mayores aumentos
+C679,314,414,322.2,91.8,5.1,NA,mayores aumentos
+T71X,509,610,522.3,87.7,3.8,NA,mayores aumentos
+L089,2,89,2.1,86.9,60,NA,mayores aumentos
+J690,309,403,317.1,85.9,4.8,NA,mayores aumentos
+C64X,487,585,499.7,85.3,3.8,NA,mayores aumentos
+C809,406,499,416.6,82.4,4,NA,mayores aumentos
+J988,20,99,20.5,78.5,17.3,NA,mayores aumentos

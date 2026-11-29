@@ -1,0 +1,65 @@
+ARCHIVO: DEFUNCIONES_DEIS_2023.xlsx
+Filas: 122.218 | Columnas: 27
+
+== AÑO | numérico (leído como texto) | faltantes: 0 (0.00%) | distintos: 1
+   valores: 2023.0=122218
+== FECHA_DEF | numérico (leído como texto) | faltantes: 3 (0.00%) | distintos: 365
+   ejemplos: 45059.0 | 44958.0 | 45124.0 | 45183.0 | 44996.0 | 45013.0 | 45082.0 | 44964.0 | 45060.0 | 45079.0 | 45040.0 | 45122.0
+   rango: 44927 a 45291
+== SEXO_NOMBRE | texto | faltantes: 0 (0.00%) | distintos: 3
+   valores: Hombre=63711; Mujer=58495; Indeterminado=12
+== EDAD_TIPO | numérico (leído como texto) | faltantes: 1 (0.00%) | distintos: 4
+   valores: 1.0=121068; 4.0=426; 3.0=425; 2.0=298
+== EDAD_CANT | numérico (leído como texto) | faltantes: 1 (0.00%) | distintos: 112
+   ejemplos: 93.0 | 91.0 | 90.0 | 96.0 | 94.0 | 97.0 | 92.0 | 99.0 | 98.0 | 95.0 | 89.0 | 103.0
+   rango: 1 a 112
+== COD_COMUNA | numérico (leído como texto) | faltantes: 0 (0.00%) | distintos: 340
+   ejemplos: 13124.0 | 13107.0 | 13123.0 | 13126.0 | 5601.0 | 6105.0 | 13101.0 | 13125.0 | 13114.0 | 13117.0 | 5602.0 | 4101.0
+   rango: 1101 a 99999
+== COMUNA | texto | faltantes: 0 (0.00%) | distintos: 340
+   ejemplos: Pudahuel | Huechuraba | Providencia | Quinta Normal | San Antonio | Doñihue | Santiago | Quilicura | Las Condes | Lo Prado | Algarrobo | La Serena
+== NOMBRE_REGION | texto | faltantes: 0 (0.00%) | distintos: 17
+   valores: Metropolitana de Santiago=44633; De Valparaíso=14696; Del Bíobío=11255; Del Maule=7902; De La Araucanía=7799; Del Libertador B. O'Higgins=6686; De Los Lagos=6258; De Coquimbo=5181; De Ñuble=4052; De Antofagasta=3516; De Los Ríos=3173; De Atacama=1803; De Tarapacá=1759; De Arica y Parinacota=1668; De Magallanes y de La Antártica Chilena=1208; De Aisén del Gral. C. Ibáñez del Campo=607; Ignorada=22
+== DIAG1 | texto | faltantes: 122.218 (100.00%) | distintos: 0
+   valores: 
+== CAPITULO_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 20
+   valores: I00-I99=31149; C00-D48=30796; J00-J99=13728; K00-K93=8901; S00-T98=8279; G00-G99=5787; E00-E90=5150; N00-N99=3271; F00-F99=3152; R00-R99=2961; U00-U99=2724; A00-B99=2626; L00-L99=1029; M00-M99=768; Q00-Q99=697; D50-D89=577; P00-P96=530; O00-O99=77; H60-H95=10; H00-H59=6
+== GLOSA_CAPITULO_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 20
+   valores: Enfermedades del sistema circulatorio=31149; Tumores [Neoplasias]=30796; Enfermedades del sistema respiratorio=13728; Enfermedades del sistema digestivo=8901; Traumatismos, envenenamientos y algunas otras consecuencias de causas externas=8279; Enfermedades del sistema nervioso central=5787; Enfermedades endocrinas, nutricionales y metabólicas=5150; Enfermedades del sistema genitourinario=3271; Trastornos mentales y del comportamiento=3152; Síntomas, signos y hallazgos anormales clínicos y de laboratorio, no clasificados en otra parte=2961; Códigos para propósitos especiales=2724; Ciertas enfermedades infecciosas y parasitarias=2626; Enfermedades de la piel y del tejido subcutáneo=1029; Enfermedades del sistema osteomuscular y del tejido conjuntivo=768; Malformaciones congénitas, deformidades y anomalías cromosómicas=697; Enfermedades de la sangre y de los órganos hematopoyéticos, y ciertos trastornos que afectan el mecanismo de la inmunidad=577; Ciertas afecciones originadas en el período perinatal=530; Embarazo, parto y puerperio=77; Enfermedades del oído y de la apófisis mastoides=10; Enfermedades del ojo y sus anexos=6
+== CODIGO_GRUPO_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 188
+   ejemplos: J80-J84 | K55-K64 | I10-I15 | L80-L99 | R50-R69 | J95-J99 | E10-E14 | D37-D48 | F00-F09 | I20-I25 | G30-G32 | J40-J47
+== GLOSA_GRUPO_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 188
+   ejemplos: Otras enfermedades respiratorias que afectan principalmente al intersticio | Otras enfermedades de los intestinos | Enfermedades hipertensivas | Otros trastornos de la piel y del tejido subcutáneo | Síntomas y signos generales | Otras enfermedades del sistema respiratorio | Diabetes mellitus | Tumores [neoplasias] de comportamiento incierto o desconocido | Trastornos mentales orgánicos, incluidos los trastornos sintomáticos | Enfermedades isquémicas del corazón | Otras enfermedades degenerativas del sistema nervioso | Enfermedades crónicas de las vías respiratorias inferiores
+== CODIGO_CATEGORIA_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 785
+   ejemplos: J84 | K56 | I11 | L89 | R54 | J98 | E11 | D48 | F03 | I21 | E14 | G30
+   >> parece CIE-10: con punto 0.0% | largo 3:122218 | con X final 0.0% | ej. demencia/ACV: F01 F03 G30 G31 I60 I61 I62 I63 I64
+== GLOSA_CATEGORIA_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 784
+   ejemplos: Otras enfermedades pulmonares intersticiales | Ileo paralítico y obstrucción intestinal sin hernia | Enfermedad cardíaca hipertensiva | Úlcera de de cúbito | Senilidad | Otros trastornos respiratorios | Diabetes mellitus no insulinodependiente | Tumor de comportamiento incierto o desconocido de otros sitios y de los no especificados | Demencia , no especificada | Infarto agudo del miocardio | Diabetes mellitus, no especificada | Enfermedad de Alzheimer
+== CODIGO_SUBCATEGORIA_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 1.931
+   ejemplos: J841 | K566 | I110 | L893 | R54X | J984 | E119 | D487 | F03X | I219 | E146 | I119
+   >> parece CIE-10: con punto 0.0% | largo 4:122218 | con X final 18.4% | ej. demencia/ACV: F011 F013 F019 F03X G309 G310 G311 G312 G318 G319 I600 I601 I602 I603 I604 I605 I607 I608 I609 I610 I611 I612 I613 I614 I615
+== GLOSA_SUBCATEGORIA_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 1.929
+   ejemplos: OTRAS ENFERMEDADES PULMÓNARES INTERSTICIALES CON FIBROSIS | OTRAS OBSTRUCCIONES INTESTINALES Y LAS NO ESPECIFICADAS | ENFERMEDAD CARDIACA HIPERTENSIVA CON INSUFICIENCIA CARDIACA (CONGESTIVA) | ÚLCERA DE DECÚBITO ETAPA IV | SENILIDAD | OTROS TRASTORNOS DEL PULMÓN | DIABETES MELLITUS NO INSULINODEPENDIENTE SIN MENCIÓN DE COMPLICACIÓN | TUMOR DE COMPORTAMIENTO INCIERTO O DESCONOCIDO DE OTROS SITIOS ESPECIFICADOS | DEMENCIA NO ESPECIFICADA | INFARTO AGUDO DEL MIOCARDIO SIN OTRA ESPECIFICACION | DIABETES MELLITUS NO ESPECIFICADA CON OTRAS COMPLICACIONES ESPECIFICADAS | ENFERMEDAD CARDIACA HIPERTENSIVA SIN INSUFICIENCIA CARDIACA (CONGESTIVA)
+== DIAG2 | texto | faltantes: 113.939 (93.23%) | distintos: 396
+   ejemplos: W180 | W349 | X599 | Y899 | X709 | V892 | W190 | W209 | W060 | W199 | V585 | W019
+   >> parece CIE-10: con punto 0.0% | largo 4:8279 | con X final 0.0% | ej. demencia/ACV: 
+== CAPITULO_DIAG2 | texto | faltantes: 113.939 (93.23%) | distintos: 1
+   valores: V01-Y98=8279
+== GLOSA_CAPITULO_DIAG2 | texto | faltantes: 113.939 (93.23%) | distintos: 1
+   valores: Causas externas de morbilidad y de mortalidad=8279
+== CODIGO_GRUPO_DIAG2 | texto | faltantes: 113.939 (93.23%) | distintos: 29
+   ejemplos: W00-W19 | W20-W49 | X58-X59 | Y85-Y89 | X60-X84 | V80-V89 | V50-V59 | W75-W84 | W85-W99 | V10-V19 | V01-V09 | X00-X09
+== GLOSA_GRUPO_DIAG2 | texto | faltantes: 113.939 (93.23%) | distintos: 29
+   ejemplos: Caídas | Exposición a fuerzas mecánicas inanimadas | Exposición accidental a otros factores y a los no especificados | Secuelas de causa externa de morbilidad y de mortalidad | Lesiones autoinfligidas intencionalmente | Otros accidentes de transporte terrestre | Ocupante de camioneta o furgoneta  lesionado en accidente de transporte | Otros accidentes que obstruyen la respración | Exposición a la corriente eléctrica, radiación y temperatura, y presión del aire ambientales extremas | Ciclista lesionado en accidente de transporte | Peatón lesionado en accidente de transporte | Exposición al humo, fuego y llamas
+== CODIGO_CATEGORIA_DIAG2 | texto | faltantes: 113.939 (93.23%) | distintos: 164
+   ejemplos: W18 | W34 | X59 | Y89 | X70 | V89 | W19 | W20 | W06 | V58 | W01 | W80
+   >> parece CIE-10: con punto 0.0% | largo 3:8279 | con X final 0.0% | ej. demencia/ACV: 
+== GLOSA_CATEGORIA_DIAG2 | texto | faltantes: 113.939 (93.23%) | distintos: 164
+   ejemplos: Otras caídas en el mismo nivel | Disparo de otras armas de fuego, y las no especificadas | Exposición a factores no especificados | Secuelas de otras causas externas | Lesión autoinfligida intencionalmente por ahorcamiento, estrangulamiento o sofocación | Accidente de vehículo de motor o sin motor, tipo de vehículo no especificado | Caída no especificada | Golpe por objeto arrojado, proyectado o que cae | Caída que implica cama | Ocupante de camioneta o furgoneta lesionado en accidente de transporte sin colisión | Caída en el mismo nivel por deslizamiento, tropezón y traspié | Inhalación e ingestión de otros objetos que causan obstrucción de las vías respiratorias
+== CODIGO_SUBCATEGORIA_DIAG2 | texto | faltantes: 113.939 (93.23%) | distintos: 396
+   ejemplos: W180 | W349 | X599 | Y899 | X709 | V892 | W190 | W209 | W060 | W199 | V585 | W019
+   >> parece CIE-10: con punto 0.0% | largo 4:8279 | con X final 0.0% | ej. demencia/ACV: 
+== GLOSA_SUBCATEGORIA_DIAG2 | texto | faltantes: 113.939 (93.23%) | distintos: 396
+   ejemplos: OTRA CAÍDA EN EL MISMO NIVEL OCURRIDA EN UNA VIVIENDA | DISPARO DE OTRAS ARMAS DE FUEGO Y DE LAS NO ESPECIFICADAS OCURRIDO EN UN LUGAR NO ESPECIFICADO | EXPOSICIÓN A FACTORES NO ESPECIFICADOS QUE CAUSAN OTRAS LESIONES Y LAS NO ESPECIFICADAS | SECUELAS DE CAUSA EXTERNA NO ESPECIFICADA | LESIÓN AUTOINFLIGIDA INTENCIONALMENTE POR AHORCAMIENTO ESTRANGULAMIENTO O SOFOCACIÓN EN UN LUGAR NO ESPECIFICADO | PERSONA LESIONADA EN ACCIDENTE DE TRÁNSITO DE VEHÍCULO DE MOTOR NO ESPECIFICADO | CAÍDA NO ESPECIFICADA OCURRIDA EN UNA VIVIENDA | GOLPE POR OBJETO ARROJADO PROYECTADO O QUE CAE OCURRIDO EN UN LUGAR NO ESPECIFICADO | CAÍDA QUE IMPLICA CAMA OCURRIDA EN UNA VIVIENDA | CAÍDA NO ESPECIFICADA OCURRIDA EN UN LUGAR NO ESPECIFICADO | CONDUCTOR(A) DE CAMIONETA O FURGONETA LESIONADO(A) EN ACCIDENTE DE TRÁNSITO DE LA CAMIONETA O FURGONETA SIN COLISIÓN | CAÍDA EN EL MISMO NIVEL POR DESLIZAMIENTO TROPEZÓN O TRASPIÉ OCURRIDA EN UN LUGAR NO ESPECIFICADO
+== LUGAR_DEFUNCION | texto | faltantes: 0 (0.00%) | distintos: 3
+   valores: Casa habitación=62555; Hospital o Clínica=50905; Otro=8758

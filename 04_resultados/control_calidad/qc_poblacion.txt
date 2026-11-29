@@ -1,0 +1,21 @@
+CONTROL DE CALIDAD — POBLACIÓN INE
+
+Años disponibles: 1992–2070 (79 años)
+Celdas con valor faltante en los bloques de datos: 0
+Máx. |suma de edades − Total| (todas las combinaciones): 0
+Máx. |hombres + mujeres − ambos| por edad y año: 0
+Meses interpolados: 2013-01-01 a 2025-12-01 (156 meses × 20 estratos = 3120 filas)
+Filas con población mensual faltante: 0
+Promedio jun–jul vs valor 30-jun: diferencia relativa máx. = 0.05743%
+Población ≥40 años 2024 — Censo (censada): H 3.880.652, M 4.513.236 | INE proyección 30-jun: H 4.339.671, M 4.815.818 | razón censo/INE: H 0.894, M 0.937
+
+Población al 30 de junio (≥40, 65+, 85+), años seleccionados:
+ anio   sexo pob_40mas pob_65mas pob_85mas
+ 2013 hombre   3396004    775632     58624
+ 2013  mujer   3800978   1029896    124345
+ 2019 hombre   3902944    998637     86728
+ 2019  mujer   4341365   1289245    169428
+ 2024 hombre   4339671   1223818    106251
+ 2024  mujer   4815818   1558011    194947
+ 2025 hombre   4431886   1281291    112646
+ 2025  mujer   4913365   1625170    203975

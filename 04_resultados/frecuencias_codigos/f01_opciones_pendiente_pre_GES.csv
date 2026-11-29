@@ -1,0 +1,8 @@
+opcion,OR_anual,li,ls,OR_escalon
+"A. Serie completa desde ene-2013, sin ajuste",0.975,0.961,0.99,NA
+B. Desde ene-2013 con escalón en oct-2013,0.98,0.963,0.997,0.95
+C. Desde ene-2013 con escalón en ene-2014,0.976,0.958,0.995,0.99
+D. Inicio en ene-2014,0.977,0.958,0.995,NA
+"E. Índice sin F01 (numerador y denominador), desde ene-2013",0.985,0.971,1,NA
+"Control ACV, inicio en ene-2014",1.061,1.041,1.081,NA
+"Control ACV, desde ene-2013",1.055,1.039,1.071,NA

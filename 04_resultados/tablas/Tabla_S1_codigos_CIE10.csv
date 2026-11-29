@@ -1,0 +1,13 @@
+grupo,codigos_CIE10,uso
+Alzheimer,G30 (G30.0–G30.9),Numerador del índice y de la proporción de Alzheimer
+Vascular,F01,Numerador del índice
+Frontotemporal,G31.0,Numerador del índice
+Lewy y otras degenerativas especificadas,G31.8,Numerador del índice
+No especificada,"F03, G31.1, G31.9",Solo denominador del índice
+Códigos asterisco,"F00, F02","No válidos como causa básica; ninguno en 2013–2025 (egresos: F00 con Alzheimer, F02.0 con frontotemporal, F02.1–F02.4 y F02.8 como demencia en otras enfermedades)"
+ACV especificado,"I60, I61, I62, I63",Numerador del índice control
+ACV no especificado,I64,Solo denominador del índice control
+COVID-19,"U07.1, U07.2",Descriptivo
+Senilidad,R54,Verificación: se suma al denominador del índice
+Enfermedad de Binswanger,I67.3,Revisado en la Tabla S2; no entra en los índices
+Excluidos por protocolo,"F05.0, F05.9, F06.7, G31.2, F10.6, F10.7, A81.0, G10",No se consideran demencia; frecuencia en la Tabla S2

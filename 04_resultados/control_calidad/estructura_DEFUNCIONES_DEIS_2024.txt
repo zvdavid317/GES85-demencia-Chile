@@ -1,0 +1,66 @@
+ARCHIVO: DEIS_def_2024.xlsx
+Filas: 126.928 | Columnas: 27
+
+== AÑO | numérico (leído como texto) | faltantes: 0 (0.00%) | distintos: 1
+   valores: 2024.0=126928
+== FECHA_DEF | numérico (leído como texto) | faltantes: 0 (0.00%) | distintos: 366
+   ejemplos: 45493.0 | 45621.0 | 45317.0 | 45357.0 | 45533.0 | 45389.0 | 45509.0 | 45482.0 | 45416.0 | 45314.0 | 45451.0 | 45380.0
+   rango: 45292 a 45657
+== SEXO_NOMBRE | texto | faltantes: 0 (0.00%) | distintos: 3
+   valores: Hombre=65838; Mujer=61087; Indeterminado=3
+== EDAD_TIPO | numérico (leído como texto) | faltantes: 0 (0.00%) | distintos: 5
+   valores: 1.0=125964; 4.0=375; 3.0=356; 2.0=224; 0.0=9
+== EDAD_CANT | numérico (leído como texto) | faltantes: 0 (0.00%) | distintos: 114
+   ejemplos: 87.0 | 100.0 | 92.0 | 93.0 | 97.0 | 90.0 | 95.0 | 111.0 | 94.0 | 101.0 | 77.0 | 96.0
+   rango: 0 a 113
+== COD_COMUNA | numérico (leído como texto) | faltantes: 0 (0.00%) | distintos: 341
+   ejemplos: 2201.0 | 13301.0 | 13120.0 | 1101.0 | 13107.0 | 14106.0 | 4301.0 | 13101.0 | 12101.0 | 13114.0 | 3303.0 | 8108.0
+   rango: 1101 a 16305
+== COMUNA | texto | faltantes: 0 (0.00%) | distintos: 341
+   ejemplos: Calama | Colina | Ñuñoa | Iquique | Huechuraba | Mariquina | Ovalle | Santiago | Punta Arenas | Las Condes | Freirina | San Pedro de la Paz
+== NOMBRE_REGION | texto | faltantes: 0 (0.00%) | distintos: 16
+   valores: Metropolitana de Santiago=46872; De Valparaíso=15526; Del Bíobío=11720; Del Maule=8204; De La Araucanía=7665; Del Libertador B. O'Higgins=7148; De Los Lagos=6205; De Coquimbo=5505; De Ñuble=4265; De Antofagasta=3578; De Los Ríos=3149; De Atacama=1921; De Tarapacá=1790; De Arica y Parinacota=1585; De Magallanes y de La Antártica Chilena=1209; De Aisén del Gral. C. Ibáñez del Campo=586
+== DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 1.950
+   ejemplos: S069 | I10X | N179 | R54X | C61X | F03X | J988 | C64X | J690 | I251 | I489 | T07X
+   >> parece CIE-10: con punto 0.0% | largo 4:126928 | con X final 18.8% | ej. demencia/ACV: F010 F011 F012 F013 F019 F03X G300 G301 G309 G310 G311 G312 G318 G319 I600 I601 I602 I603 I604 I605 I606 I607 I608 I609 I610
+== CAPITULO_DIAG1 | texto | faltantes: 1 (0.00%) | distintos: 20
+   valores: I00-I99=32065; C00-D48=31499; J00-J99=15537; K00-K93=8903; S00-T98=8181; G00-G99=6525; E00-E90=5394; R00-R99=3949; F00-F99=3639; N00-N99=3586; A00-B99=2933; L00-L99=1064; U00-U99=1042; M00-M99=818; D50-D89=642; Q00-Q99=606; P00-P96=506; O00-O99=29; H60-H95=6; H00-H59=3
+== GLOSA_CAPITULO_DIAG1 | texto | faltantes: 1 (0.00%) | distintos: 20
+   valores: Enfermedades del sistema circulatorio=32065; Tumores [Neoplasias]=31499; Enfermedades del sistema respiratorio=15537; Enfermedades del sistema digestivo=8903; Traumatismos, envenenamientos y algunas otras consecuencias de causas externas=8181; Enfermedades del sistema nervioso central=6525; Enfermedades endocrinas, nutricionales y metabólicas=5394; Síntomas, signos y hallazgos anormales clínicos y de laboratorio, no clasificados en otra parte=3949; Trastornos mentales y del comportamiento=3639; Enfermedades del sistema genitourinario=3586; Ciertas enfermedades infecciosas y parasitarias=2933; Enfermedades de la piel y del tejido subcutáneo=1064; Códigos para propósitos especiales=1042; Enfermedades del sistema osteomuscular y del tejido conjuntivo=818; Enfermedades de la sangre y de los órganos hematopoyéticos, y ciertos trastornos que afectan el mecanismo de la inmunidad=642; Malformaciones congénitas, deformidades y anomalías cromosómicas=606; Ciertas afecciones originadas en el período perinatal=506; Embarazo, parto y puerperio=29; Enfermedades del oído y de la apófisis mastoides=6; Enfermedades del ojo y sus anexos=3
+== CODIGO_GRUPO_DIAG1 | texto | faltantes: 1 (0.00%) | distintos: 185
+   ejemplos: S00-S09 | I10-I15 | N17-N19 | R50-R69 | C60-C63 | F00-F09 | J95-J99 | C64-C68 | J60-J70 | I20-I25 | I30-I52 | T00-T07
+== GLOSA_GRUPO_DIAG1 | texto | faltantes: 1 (0.00%) | distintos: 185
+   ejemplos: Traumatismos de la cabeza | Enfermedades hipertensivas | Insuficiencia renal | Síntomas y signos generales | Tumores malignos de los órganos genitales masculinos | Trastornos mentales orgánicos, incluidos los trastornos sintomáticos | Otras enfermedades del sistema respiratorio | Tumores malignos de las vías urinarias | Enfermedades del pulmón debidas a agentes externos | Enfermedades isquémicas del corazón | Otras formas de enfermedad del corazón | Traumatismos que afectan múltiples regiones del cuerpo
+== CODIGO_CATEGORIA_DIAG1 | texto | faltantes: 1 (0.00%) | distintos: 795
+   ejemplos: S06 | I10 | N17 | R54 | C61 | F03 | J98 | C64 | J69 | I25 | I48 | T07
+   >> parece CIE-10: con punto 0.0% | largo 3:126927 | con X final 0.0% | ej. demencia/ACV: F01 F03 G30 G31 I60 I61 I62 I63 I64
+== GLOSA_CATEGORIA_DIAG1 | texto | faltantes: 1 (0.00%) | distintos: 794
+   ejemplos: Traumatismo intracraneal | Hipertensión esencial (primaria) | Insuficiencia renal aguda | Senilidad | Tumor maligno de la próstata | Demencia , no especificada | Otros trastornos respiratorios | Tumor maligno del riñón, excepto de la pelvis renal | Neumonitis debida a sólidos y líquidos | Enfermedad isquémica crónica del corazón | Fibrilación y aleteo auricular | Traumatismos múltiples, no especificados
+== CODIGO_SUBCATEGORIA_DIAG1 | texto | faltantes: 1 (0.00%) | distintos: 1.949
+   ejemplos: S069 | I10X | N179 | R54X | C61X | F03X | J988 | C64X | J690 | I251 | I489 | T07X
+   >> parece CIE-10: con punto 0.0% | largo 4:126927 | con X final 18.8% | ej. demencia/ACV: F010 F011 F012 F013 F019 F03X G300 G301 G309 G310 G311 G312 G318 G319 I600 I601 I602 I603 I604 I605 I606 I607 I608 I609 I610
+== GLOSA_SUBCATEGORIA_DIAG1 | texto | faltantes: 1 (0.00%) | distintos: 1.948
+   ejemplos: TRAUMATISMO INTRACRANEAL NO ESPECIFICADO | HIPERTENSION ESENCIAL (PRIMARIA) | INSUFICIENCIA RENAL AGUDA NO ESPECIFICADA | SENILIDAD | TUMOR MALIGNO DE LA PRÓSTATA | DEMENCIA NO ESPECIFICADA | OTROS TRASTORNOS RESPIRATORIOS ESPECIFICADOS | TUMOR MALIGNO DEL RIÑÓN EXCEPTO DE LA PELVIS RENAL | NEUMONITIS DEBIDA A ASPIRACION DE ALIMENTO O VOMITO | ENFERMEDAD ATEROSCLEROTICA DEL CORAZÓN | FIBRILACION Y ALETEO AURICULAR no especificado | TRAUMATISMOS MULTIPLES NO ESPECIFICADOS
+== DIAG2 | texto | faltantes: 118.747 (93.55%) | distintos: 242
+   ejemplos: W199 | V892 | X599 | Y579 | W190 | X590 | W180 | X300 | W809 | X099 | W189 | X090
+   >> parece CIE-10: con punto 0.0% | largo 4:8181 | con X final 0.1% | ej. demencia/ACV: 
+== CAPITULO_DIAG2 | texto | faltantes: 118.747 (93.55%) | distintos: 1
+   valores: V01-Y98=8181
+== GLOSA_CAPITULO_DIAG2 | texto | faltantes: 118.747 (93.55%) | distintos: 1
+   valores: Causas externas de morbilidad y de mortalidad=8181
+== CODIGO_GRUPO_DIAG2 | texto | faltantes: 118.747 (93.55%) | distintos: 28
+   ejemplos: W00-W19 | V80-V89 | X58-X59 | Y40-Y59 | X30-X39 | W75-W84 | X00-X09 | Y85-Y89 | X60-X84 | V01-V09 | X40-X49 | W20-W49
+== GLOSA_GRUPO_DIAG2 | texto | faltantes: 118.747 (93.55%) | distintos: 28
+   ejemplos: Caídas | Otros accidentes de transporte terrestre | Exposición accidental a otros factores y a los no especificados | Drogas, medicamentos y sustancias biológicas causantes de efectos adversos en su uso terapéutico | Exposición a fuerzas de la naturaleza | Otros accidentes que obstruyen la respración | Exposición al humo, fuego y llamas | Secuelas de causa externa de morbilidad y de mortalidad | Lesiones autoinfligidas intencionalmente | Peatón lesionado en accidente de transporte | Envenenamiento accidental por, y exposicion a sustancias nocivas | Exposición a fuerzas mecánicas inanimadas
+== CODIGO_CATEGORIA_DIAG2 | texto | faltantes: 118.747 (93.55%) | distintos: 111
+   ejemplos: W19 | V89 | X59 | Y57 | W18 | X30 | W80 | X09 | W78 | Y89 | X70 | Y86
+   >> parece CIE-10: con punto 0.0% | largo 3:8181 | con X final 0.0% | ej. demencia/ACV: 
+== GLOSA_CATEGORIA_DIAG2 | texto | faltantes: 118.747 (93.55%) | distintos: 111
+   ejemplos: Caída no especificada | Accidente de vehículo de motor o sin motor, tipo de vehículo no especificado | Exposición a factores no especificados | Efectos adversos de otras drogas y medicamentos, y los no especificados | Otras caídas en el mismo nivel | Exposición al calor natural excesivo | Inhalación e ingestión de otros objetos que causan obstrucción de las vías respiratorias | Exposición a humos, fuegos o llamas no especificados | Inhalación de contenidos gástricos | Secuelas de otras causas externas | Lesión autoinfligida intencionalmente por ahorcamiento, estrangulamiento o sofocación | Secuelas de otros accidentes
+== CODIGO_SUBCATEGORIA_DIAG2 | texto | faltantes: 118.747 (93.55%) | distintos: 242
+   ejemplos: W199 | V892 | X599 | Y579 | W190 | X590 | W180 | X300 | W809 | X099 | W189 | X090
+   >> parece CIE-10: con punto 0.0% | largo 4:8181 | con X final 0.1% | ej. demencia/ACV: 
+== GLOSA_SUBCATEGORIA_DIAG2 | texto | faltantes: 118.747 (93.55%) | distintos: 242
+   ejemplos: CAÍDA NO ESPECIFICADA OCURRIDA EN UN LUGAR NO ESPECIFICADO | PERSONA LESIONADA EN ACCIDENTE DE TRÁNSITO DE VEHÍCULO DE MOTOR NO ESPECIFICADO | EXPOSICIÓN A FACTORES NO ESPECIFICADOS QUE CAUSAN OTRAS LESIONES Y LAS NO ESPECIFICADAS | EFECTOS ADVERSOS DE DROGAS O MEDICAMENTOS NO ESPECIFICADOS | CAÍDA NO ESPECIFICADA OCURRIDA EN UNA VIVIENDA | EXPOSICIÓN A FACTORES NO ESPECIFICADOS QUE CAUSAN FRACTURAS | OTRA CAÍDA EN EL MISMO NIVEL OCURRIDA EN UNA VIVIENDA | EXPOSICIÓN AL CALOR NATURAL EXCESIVO (OCURRIDA) EN UNA VIVIENDA | INHALACIÓN E INGESTIÓN DE OTROS OBJETOS QUE CAUSAN OBSTRUCCIÓN DE LAS VÍAS RESPIRATORIAS OCURRIDAS EN UN LUGAR NO ESPECIFICADO | EXPOSICIÓN A HUMOS FUEGOS O LLAMAS NO ESPECIFICADOS (OCURRIDA) EN UN LUGAR NO ESPECIFICADO | OTRA CAÍDA EN EL MISMO NIVEL OCURRIDA EN UN LUGAR NO ESPECIFICADO | EXPOSICIÓN A HUMOS FUEGOS O LLAMAS NO ESPECIFICADOS (OCURRIDA) EN UNA VIVIENDA
+== LUGAR_DEFUNCION | texto | faltantes: 0 (0.00%) | distintos: 3
+   valores: Casa habitación=63909; Hospital o Clínica=51702; Otro=11317

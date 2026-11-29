@@ -1,0 +1,30 @@
+Tablas finales guardadas en 04_resultados/tablas 
+# A tibble: 12 × 4
+   analisis                               especificidad_demencia_OR
+   <chr>                                  <chr>                    
+ 1 Modelo principal (ene-2014 a dic-2025) 1,08 (1,05–1,11)         
+ 2 Sin 2024–2025 (preliminares)           1,09 (1,06–1,13)         
+ 3 Sin 2020–2021 (pandemia)               1,08 (1,04–1,11)         
+ 4 Desde 2013, con escalón en ene-2014    1,08 (1,05–1,11)         
+ 5 R54 incluido                           1,04 (1,02–1,07)         
+ 6 Tendencia previa desde ene-2016        1,09 (1,05–1,12)         
+ 7 Tendencia previa desde ene-2017        1,13 (1,09–1,17)         
+ 8 Driscoll–Kraay con rezago de 12 meses  1,08 (1,04–1,11)         
+ 9 Errores estándar sin corrección        1,08 (1,05–1,10)         
+10 Mujeres                                1,08 (1,04–1,11)         
+11 Hombres                                1,08 (1,04–1,12)         
+12 Proporción de Alzheimer (secundario)   1,07 (1,04–1,10)         
+   demencia_vs_ACV_razon_OR mortalidad_demencia_IRR
+   <chr>                    <chr>                  
+ 1 1,17 (1,13–1,22)         1,06 (1,04–1,09)       
+ 2 1,21 (1,16–1,26)         1,08 (1,05–1,11)       
+ 3 1,15 (1,09–1,20)         1,05 (1,03–1,08)       
+ 4 —                        1,06 (1,04–1,09)       
+ 5 —                        1,08 (1,05–1,10)       
+ 6 —                        1,03 (1,01–1,05)       
+ 7 —                        1,025 (0,995–1,055)    
+ 8 —                        1,06 (1,04–1,09)       
+ 9 —                        —                      
+10 —                        1,07 (1,04–1,10)       
+11 —                        1,05 (1,02–1,08)       
+12 —                        —                      

@@ -1,0 +1,65 @@
+ARCHIVO: DEFUNCIONES_DEIS_2021.xlsx
+Filas: 137.629 | Columnas: 27
+
+== AÑO | numérico (leído como texto) | faltantes: 0 (0.00%) | distintos: 1
+   valores: 2021.0=137629
+== FECHA_DEF | numérico (leído como texto) | faltantes: 2 (0.00%) | distintos: 365
+   ejemplos: 44242.0 | 44456.0 | 44395.0 | 44467.0 | 44227.0 | 44314.0 | 44496.0 | 44322.0 | 44452.0 | 44243.0 | 44353.0 | 44283.0
+   rango: 44197 a 44561
+== SEXO_NOMBRE | texto | faltantes: 0 (0.00%) | distintos: 3
+   valores: Hombre=73435; Mujer=64182; Indeterminado=12
+== EDAD_TIPO | numérico (leído como texto) | faltantes: 0 (0.00%) | distintos: 5
+   valores: 1.0=136599; 4.0=436; 3.0=364; 2.0=228; 0.0=2
+== EDAD_CANT | numérico (leído como texto) | faltantes: 0 (0.00%) | distintos: 112
+   ejemplos: 101.0 | 102.0 | 95.0 | 94.0 | 91.0 | 96.0 | 98.0 | 88.0 | 97.0 | 89.0 | 90.0 | 84.0
+   rango: 1 a 114
+== COD_COMUNA | numérico (leído como texto) | faltantes: 0 (0.00%) | distintos: 340
+   ejemplos: 13110.0 | 6201.0 | 13114.0 | 5109.0 | 13118.0 | 5101.0 | 9101.0 | 13102.0 | 16109.0 | 13127.0 | 13116.0 | 14104.0
+   rango: 1101 a 16305
+== COMUNA | texto | faltantes: 0 (0.00%) | distintos: 340
+   ejemplos: La Florida | Pichilemu | Las Condes | Viña del Mar | Macul | Valparaíso | Temuco | Cerrillos | Yungay | Recoleta | Lo Espejo | Los Lagos
+== NOMBRE_REGION | texto | faltantes: 0 (0.00%) | distintos: 16
+   valores: Metropolitana de Santiago=51532; De Valparaíso=16173; Del Bíobío=12560; De La Araucanía=8648; Del Maule=8603; Del Libertador B. O'Higgins=7257; De Los Lagos=7227; De Coquimbo=5872; De Ñuble=4231; De Antofagasta=3783; De Los Ríos=3705; De Tarapacá=2171; De Atacama=1925; De Arica y Parinacota=1897; De Magallanes y de La Antártica Chilena=1391; De Aisén del Gral. C. Ibáñez del Campo=654
+== DIAG1 | texto | faltantes: 137.629 (100.00%) | distintos: 0
+   valores: 
+== CAPITULO_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 20
+   valores: I00-I99=31729; C00-D48=29438; U00-U99=22946; J00-J99=10148; K00-K93=9626; S00-T98=7821; E00-E90=5410; G00-G99=5089; N00-N99=3525; F00-F99=3075; R00-R99=2947; A00-B99=2406; L00-L99=934; M00-M99=681; Q00-Q99=664; D50-D89=599; P00-P96=518; O00-O99=65; H00-H59=6; H60-H95=2
+== GLOSA_CAPITULO_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 20
+   valores: Enfermedades del sistema circulatorio=31729; Tumores [Neoplasias]=29438; Códigos para propósitos especiales=22946; Enfermedades del sistema respiratorio=10148; Enfermedades del sistema digestivo=9626; Traumatismos, envenenamientos y algunas otras consecuencias de causas externas=7821; Enfermedades endocrinas, nutricionales y metabólicas=5410; Enfermedades del sistema nervioso central=5089; Enfermedades del sistema genitourinario=3525; Trastornos mentales y del comportamiento=3075; Síntomas, signos y hallazgos anormales clínicos y de laboratorio, no clasificados en otra parte=2947; Ciertas enfermedades infecciosas y parasitarias=2406; Enfermedades de la piel y del tejido subcutáneo=934; Enfermedades del sistema osteomuscular y del tejido conjuntivo=681; Malformaciones congénitas, deformidades y anomalías cromosómicas=664; Enfermedades de la sangre y de los órganos hematopoyéticos, y ciertos trastornos que afectan el mecanismo de la inmunidad=599; Ciertas afecciones originadas en el período perinatal=518; Embarazo, parto y puerperio=65; Enfermedades del ojo y sus anexos=6; Enfermedades del oído y de la apófisis mastoides=2
+== CODIGO_GRUPO_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 187
+   ejemplos: C43-C44 | A30-A49 | I20-I25 | C15-C26 | E70-E90 | C00-C14 | A00-A09 | C64-C68 | D37-D48 | D80-D89 | C51-C58 | B90-B94
+== GLOSA_GRUPO_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 187
+   ejemplos: Melanoma y otros tumores malignos de la piel | Otras enfermedades bacterianas | Enfermedades isquémicas del corazón | Tumores malignos de los órganos digestivos | Trastornos metabólicos | Tumores malignos del labio, de la cavidad bucal y de la faringe | Enfermedades infecciosas intestinales | Tumores malignos de las vías urinarias | Tumores [neoplasias] de comportamiento incierto o desconocido | Ciertos trastornos que afectan el mecanismo de la inmunidad | Tumores malignos de los órganos genitales femeninos | Secuelas de enfermedades infecciosas y parasitarias
+== CODIGO_CATEGORIA_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 780
+   ejemplos: C44 | A41 | I25 | C18 | C22 | C25 | E87 | C06 | A04 | C64 | C23 | A09
+   >> parece CIE-10: con punto 0.0% | largo 3:137629 | con X final 0.0% | ej. demencia/ACV: F01 F03 G30 G31 I60 I61 I62 I63 I64
+== GLOSA_CATEGORIA_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 779
+   ejemplos: Otros tumores malignos de la piel | Otras septicemias | Enfermedad isquémica crónica del corazón | Tumor maligno del colon | Tumor maligno del hígado y de las vías biliares intrahepáticas | Tumor maligno del páncreas | Otros trastornos de los líquidos, de los electrólitos y del equilibrio ácido-básico | Tumor maligno de otras partes y de las no especificadas de la boca | Otras infecciones intestinales bacterianas | Tumor maligno del riñón, excepto de la pelvis renal | Tumor maligno de la vesícula biliar | Otras gastroenteritis y colitis de origen infeccioso y no especificado
+== CODIGO_SUBCATEGORIA_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 1.932
+   ejemplos: C449 | A419 | I259 | C182 | C220 | C250 | E875 | C069 | A049 | C64X | C23X | C187
+   >> parece CIE-10: con punto 0.0% | largo 4:137629 | con X final 15.9% | ej. demencia/ACV: F011 F019 F03X G301 G309 G310 G312 G318 G319 I600 I601 I602 I603 I604 I605 I607 I608 I609 I610 I611 I612 I613 I614 I615 I616
+== GLOSA_SUBCATEGORIA_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 1.931
+   ejemplos: TUMOR MALIGNO DE LA PIEL SITIO NO ESPECIFICADO | SEPTICEMIA NO ESPECIFICADA | ENFERMEDAD ISQUEMICA CRONICA DEL CORAZÓN NO ESPECIFICADA | TUMOR MALIGNO DEL COLON ASCENDENTE | CARCINOMA DE CÉLULAS HEPÁTICAS | TUMOR MALIGNO DE LA CABEZA DEL PÁNCREAS | HIPERPOTASEMIA | TUMOR MALIGNO DE LA BOCA PARTE NO ESPECIFICADA | INFECCION INTESTINAL BACTERIANA NO ESPECIFICADA | TUMOR MALIGNO DEL RIÑÓN EXCEPTO DE LA PELVIS RENAL | TUMOR MALIGNO DE LA VESÍCULA BILIAR | TUMOR MALIGNO DEL COLON SIGMOIDE
+== DIAG2 | texto | faltantes: 129.808 (94.32%) | distintos: 395
+   ejemplos: V494 | W349 | V676 | X959 | W800 | Y579 | W208 | X994 | W010 | X489 | V194 | W946
+   >> parece CIE-10: con punto 0.0% | largo 4:7821 | con X final 0.0% | ej. demencia/ACV: 
+== CAPITULO_DIAG2 | texto | faltantes: 129.808 (94.32%) | distintos: 1
+   valores: V01-Y98=7821
+== GLOSA_CAPITULO_DIAG2 | texto | faltantes: 129.808 (94.32%) | distintos: 1
+   valores: Causas externas de morbilidad y de mortalidad=7821
+== CODIGO_GRUPO_DIAG2 | texto | faltantes: 129.808 (94.32%) | distintos: 29
+   ejemplos: V40-V49 | W20-W49 | V60-V69 | X85-Y09 | W75-W84 | Y40-Y59 | W00-W19 | X40-X49 | V10-V19 | W85-W99 | V70-V79 | V20-V29
+== GLOSA_GRUPO_DIAG2 | texto | faltantes: 129.808 (94.32%) | distintos: 29
+   ejemplos: Ocupante de automovil  lesionado en accidente de transporte | Exposición a fuerzas mecánicas inanimadas | Ocupante de vehículo de transporte pesado  lesionado en accidente de transporte | Agresiones | Otros accidentes que obstruyen la respración | Drogas, medicamentos y sustancias biológicas causantes de efectos adversos en su uso terapéutico | Caídas | Envenenamiento accidental por, y exposicion a sustancias nocivas | Ciclista lesionado en accidente de transporte | Exposición a la corriente eléctrica, radiación y temperatura, y presión del aire ambientales extremas | Ocupante de autobús   lesionado en accidente de transporte | Motociclista lesionado en accidente de transporte
+== CODIGO_CATEGORIA_DIAG2 | texto | faltantes: 129.808 (94.32%) | distintos: 172
+   ejemplos: V49 | W34 | V67 | X95 | W80 | Y57 | W20 | X99 | W01 | X48 | V19 | W94
+   >> parece CIE-10: con punto 0.0% | largo 3:7821 | con X final 0.0% | ej. demencia/ACV: 
+== GLOSA_CATEGORIA_DIAG2 | texto | faltantes: 129.808 (94.32%) | distintos: 172
+   ejemplos: Ocupante de automóvil lesionado en otros accidentes de transporte, y en los no especificados | Disparo de otras armas de fuego, y las no especificadas | Ocupante de vehículo de transporte pesado lesionado por colisión con objeto fijo o estacionado | Agresión con disparo de otras armas de fuego, y las no especificadas | Inhalación e ingestión de otros objetos que causan obstrucción de las vías respiratorias | Efectos adversos de otras drogas y medicamentos, y los no especificados | Golpe por objeto arrojado, proyectado o que cae | Agresión con objeto cortante | Caída en el mismo nivel por deslizamiento, tropezón y traspié | Envenenamiento accidental por, y exposición a plaguicidas | Ciclista lesionado en otros accidentes de transporte, y en los no especificados. | Exposición a presión de aire alta y baja y a cambios en la presión del aire
+== CODIGO_SUBCATEGORIA_DIAG2 | texto | faltantes: 129.808 (94.32%) | distintos: 395
+   ejemplos: V494 | W349 | V676 | X959 | W800 | Y579 | W208 | X994 | W010 | X489 | V194 | W946
+   >> parece CIE-10: con punto 0.0% | largo 4:7821 | con X final 0.0% | ej. demencia/ACV: 
+== GLOSA_SUBCATEGORIA_DIAG2 | texto | faltantes: 129.808 (94.32%) | distintos: 395
+   ejemplos: CONDUCTOR(A) DE AUTOMÓVIL LESIONADO(A) POR COLISIÓN CON OTROS VEHÍCULOS DE MOTOR Y CON LOS NO ESPECIFICADOS EN ACCIDENTE DE TRÁNSITO | DISPARO DE OTRAS ARMAS DE FUEGO Y DE LAS NO ESPECIFICADAS OCURRIDO EN UN LUGAR NO ESPECIFICADO | PASAJERO(A) DE VEHÍCULO DE TRANSPORTE PESADO LESIONADO(A) POR COLISIÓN CON OBJETO FIJO O ESTACIONADO EN ACCIDENTE DE TRÁNSITO | AGRESIÓN CON DISPARO DE OTRAS ARMAS DE FUEGO Y DE LAS NO ESPECIFICADAS OCURRIDA EN UN LUGAR NO ESPECIFICADO | INHALACIÓN E INGESTIÓN DE OTROS OBJETOS QUE CAUSAN OBSTRUCCIÓN DE LAS VÍAS RESPIRATORIAS OCURRIDAS EN UNA VIVIENDA | EFECTOS ADVERSOS DE DROGAS O MEDICAMENTOS NO ESPECIFICADOS | GOLPE POR OBJETO ARROJADO PROYECTADO O QUE CAE OCURRIDO EN OTRO LUGAR ESPECIFICADO | AGRESIÓN CON OBJETO CORTANTE OCURRIDA EN UNA CALLE O CARRETERA | CAÍDA EN EL MISMO NIVEL POR DESLIZAMIENTO TROPEZÓN O TRASPIÉ OCURRIDA EN UNA VIVIENDA | ENVENENAMIENTO ACCIDENTAL POR Y EXPOSICIÓN A PLAGUICIDAS OCURRIDOS EN UN LUGAR NO ESPECIFICADO | CONDUCTOR(A) DE VEHÍCULO DE PEDAL LESIONADO(A) POR COLISIÓN CON OTROS VEHÍCULOS DE MOTOR Y CON LOS NO ESPECIFICADOS EN ACCIDENTE DE TRÁNSITO | EXPOSICIÓN A PRESIÓN DE AIRE ALTA Y BAJA Y A CAMBIOS DE PRESIÓN DE AIRE (OCURRIDA) EN UN ÁREA INDUSTRIAL O DE LA CONSTRUCCIÓN
+== LUGAR_DEFUNCION | texto | faltantes: 0 (0.00%) | distintos: 3
+   valores: Casa habitación=65679; Hospital o Clínica=63399; Otro=8551

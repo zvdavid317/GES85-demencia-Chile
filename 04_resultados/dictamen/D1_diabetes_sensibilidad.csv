@@ -1,0 +1,193 @@
+termino,est,li,ls,p,resultado,medida,analisis
+Tendencia previa (por año),0.9794109599212062,0.9557932680471667,1.0036122459553056,0.09482567160627542,Especificidad demencia,OR,Modelo principal (ene-2014 a dic-2025)
+Cambio de nivel,0.9065689678952166,0.8339813209754889,0.9854744619331267,0.02124286388072497,Especificidad demencia,OR,Modelo principal (ene-2014 a dic-2025)
+Cambio de pendiente (por año),1.0772975231901574,1.0469159735287885,1.108560746818841,3.3730169197654797e-7,Especificidad demencia,OR,Modelo principal (ene-2014 a dic-2025)
+Tendencia posterior (por año),1.05511700130841,1.0403646442955838,1.0700785465502163,8.120800313598227e-14,Especificidad demencia,OR,Modelo principal (ene-2014 a dic-2025)
+Pandemia,1.0520819785983417,0.9829816290960691,1.1260398535720995,0.1429805171360968,Especificidad demencia,OR,Modelo principal (ene-2014 a dic-2025)
+Tendencia previa (por año),0.9824401934726262,0.9570367048277715,1.0085179898342842,0.18503193424292252,Control: diabetes especificada,OR,Modelo principal (ene-2014 a dic-2025)
+Cambio de nivel,1.093647140631583,0.9431882402520522,1.268107486043304,0.2358395816400168,Control: diabetes especificada,OR,Modelo principal (ene-2014 a dic-2025)
+Cambio de pendiente (por año),1.0368781576014574,1.0025953141901838,1.0723332719536849,0.03476404898690164,Control: diabetes especificada,OR,Modelo principal (ene-2014 a dic-2025)
+Tendencia posterior (por año),1.018670777761516,0.9961402029639824,1.0417109462881218,0.10499659635701097,Control: diabetes especificada,OR,Modelo principal (ene-2014 a dic-2025)
+Pandemia,1.0424255568164102,0.9614943585443645,1.130168920750733,0.313602175807944,Control: diabetes especificada,OR,Modelo principal (ene-2014 a dic-2025)
+Tendencia previa (por año),0.9969166229593327,0.9599738908759553,1.0352810243888826,0.8726518780536192,Contraste demencia / diabetes especificada,Razón de OR,Modelo principal (ene-2014 a dic-2025)
+Cambio de nivel,0.8289410122653529,0.7000623143046567,0.981545767819282,0.02955145397729311,Contraste demencia / diabetes especificada,Razón de OR,Modelo principal (ene-2014 a dic-2025)
+Cambio de pendiente (por año),1.038981788994467,0.9929185667982531,1.0871819643206238,0.09836321875181807,Contraste demencia / diabetes especificada,Razón de OR,Modelo principal (ene-2014 a dic-2025)
+Tendencia posterior (por año),1.0357782164006102,1.0074482555629112,1.0649048302441917,0.012974869847590064,Contraste demencia / diabetes especificada,Razón de OR,Modelo principal (ene-2014 a dic-2025)
+Pandemia,1.0092634161563463,0.9064032889782729,1.1237962787401081,0.866480022160065,Contraste demencia / diabetes especificada,Razón de OR,Modelo principal (ene-2014 a dic-2025)
+Tendencia previa (por año),0.9795828301594387,0.9559554456981314,1.0037941887996626,0.09772371472417657,Especificidad demencia,OR,Sin 2024–2025 (preliminares)
+Cambio de nivel,0.8930351722613771,0.8180009696300645,0.9749521681576696,0.011519927718877897,Especificidad demencia,OR,Sin 2024–2025 (preliminares)
+Cambio de pendiente (por año),1.093898113671395,1.0589769600326584,1.1299708381350746,5.901249486175345e-8,Especificidad demencia,OR,Sin 2024–2025 (preliminares)
+Tendencia posterior (por año),1.0715638100962965,1.0493871038073277,1.0942091769015256,9.293840266231332e-11,Especificidad demencia,OR,Sin 2024–2025 (preliminares)
+Pandemia,1.0377555657651405,0.9708699487736168,1.109249097303806,0.2755873202101995,Especificidad demencia,OR,Sin 2024–2025 (preliminares)
+Tendencia previa (por año),0.9823952805817067,0.9569943240012837,1.0084704403198903,0.18387672752276046,Control: diabetes especificada,OR,Sin 2024–2025 (preliminares)
+Cambio de nivel,1.0497132695031968,0.9322351158005081,1.1819957535335857,0.4230101517817052,Control: diabetes especificada,OR,Sin 2024–2025 (preliminares)
+Cambio de pendiente (por año),1.0764519496450422,1.0421901704110892,1.1118400775527821,8.04252222908025e-6,Control: diabetes especificada,OR,Sin 2024–2025 (preliminares)
+Tendencia posterior (por año),1.0575013151042665,1.0348083789202827,1.0806918983532923,4.382278995937234e-7,Control: diabetes especificada,OR,Sin 2024–2025 (preliminares)
+Pandemia,1.0150785598517924,0.9614304599665678,1.0717202393469196,0.589046033966121,Control: diabetes especificada,OR,Sin 2024–2025 (preliminares)
+Tendencia previa (por año),0.9971371499174376,0.9600412603898452,1.0356664205679253,0.8821710638091405,Contraste demencia / diabetes especificada,Razón de OR,Sin 2024–2025 (preliminares)
+Cambio de nivel,0.8507420056088395,0.7280101336626091,0.9941646779916566,0.041989158855810664,Contraste demencia / diabetes especificada,Razón de OR,Sin 2024–2025 (preliminares)
+Cambio de pendiente (por año),1.0162070995644517,0.9678315573257776,1.0670006173993667,0.5182396010614363,Contraste demencia / diabetes especificada,Razón de OR,Sin 2024–2025 (preliminares)
+Tendencia posterior (por año),1.013297850985563,0.9799449642730174,1.0477859188487004,0.43916147243053455,Contraste demencia / diabetes especificada,Razón de OR,Sin 2024–2025 (preliminares)
+Pandemia,1.0223401487093489,0.9256653824509083,1.1291114472658628,0.6628809856096046,Contraste demencia / diabetes especificada,Razón de OR,Sin 2024–2025 (preliminares)
+Tendencia previa (por año),0.9797379003012529,0.9560948637711614,1.0039655997110908,0.10049770692530237,Especificidad demencia,OR,Sin 2020–2021 (pandemia)
+Cambio de nivel,0.9072903635417857,0.8187244185598261,1.0054369762462805,0.06337761874746138,Especificidad demencia,OR,Sin 2020–2021 (pandemia)
+Cambio de pendiente (por año),1.0757226620009874,1.0415042943406234,1.111065265722309,9.61585543979399e-6,Especificidad demencia,OR,Sin 2020–2021 (pandemia)
+Tendencia posterior (por año),1.0539262621753218,1.0334013669505884,1.0748588124868967,1.6552023506420215e-7,Especificidad demencia,OR,Sin 2020–2021 (pandemia)
+Pandemia,1.0706782634524858,0.9790862500726939,1.1708385688640992,0.13445306357640022,Especificidad demencia,OR,Sin 2020–2021 (pandemia)
+Tendencia previa (por año),0.9820779960267619,0.956827057282894,1.0079953142407685,0.17358294852117437,Control: diabetes especificada,OR,Sin 2020–2021 (pandemia)
+Cambio de nivel,1.1634118077813154,0.9654032630009861,1.4020327943345743,0.11181167467384948,Control: diabetes especificada,OR,Sin 2020–2021 (pandemia)
+Cambio de pendiente (por año),1.0233575421929215,0.9802486564871431,1.0683622489380815,0.29302996782416635,Control: diabetes especificada,OR,Sin 2020–2021 (pandemia)
+Tendencia posterior (por año),1.0050169242556968,0.9723526110449356,1.0387785321570993,0.7665736067396545,Control: diabetes especificada,OR,Sin 2020–2021 (pandemia)
+Pandemia,1.023704895470472,0.9376678110385873,1.1176364386972473,0.6009233300018588,Control: diabetes especificada,OR,Sin 2020–2021 (pandemia)
+Tendencia previa (por año),0.997617199718376,0.9607570128963286,1.0358915561528423,0.9011576212462066,Contraste demencia / diabetes especificada,Razón de OR,Sin 2020–2021 (pandemia)
+Cambio de nivel,0.7798531504266192,0.6533917725379137,0.9307906248468003,0.0058778712271640825,Contraste demencia / diabetes especificada,Razón de OR,Sin 2020–2021 (pandemia)
+Cambio de pendiente (por año),1.0511699163284165,1.0024951581900212,1.1022080096515012,0.039110596562653734,Contraste demencia / diabetes especificada,Razón de OR,Sin 2020–2021 (pandemia)
+Tendencia posterior (por año),1.0486651883557545,1.017616994026299,1.0806606844468538,0.0019424883987409797,Contraste demencia / diabetes especificada,Razón de OR,Sin 2020–2021 (pandemia)
+Pandemia,1.0458856533653922,0.9469366669037304,1.1551741928974872,0.3762872565578313,Contraste demencia / diabetes especificada,Razón de OR,Sin 2020–2021 (pandemia)
+Tendencia previa (por año),0.9793321336747773,0.955747146448642,1.0034991279982122,0.09312210399436603,Especificidad demencia,OR,Sin mar-2020 a dic-2022 (pandemia completa)
+Cambio de nivel,0.9258796873980366,0.8495262264241109,1.0090956216204179,0.07946503764179082,Especificidad demencia,OR,Sin mar-2020 a dic-2022 (pandemia completa)
+Cambio de pendiente (por año),1.072035565130637,1.0400579014075801,1.104996415439557,6.728868235257682e-6,Especificidad demencia,OR,Sin mar-2020 a dic-2022 (pandemia completa)
+Tendencia posterior (por año),1.0498788773746326,1.032661475332464,1.0673833424477777,7.945691276588828e-9,Especificidad demencia,OR,Sin mar-2020 a dic-2022 (pandemia completa)
+Tendencia previa (por año),0.982010891309657,0.9567329259816326,1.0079567290540814,0.17245791907976266,Control: diabetes especificada,OR,Sin mar-2020 a dic-2022 (pandemia completa)
+Cambio de nivel,1.129035218328207,0.9595477669395489,1.3284596850150652,0.14362604233514614,Control: diabetes especificada,OR,Sin mar-2020 a dic-2022 (pandemia completa)
+Cambio de pendiente (por año),1.0296480963962573,0.9914862848190618,1.0692787370285306,0.12945014177559658,Control: diabetes especificada,OR,Sin mar-2020 a dic-2022 (pandemia completa)
+Tendencia posterior (por año),1.0111256448773802,0.9840199871474086,1.0389779507350025,0.42483686978038904,Control: diabetes especificada,OR,Sin mar-2020 a dic-2022 (pandemia completa)
+Tendencia previa (por año),0.9972721711555478,0.959869423520879,1.0361323727900442,0.8886156558802327,Contraste demencia / diabetes especificada,Razón de OR,Sin mar-2020 a dic-2022 (pandemia completa)
+Cambio de nivel,0.8200627158194582,0.6884798410922123,0.9767938256700724,0.026206995420896082,Contraste demencia / diabetes especificada,Razón de OR,Sin mar-2020 a dic-2022 (pandemia completa)
+Cambio de pendiente (por año),1.0411669471178888,0.9935719611704642,1.091041871284048,0.0910527796687606,Contraste demencia / diabetes especificada,Razón de OR,Sin mar-2020 a dic-2022 (pandemia completa)
+Tendencia posterior (por año),1.0383268218876502,1.0081315680077525,1.0694264749410343,0.012494376124108336,Contraste demencia / diabetes especificada,Razón de OR,Sin mar-2020 a dic-2022 (pandemia completa)
+Tendencia previa (por año),0.9793171727661121,0.9556633681414861,1.0035564371790608,0.09385438325510781,Especificidad demencia,OR,Sin oct-2019 a feb-2020 (estallido social)
+Cambio de nivel,0.8972748818828559,0.7722909338265936,1.0424856467869226,0.15667987224810864,Especificidad demencia,OR,Sin oct-2019 a feb-2020 (estallido social)
+Cambio de pendiente (por año),1.0795763936700802,1.0399161413410114,1.1207492060530555,6.081639624024416e-5,Especificidad demencia,OR,Sin oct-2019 a feb-2020 (estallido social)
+Tendencia posterior (por año),1.057247701634018,1.0284964555213176,1.0868026784242482,7.57509725942546e-5,Especificidad demencia,OR,Sin oct-2019 a feb-2020 (estallido social)
+Pandemia,1.0589158164625991,0.9507920993390646,1.1793353217113576,0.29753107655247574,Especificidad demencia,OR,Sin oct-2019 a feb-2020 (estallido social)
+Tendencia previa (por año),0.9824861952718871,0.9571714924155649,1.0084704063467278,0.18461545204520005,Control: diabetes especificada,OR,Sin oct-2019 a feb-2020 (estallido social)
+Cambio de nivel,1.1967529439102746,0.9566687052609365,1.4970883869011518,0.11589587118067694,Control: diabetes especificada,OR,Sin oct-2019 a feb-2020 (estallido social)
+Cambio de pendiente (por año),1.0183551387269036,0.9728161879055264,1.0660258345456344,0.4358312027016692,Control: diabetes especificada,OR,Sin oct-2019 a feb-2020 (estallido social)
+Tendencia posterior (por año),1.0005198656833705,0.9625497666782814,1.0399877868981429,0.9789944501213607,Control: diabetes especificada,OR,Sin oct-2019 a feb-2020 (estallido social)
+Pandemia,0.9841037675784804,0.8645596802008327,1.1201774123183625,0.8083898362172761,Control: diabetes especificada,OR,Sin oct-2019 a feb-2020 (estallido social)
+Tendencia previa (por año),0.9967744864958935,0.9597165422422351,1.0352633649596663,0.86726277298253,Contraste demencia / diabetes especificada,Razón de OR,Sin oct-2019 a feb-2020 (estallido social)
+Cambio de nivel,0.7497578228101036,0.59292398189286,0.948075655618402,0.016158383865298935,Contraste demencia / diabetes especificada,Razón de OR,Sin oct-2019 a feb-2020 (estallido social)
+Cambio de pendiente (por año),1.0601177846617873,1.0062589735827405,1.1168593243494749,0.028196182834075986,Contraste demencia / diabetes especificada,Razón de OR,Sin oct-2019 a feb-2020 (estallido social)
+Tendencia posterior (por año),1.0566983604314173,1.0143928226385377,1.1007682625691564,0.00815705166280288,Contraste demencia / diabetes especificada,Razón de OR,Sin oct-2019 a feb-2020 (estallido social)
+Pandemia,1.0760204882977886,0.9256290514645699,1.250846750547273,0.3401429494077324,Contraste demencia / diabetes especificada,Razón de OR,Sin oct-2019 a feb-2020 (estallido social)
+Tendencia previa (por año),0.9741393544643684,0.9501368355129454,0.998748229147387,0.03955140768086631,Especificidad demencia,OR,Intervención en ene-2020
+Cambio de nivel,0.9703496511240396,0.8582185641379336,1.097131295898202,0.6309333676455988,Especificidad demencia,OR,Intervención en ene-2020
+Cambio de pendiente (por año),1.0768848151819137,1.0449293036903704,1.1098175743313412,1.4384257575093476e-6,Especificidad demencia,OR,Intervención en ene-2020
+Tendencia posterior (por año),1.04903587869379,1.0284185491184095,1.070066536363247,2.2782916581845645e-6,Especificidad demencia,OR,Intervención en ene-2020
+Pandemia,1.0329934657054918,0.9500348948315706,1.1231961120537812,0.4472685144980595,Especificidad demencia,OR,Intervención en ene-2020
+Tendencia previa (por año),0.9839986249896636,0.9604914496425359,1.0080811175798614,0.1910185821008181,Control: diabetes especificada,OR,Intervención en ene-2020
+Cambio de nivel,1.1250726453356321,0.9299775120544569,1.3610957693871595,0.225180855748994,Control: diabetes especificada,OR,Intervención en ene-2020
+Cambio de pendiente (por año),1.0295576079017212,0.9911138149567066,1.069492576929337,0.13354240494520808,Control: diabetes especificada,OR,Intervención en ene-2020
+Tendencia posterior (por año),1.013083270522941,0.980844178625185,1.0463820200799274,0.43082485038818924,Control: diabetes especificada,OR,Intervención en ene-2020
+Pandemia,1.024322596481413,0.9161014476155381,1.1453281559519584,0.6731467471509462,Control: diabetes especificada,OR,Intervención en ene-2020
+Tendencia previa (por año),0.9899804021446424,0.9530825728764112,1.028306701351841,0.6033207624375423,Contraste demencia / diabetes especificada,Razón de OR,Intervención en ene-2020
+Cambio de nivel,0.8624773298358466,0.6831660832261522,1.0888525685701016,0.21344459313421804,Contraste demencia / diabetes especificada,Razón de OR,Intervención en ene-2020
+Cambio de pendiente (por año),1.0459684886871163,0.995698743243127,1.0987761978717974,0.07370069083173067,Contraste demencia / diabetes especificada,Razón de OR,Intervención en ene-2020
+Tendencia posterior (por año),1.0354883050610952,0.9953024686421161,1.0772966647828612,0.08419633004755664,Contraste demencia / diabetes especificada,Razón de OR,Intervención en ene-2020
+Pandemia,1.0084649789346818,0.8731619487126566,1.1647342342816716,0.9086970176779202,Contraste demencia / diabetes especificada,Razón de OR,Intervención en ene-2020
+Tendencia previa (por año),1.0180190108723792,0.9960743435856573,1.0404471445041847,0.10822420938604994,Especificidad demencia,OR,R54 en el denominador de la demencia
+Cambio de nivel,0.9060823021053555,0.8330334842284345,0.9855367806120624,0.021464559343032805,Especificidad demencia,OR,R54 en el denominador de la demencia
+Cambio de pendiente (por año),1.0433869237941225,1.0154820982883612,1.0720585567973466,0.0021348165379635096,Especificidad demencia,OR,R54 en el denominador de la demencia
+Tendencia posterior (por año),1.062187724118067,1.0464333107647066,1.0781793255822756,2.50844384840809e-15,Especificidad demencia,OR,R54 en el denominador de la demencia
+Pandemia,1.0475395848794873,0.9792940095910759,1.1205410950565342,0.17661447757796664,Especificidad demencia,OR,R54 en el denominador de la demencia
+Tendencia previa (por año),0.9824401934726262,0.9570367048277715,1.0085179898342842,0.18503193424292252,Control: diabetes especificada,OR,R54 en el denominador de la demencia
+Cambio de nivel,1.093647140631583,0.9431882402520522,1.268107486043304,0.2358395816400168,Control: diabetes especificada,OR,R54 en el denominador de la demencia
+Cambio de pendiente (por año),1.0368781576014574,1.0025953141901838,1.0723332719536849,0.03476404898690164,Control: diabetes especificada,OR,R54 en el denominador de la demencia
+Tendencia posterior (por año),1.018670777761516,0.9961402029639824,1.0417109462881218,0.10499659635701097,Control: diabetes especificada,OR,R54 en el denominador de la demencia
+Pandemia,1.0424255568164102,0.9614943585443645,1.130168920750733,0.313602175807944,Control: diabetes especificada,OR,R54 en el denominador de la demencia
+Tendencia previa (por año),1.0362147412654443,0.9994760712828149,1.0743038486531034,0.053415647174879316,Contraste demencia / diabetes especificada,Razón de OR,R54 en el denominador de la demencia
+Cambio de nivel,0.8284960188376382,0.6988009764713767,0.9822620121337678,0.030307682624469777,Contraste demencia / diabetes especificada,Razón de OR,R54 en el denominador de la demencia
+Cambio de pendiente (por año),1.0062772719340036,0.9628975220586707,1.0516113343463789,0.7807568772684199,Contraste demencia / diabetes especificada,Razón de OR,R54 en el denominador de la demencia
+Tendencia posterior (por año),1.0427193429783905,1.0142843383213955,1.0719515101856636,0.0030224883105378552,Contraste demencia / diabetes especificada,Razón de OR,R54 en el denominador de la demencia
+Pandemia,1.004905892792696,0.9052119993426687,1.1155793936699805,0.9268510457497048,Contraste demencia / diabetes especificada,Razón de OR,R54 en el denominador de la demencia
+Tendencia previa (por año),0.9713690494286216,0.9422688735557164,1.0013679286967034,0.061218964071916876,Especificidad demencia,OR,Tendencia previa desde ene-2016
+Cambio de nivel,0.9260827358461513,0.8522888432652688,1.0062659395452882,0.06989931896416336,Especificidad demencia,OR,Tendencia previa desde ene-2016
+Cambio de pendiente (por año),1.0859466754410592,1.0493499256168193,1.123819760322845,2.427520981421768e-6,Especificidad demencia,OR,Tendencia previa desde ene-2016
+Tendencia posterior (por año),1.0548549898533535,1.0401125384876135,1.0698063992541416,1.0303933651884164e-13,Especificidad demencia,OR,Tendencia previa desde ene-2016
+Pandemia,1.0513236239587556,0.9817235402257236,1.1258580618731402,0.15209213709326935,Especificidad demencia,OR,Tendencia previa desde ene-2016
+Tendencia previa (por año),0.9757131837787264,0.934046111174718,1.0192389921759861,0.26951343419792445,Control: diabetes especificada,OR,Tendencia previa desde ene-2016
+Cambio de nivel,1.1021962839840203,0.9558962320536519,1.2708875793120578,0.180503322825394,Control: diabetes especificada,OR,Tendencia previa desde ene-2016
+Cambio de pendiente (por año),1.0446849862094167,0.9945442099131,1.097353651585513,0.08150862774236697,Control: diabetes especificada,OR,Tendencia previa desde ene-2016
+Tendencia posterior (por año),1.0193129139402248,0.9970810267109868,1.042040504925259,0.08909703829557356,Control: diabetes especificada,OR,Tendencia previa desde ene-2016
+Pandemia,1.0436327106647894,0.9643277746368949,1.1294595711293791,0.28952822027018643,Control: diabetes especificada,OR,Tendencia previa desde ene-2016
+Tendencia previa (por año),0.9955477343101723,0.9646425711338797,1.027443035325634,0.7815217744144428,Contraste demencia / diabetes especificada,Razón de OR,Tendencia previa desde ene-2016
+Cambio de nivel,0.8402158029589776,0.7180035790336998,0.983229911600294,0.029939716300702583,Contraste demencia / diabetes especificada,Razón de OR,Tendencia previa desde ene-2016
+Cambio de pendiente (por año),1.039496776289951,0.9962076409029917,1.08466699466163,0.07427391007291735,Contraste demencia / diabetes especificada,Razón de OR,Tendencia previa desde ene-2016
+Tendencia posterior (por año),1.0348686604581887,1.006447634585583,1.064092266300078,0.015850146406558692,Contraste demencia / diabetes especificada,Razón de OR,Tendencia previa desde ene-2016
+Pandemia,1.0073693677748,0.9026191238043064,1.1242760278044073,0.8957205591930657,Contraste demencia / diabetes especificada,Razón de OR,Tendencia previa desde ene-2016
+Tendencia previa (por año),0.9342720393468033,0.9082493163024936,0.9610403529492184,2.3908021115943962e-6,Especificidad demencia,OR,Tendencia previa desde ene-2017
+Cambio de nivel,0.9659025112792411,0.8932005652590621,1.0445220229176055,0.3848732123430295,Especificidad demencia,OR,Tendencia previa desde ene-2017
+Cambio de pendiente (por año),1.1289576941579833,1.0934866769115823,1.1655793363649445,9.539579341663459e-14,Especificidad demencia,OR,Tendencia previa desde ene-2017
+Tendencia posterior (por año),1.0547536072572437,1.0399619128251472,1.0697556884558883,1.3829588437765966e-13,Especificidad demencia,OR,Tendencia previa desde ene-2017
+Pandemia,1.0505053689425643,0.9812032348198229,1.124702295116056,0.1570585543904896,Especificidad demencia,OR,Tendencia previa desde ene-2017
+Tendencia previa (por año),0.895380783001309,0.8594499802451907,0.9328137355234098,1.2342358613864705e-7,Control: diabetes especificada,OR,Tendencia previa desde ene-2017
+Cambio de nivel,1.2237656334676634,1.0721821222799437,1.396779795648833,0.0027622596351132463,Control: diabetes especificada,OR,Tendencia previa desde ene-2017
+Cambio de pendiente (por año),1.1384546914478126,1.0856382658395418,1.193840642193332,8.783377158808469e-8,Control: diabetes especificada,OR,Tendencia previa desde ene-2017
+Tendencia posterior (por año),1.0193504530400561,0.9971288442649534,1.0420672835704954,0.088322526173029825,Control: diabetes especificada,OR,Tendencia previa desde ene-2017
+Pandemia,1.0438321582030596,0.9643591159963528,1.1298545909146342,0.28834210432686297,Control: diabetes especificada,OR,Tendencia previa desde ene-2017
+Tendencia previa (por año),1.0434354378425814,0.980769664415334,1.1101052086422147,0.1784574404555149,Contraste demencia / diabetes especificada,Razón de OR,Tendencia previa desde ene-2017
+Cambio de nivel,0.7892871681175231,0.6709042931322486,0.9285590212077811,0.004317296290113146,Contraste demencia / diabetes especificada,Razón de OR,Tendencia previa desde ene-2017
+Cambio de pendiente (por año),0.9916579927500206,0.9252166149901248,1.0628706387806235,0.812848422919912,Contraste demencia / diabetes especificada,Razón de OR,Tendencia previa desde ene-2017
+Tendencia posterior (por año),1.034731091855213,1.0062014401783494,1.0640696680598125,0.01669346443214477,Contraste demencia / diabetes especificada,Razón de OR,Tendencia previa desde ene-2017
+Pandemia,1.0063929920984545,0.9007981752668976,1.1243660148898382,0.9102829967007241,Contraste demencia / diabetes especificada,Razón de OR,Tendencia previa desde ene-2017
+Tendencia previa (por año),0.9833795108039827,0.9597419299641153,1.0075992640076044,0.17697017636804882,Especificidad demencia,OR,Mujeres
+Cambio de nivel,0.8963648333084264,0.81142048151717,0.9902016681779325,0.031252320026271145,Especificidad demencia,OR,Mujeres
+Cambio de pendiente (por año),1.0772599170213488,1.0423665395929778,1.1133213555319896,9.426336856457237e-6,Especificidad demencia,OR,Mujeres
+Tendencia posterior (por año),1.0593553302091931,1.038097864690415,1.081048091720432,2.470581903116327e-8,Especificidad demencia,OR,Mujeres
+Pandemia,1.0339358897147335,0.9520896318518277,1.1228180501881235,0.42768726144561825,Especificidad demencia,OR,Mujeres
+Tendencia previa (por año),0.9886746876944769,0.9544889999184994,1.0240847596685083,0.5258157250489663,Control: diabetes especificada,OR,Mujeres
+Cambio de nivel,1.0765899031003938,0.9166436519063322,1.2644453676707,0.36847232667064983,Control: diabetes especificada,OR,Mujeres
+Cambio de pendiente (por año),1.0261561395619618,0.9839448563972224,1.0701782888690763,0.2282896802818477,Control: diabetes especificada,OR,Mujeres
+Tendencia posterior (por año),1.0145346008071927,0.9906003619224242,1.0390471231380538,0.23615015502902173,Control: diabetes especificada,OR,Mujeres
+Pandemia,1.0455459656715986,0.9453549908452727,1.156355418777363,0.38615698109466773,Control: diabetes especificada,OR,Mujeres
+Tendencia previa (por año),0.9946441666291016,0.9478444654477192,1.0437545971658875,0.8271184599722542,Contraste demencia / diabetes especificada,Razón de OR,Mujeres
+Cambio de nivel,0.8325963588433831,0.6810167459958787,1.0179143183117185,0.07396550402186365,Contraste demencia / diabetes especificada,Razón de OR,Mujeres
+Cambio de pendiente (por año),1.0498011710669983,0.9928239269255387,1.1100482863929777,0.08781446276077555,Contraste demencia / diabetes especificada,Razón de OR,Mujeres
+Tendencia posterior (por año),1.0441786109221896,1.0111809948310335,1.0782530299529434,0.008323229555582828,Contraste demencia / diabetes especificada,Razón de OR,Mujeres
+Pandemia,0.9888956809266005,0.8626810175558545,1.1335761977537306,0.8726549755520778,Contraste demencia / diabetes especificada,Razón de OR,Mujeres
+Tendencia previa (por año),0.9717512801563388,0.9388207841880746,1.0058368608681238,0.10328643341817823,Especificidad demencia,OR,Hombres
+Cambio de nivel,0.9254294954163723,0.7966579173483206,1.075015677792042,0.31069570955443415,Especificidad demencia,OR,Hombres
+Cambio de pendiente (por año),1.0774775564241177,1.0368874681001625,1.1196565879273797,1.3956583836459478e-4,Especificidad demencia,OR,Hombres
+Tendencia posterior (por año),1.0470401947948602,1.0262035088983228,1.0682999619568447,7.3909160286790315e-6,Especificidad demencia,OR,Hombres
+Pandemia,1.089762334889297,1.0071441965799957,1.1791578113403198,0.03260003845062366,Especificidad demencia,OR,Hombres
+Tendencia previa (por año),0.9759077107858278,0.9554616339965842,0.9967913164524195,0.023976729560688834,Control: diabetes especificada,OR,Hombres
+Cambio de nivel,1.1115941740264121,0.9450982286368004,1.3074213560972785,0.20127498703369384,Control: diabetes especificada,OR,Hombres
+Cambio de pendiente (por año),1.0481580969039916,1.0142429587547699,1.083207318938886,0.00506709743408815,Control: diabetes especificada,OR,Hombres
+Tendencia posterior (por año),1.0229055688912043,0.9962703390975349,1.0502528900102104,0.0924887777146876,Control: diabetes especificada,OR,Hombres
+Pandemia,1.0400080691141371,0.9428109786981419,1.14722548661455,0.43325935648827507,Control: diabetes especificada,OR,Hombres
+Tendencia previa (por año),0.9957409593309366,0.9580846121625345,1.0348773432978284,0.8282089557885383,Contraste demencia / diabetes especificada,Razón de OR,Hombres
+Cambio de nivel,0.8325246002903085,0.6955966632263861,0.996406749385118,0.045579798753035146,Contraste demencia / diabetes especificada,Razón de OR,Hombres
+Cambio de pendiente (por año),1.0279723637175813,0.981484338828387,1.076662294814141,0.24262456169663765,Contraste demencia / diabetes especificada,Razón de OR,Hombres
+Tendencia posterior (por año),1.0235941876138348,0.9956978840376067,1.0522720573314526,0.09809137786035953,Contraste demencia / diabetes especificada,Razón de OR,Hombres
+Pandemia,1.0478402689870852,0.940088407558981,1.1679425259182772,0.39862559431782885,Contraste demencia / diabetes especificada,Razón de OR,Hombres
+Tendencia previa (por año),0.9794109599212062,0.9557932680471667,1.0036122459553056,0.09482567160627542,Especificidad demencia,OR,Diabetes con escalón en ene-2018
+Cambio de nivel,0.9065689678952166,0.8339813209754889,0.9854744619331267,0.02124286388072497,Especificidad demencia,OR,Diabetes con escalón en ene-2018
+Cambio de pendiente (por año),1.0772975231901574,1.0469159735287885,1.108560746818841,3.3730169197654797e-7,Especificidad demencia,OR,Diabetes con escalón en ene-2018
+Tendencia posterior (por año),1.05511700130841,1.0403646442955838,1.0700785465502163,8.120800313598227e-14,Especificidad demencia,OR,Diabetes con escalón en ene-2018
+Pandemia,1.0520819785983417,0.9829816290960691,1.1260398535720995,0.1429805171360968,Especificidad demencia,OR,Diabetes con escalón en ene-2018
+Tendencia previa (por año),1.006954769006622,0.9594078089586838,1.0568580924160949,0.7788330460999098,Control: diabetes especificada,OR,Diabetes con escalón en ene-2018
+Cambio de nivel,1.110973234005625,0.9714507569244705,1.2705343198089454,0.12430012950125692,Control: diabetes especificada,OR,Diabetes con escalón en ene-2018
+Cambio de pendiente (por año),1.0118542007152505,0.9607472073571027,1.065679833014119,0.655846555082166,Control: diabetes especificada,OR,Diabetes con escalón en ene-2018
+Tendencia posterior (por año),1.0188914129496054,0.9964131025609391,1.0418768166679664,0.10011567628071207,Control: diabetes especificada,OR,Diabetes con escalón en ene-2018
+Pandemia,1.043023360101096,0.9623703406801568,1.1304356376441393,0.3049488105221625,Control: diabetes especificada,OR,Diabetes con escalón en ene-2018
+Tendencia previa (por año),0.9726464286770606,0.9166961994721081,1.0320115603872155,0.35885361225828954,Contraste demencia / diabetes especificada,Razón de OR,Diabetes con escalón en ene-2018
+Cambio de nivel,0.8160133296261605,0.6939868274817321,0.9594962436734447,0.01388151100486901,Contraste demencia / diabetes especificada,Razón de OR,Diabetes con escalón en ene-2018
+Cambio de pendiente (por año),1.0646766326780346,0.9989941045910736,1.1346776992589345,0.05372802376608548,Contraste demencia / diabetes especificada,Razón de OR,Diabetes con escalón en ene-2018
+Tendencia posterior (por año),1.0355539244702092,1.0071355018194785,1.0647742320157692,0.013862059866125025,Contraste demencia / diabetes especificada,Razón de OR,Diabetes con escalón en ene-2018
+Pandemia,1.0086849622036835,0.9053975541701138,1.1237553583943967,0.8753284588293294,Contraste demencia / diabetes especificada,Razón de OR,Diabetes con escalón en ene-2018
+Tendencia previa (por año),0.9794109599212062,0.9523178069576758,1.007274904874703,0.14607110149722075,Especificidad demencia,OR,Driscoll–Kraay con rezago de 12 meses
+Cambio de nivel,0.9065689678952166,0.8345461113983694,0.9848075286978132,0.0202071145149414,Especificidad demencia,OR,Driscoll–Kraay con rezago de 12 meses
+Cambio de pendiente (por año),1.0772975231901574,1.0448120940266261,1.110792993406977,1.8776840426723984e-6,Especificidad demencia,OR,Driscoll–Kraay con rezago de 12 meses
+Tendencia posterior (por año),1.05511700130841,1.0430511059780518,1.0673224735293814,6.078504142291534e-20,Especificidad demencia,OR,Driscoll–Kraay con rezago de 12 meses
+Pandemia,1.0520819785983417,0.9869755302844181,1.121483213846681,0.11929067493703167,Especificidad demencia,OR,Driscoll–Kraay con rezago de 12 meses
+Tendencia previa (por año),0.9824401934726262,0.9610201840848877,1.0043376296717565,0.11521881861034095,Control: diabetes especificada,OR,Driscoll–Kraay con rezago de 12 meses
+Cambio de nivel,1.093647140631583,0.9369770743664099,1.2765136959411991,0.2564621672657907,Control: diabetes especificada,OR,Driscoll–Kraay con rezago de 12 meses
+Cambio de pendiente (por año),1.0368781576014574,1.0010862658820194,1.0739497187724858,0.043323774616525985,Control: diabetes especificada,OR,Driscoll–Kraay con rezago de 12 meses
+Tendencia posterior (por año),1.018670777761516,0.9930586370858017,1.044943485422396,0.1544886161780754,Control: diabetes especificada,OR,Driscoll–Kraay con rezago de 12 meses
+Pandemia,1.0424255568164102,0.9604213588142677,1.1314315654595373,0.32024260400103177,Control: diabetes especificada,OR,Driscoll–Kraay con rezago de 12 meses
+Tendencia previa (por año),0.9969166229593327,0.9622618284877259,1.0328194714889047,0.8641641930485874,Contraste demencia / diabetes especificada,Razón de OR,Driscoll–Kraay con rezago de 12 meses
+Cambio de nivel,0.8289410122653529,0.7114079865285282,0.9658918859887621,0.01617917875755953,Contraste demencia / diabetes especificada,Razón de OR,Driscoll–Kraay con rezago de 12 meses
+Cambio de pendiente (por año),1.038981788994467,0.9972110761853645,1.0825021739544796,0.0677599011017331,Contraste demencia / diabetes especificada,Razón de OR,Driscoll–Kraay con rezago de 12 meses
+Tendencia posterior (por año),1.0357782164006102,1.0107523606213857,1.0614237031417622,0.004846491373071641,Contraste demencia / diabetes especificada,Razón de OR,Driscoll–Kraay con rezago de 12 meses
+Pandemia,1.0092634161563463,0.927160292223392,1.098637044462805,0.8313292177619118,Contraste demencia / diabetes especificada,Razón de OR,Driscoll–Kraay con rezago de 12 meses

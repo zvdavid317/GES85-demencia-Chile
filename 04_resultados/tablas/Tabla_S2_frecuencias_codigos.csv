@@ -1,0 +1,57 @@
+grupo,codigo,descripcion,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,total,patron
+Demencia: Alzheimer,G30.0,EA de comienzo temprano,1,4,0,0,0,0,0,0,0,0,0,9,13,27,estable
+Demencia: Alzheimer,G30.1,EA de comienzo tardío,4,0,1,0,0,0,0,0,2,0,0,13,16,36,estable
+Demencia: Alzheimer,G30.8,Otros tipos de EA,1,0,0,0,0,0,0,0,0,0,0,0,0,1,escaso
+Demencia: Alzheimer,G30.9,"EA, no especificada",1750,1761,1822,1750,1902,2013,2036,2180,2709,3105,3120,3438,3781,31367,estable
+Demencia: vascular,F01.0,Demencia vascular de comienzo agudo,4,8,0,0,0,0,0,0,0,1,0,2,1,16,escaso
+Demencia: vascular,F01.1,Demencia vascular por infartos múltiples,8,5,6,6,10,15,9,8,5,15,13,7,11,118,estable
+Demencia: vascular,F01.2,Demencia vascular subcortical,143,6,0,1,0,1,0,1,0,1,0,2,1,156,cambio brusco
+Demencia: vascular,F01.3,"Demencia vascular mixta, cortical y subcortical",26,10,11,14,21,4,10,10,0,6,20,18,6,156,cambio brusco
+Demencia: vascular,F01.8,Otras demencias vasculares,1,0,0,0,0,1,0,0,0,0,0,0,0,2,escaso
+Demencia: vascular,F01.9,"Demencia vascular, no especificada",200,105,103,110,132,200,143,151,215,233,250,313,332,2487,estable
+Demencia: frontotemporal,G31.0,Atrofia cerebral circunscrita (frontotemporal),2,21,11,10,11,18,19,31,24,44,59,74,76,400,cambio brusco
+Demencia: Lewy y otras degenerativas,G31.8,Otras enf. degenerativas especificadas del SN (incl. Lewy),11,13,27,28,23,38,38,40,56,42,78,89,109,592,estable
+Demencia: no especificada,F03,"Demencia, no especificada",1457,1491,1265,1449,1549,1741,1913,2002,2270,2443,2425,2794,2791,25590,estable
+Demencia: no especificada,G31.1,"Degeneración cerebral senil, NCOP",1,0,0,3,0,0,2,0,0,1,2,1,0,10,escaso
+Demencia: no especificada,G31.9,"Degeneración del sistema nervioso, no especificada",13,9,9,7,6,7,15,6,9,17,17,16,16,147,estable
+ACV especificado (I60–I63),I60.0,HSA de sifón y bifurcación carotídea,3,0,9,4,1,12,7,11,12,11,12,17,6,105,estable
+ACV especificado (I60–I63),I60.1,HSA de arteria cerebral media,3,0,1,4,0,7,8,5,7,10,9,14,6,74,estable
+ACV especificado (I60–I63),I60.2,HSA de arteria comunicante anterior,5,1,1,2,3,7,9,9,8,4,16,11,10,86,estable
+ACV especificado (I60–I63),I60.3,HSA de arteria comunicante posterior,1,1,2,2,2,3,2,6,4,7,5,5,8,48,estable
+ACV especificado (I60–I63),I60.4,HSA de arteria basilar,1,0,0,1,2,1,3,3,3,5,3,4,7,33,estable
+ACV especificado (I60–I63),I60.5,HSA de arteria vertebral,1,0,0,0,0,0,3,1,1,0,1,1,2,10,escaso
+ACV especificado (I60–I63),I60.6,HSA de otras arterias intracraneales,2,3,1,0,0,0,1,1,0,0,0,1,0,9,escaso
+ACV especificado (I60–I63),I60.7,HSA de arteria intracraneal no especificada,3,4,1,0,1,0,0,1,1,1,2,1,1,16,escaso
+ACV especificado (I60–I63),I60.8,Otras hemorragias subaracnoideas,16,10,7,10,23,15,13,17,26,22,26,17,22,224,estable
+ACV especificado (I60–I63),I60.9,"HSA, no especificada",446,388,426,386,388,405,410,394,427,404,418,456,476,5424,estable
+ACV especificado (I60–I63),I61.0,Hemorragia intraencefálica hemisférica subcortical,3,0,0,0,0,4,4,1,5,7,4,1,2,31,estable
+ACV especificado (I60–I63),I61.1,Hemorragia intraencefálica hemisférica cortical,12,6,2,0,1,16,12,22,11,14,33,17,17,163,cambio brusco
+ACV especificado (I60–I63),I61.2,"Hemorragia intraencefálica hemisférica, no especificada",101,10,12,4,6,2,6,1,2,4,2,3,7,160,cambio brusco
+ACV especificado (I60–I63),I61.3,Hemorragia intraencefálica en tronco encefálico,17,3,5,0,7,20,23,23,24,21,16,16,20,195,estable
+ACV especificado (I60–I63),I61.4,Hemorragia intraencefálica cerebelosa,14,19,18,16,18,23,35,26,41,22,36,35,32,335,estable
+ACV especificado (I60–I63),I61.5,Hemorragia intraencefálica intraventricular,5,15,7,4,3,25,35,22,21,25,23,20,22,227,cambio brusco
+ACV especificado (I60–I63),I61.6,Hemorragia intraencefálica de localización múltiple,0,1,0,0,0,0,0,0,1,0,1,0,0,3,escaso
+ACV especificado (I60–I63),I61.8,Otras hemorragias intraencefálicas,35,29,27,33,36,49,33,40,35,20,28,12,25,402,cambio brusco
+ACV especificado (I60–I63),I61.9,"Hemorragia intraencefálica, no especificada",1537,1716,1657,1613,1529,1435,1453,1390,1492,1356,1445,1471,1421,19515,estable
+ACV especificado (I60–I63),I62.0,Hemorragia subdural no traumática,180,154,186,193,175,172,181,177,165,179,188,192,216,2358,estable
+ACV especificado (I60–I63),I62.1,Hemorragia extradural no traumática,2,1,0,1,2,3,0,1,4,3,2,2,1,22,estable
+ACV especificado (I60–I63),I62.9,"Hemorragia intracraneal no traumática, no especificada",23,61,33,29,21,74,85,101,99,103,113,109,121,972,cambio brusco
+ACV especificado (I60–I63),I63.0,Infarto cerebral por trombosis de arterias precerebrales,0,6,1,3,11,7,7,13,8,16,11,11,4,98,estable
+ACV especificado (I60–I63),I63.1,Infarto cerebral por embolia de arterias precerebrales,4,2,0,0,0,1,1,1,1,1,1,1,3,16,escaso
+ACV especificado (I60–I63),I63.2,Infarto cerebral por oclusión/estenosis no esp. de arterias precerebrales,7,8,14,5,4,26,36,50,51,60,62,87,89,499,cambio brusco
+ACV especificado (I60–I63),I63.3,Infarto cerebral por trombosis de arterias cerebrales,33,21,19,13,34,12,13,15,4,12,8,25,12,221,cambio brusco
+ACV especificado (I60–I63),I63.4,Infarto cerebral por embolia de arterias cerebrales,14,13,7,4,9,16,13,11,18,13,13,17,21,169,estable
+ACV especificado (I60–I63),I63.5,Infarto cerebral por oclusión/estenosis no esp. de arterias cerebrales,12,5,4,0,18,46,46,47,37,78,79,64,55,491,cambio brusco
+ACV especificado (I60–I63),I63.6,"Infarto cerebral por trombosis de venas cerebrales, no piógeno",1,1,0,0,0,0,0,0,0,0,0,0,0,2,escaso
+ACV especificado (I60–I63),I63.8,Otros infartos cerebrales,110,57,64,45,47,29,17,26,12,11,17,12,19,466,estable
+ACV especificado (I60–I63),I63.9,"Infarto cerebral, no especificado",282,320,316,346,308,359,349,313,330,295,338,321,359,4236,estable
+ACV no especificado (I64),I64,ACV no especificado como hemorrágico o isquémico,2591,2470,2363,2154,2114,1918,1794,1851,1915,2033,1918,1886,1832,26839,estable
+Sensibilidad: senilidad,R54,Senilidad,449,470,395,418,342,235,204,198,189,211,148,179,169,3607,estable
+Sensibilidad: Binswanger,I67.3,Leucoencefalopatía vascular progresiva (Binswanger),0,0,0,0,1,0,0,1,1,1,1,0,0,5,escaso
+Excluido por protocolo,A81.0,Enfermedad de Creutzfeldt-Jakob,72,91,101,79,82,85,103,89,92,111,106,93,103,1207,estable
+Excluido por protocolo,F05.9,"Delirium, no especificado",1,0,0,0,0,10,20,20,31,34,32,30,40,218,aparece
+Excluido por protocolo,F06.7,Trastorno cognoscitivo leve,0,0,0,1,0,5,24,50,40,53,65,125,170,533,aparece
+Excluido por protocolo,F10.6,Síndrome amnésico por alcohol,0,0,0,0,0,1,0,0,2,1,1,1,2,8,escaso
+Excluido por protocolo,F10.7,Trastorno residual y de comienzo tardío por alcohol,3,3,1,3,4,1,4,3,3,5,3,1,1,35,estable
+Excluido por protocolo,G10,Enfermedad de Huntington,9,18,4,12,11,16,8,10,11,13,16,22,14,164,estable
+Excluido por protocolo,G31.2,Degeneración del sistema nervioso debida al alcohol,12,11,28,11,12,10,8,9,14,10,13,4,6,148,cambio brusco

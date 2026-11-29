@@ -1,0 +1,65 @@
+ARCHIVO: DEIS_def_2014.xlsx
+Filas: 101.960 | Columnas: 27
+
+== AÑO | numérico (leído como texto) | faltantes: 0 (0.00%) | distintos: 1
+   valores: 2014=101960
+== FECHA_DEF | numérico (leído como texto) | faltantes: 3 (0.00%) | distintos: 365
+   ejemplos: 41899 | 41689 | 41806 | 42001 | 41924 | 41908 | 41751 | 41795 | 41664 | 41810 | 41996 | 41903
+   rango: 41640 a 42004
+== SEXO_NOMBRE | texto | faltantes: 0 (0.00%) | distintos: 3
+   valores: Hombre=53975; Mujer=47968; Indeterminado=17
+== EDAD_TIPO | numérico (leído como texto) | faltantes: 8 (0.01%) | distintos: 4
+   valores: 1=100127; 4=730; 3=600; 2=495
+== EDAD_CANT | numérico (leído como texto) | faltantes: 8 (0.01%) | distintos: 111
+   ejemplos: 16 | 12 | 15 | 32 | 20 | 17 | 14 | 19 | 22 | 3 | 40 | 21
+   rango: 1 a 112
+== COD_COMUNA | numérico (leído como texto) | faltantes: 0 (0.00%) | distintos: 341
+   ejemplos: 10302 | 13116 | 10403 | 7109 | 1107 | 6303 | 13122 | 13125 | 5109 | 13101 | 13115 | 10301
+   rango: 1101 a 99999
+== COMUNA | texto | faltantes: 0 (0.00%) | distintos: 341
+   ejemplos: Puerto Octay | Lo Espejo | Hualaihué | San Clemente | Alto Hospicio | Chimbarongo | Peñalolén | Quilicura | Viña del Mar | Santiago | Lo Barnechea | Osorno
+== NOMBRE_REGION | texto | faltantes: 0 (0.00%) | distintos: 17
+   valores: Metropolitana de Santiago=38839; De Valparaíso=12106; Del Bíobío=9440; Del Maule=6194; De La Araucanía=6148; Del Libertador B. O'Higgins=5341; De Los Lagos=5052; De Coquimbo=4133; De Ñuble=3312; De Antofagasta=3068; De Los Ríos=2614; De Atacama=1484; De Tarapacá=1425; De Arica y Parinacota=1205; De Magallanes y de La Antártica Chilena=1095; De Aisén del Gral. C. Ibáñez del Campo=483; Ignorada=21
+== DIAG1 | texto | faltantes: 101.960 (100.00%) | distintos: 0
+   valores: 
+== CAPITULO_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 19
+   valores: I00-I99=28064; C00-D48=26042; J00-J99=10448; S00-T98=7746; K00-K93=7469; E00-E90=5188; G00-G99=3584; N00-N99=3073; R00-R99=2618; A00-B99=2599; F00-F99=1836; Q00-Q99=982; P00-P96=848; M00-M99=570; D50-D89=500; L00-L99=332; O00-O99=56; H00-H59=4; H60-H95=1
+== GLOSA_CAPITULO_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 19
+   valores: Enfermedades del sistema circulatorio=28064; Tumores [Neoplasias]=26042; Enfermedades del sistema respiratorio=10448; Traumatismos, envenenamientos y algunas otras consecuencias de causas externas=7746; Enfermedades del sistema digestivo=7469; Enfermedades endocrinas, nutricionales y metabólicas=5188; Enfermedades del sistema nervioso central=3584; Enfermedades del sistema genitourinario=3073; Síntomas, signos y hallazgos anormales clínicos y de laboratorio, no clasificados en otra parte=2618; Ciertas enfermedades infecciosas y parasitarias=2599; Trastornos mentales y del comportamiento=1836; Malformaciones congénitas, deformidades y anomalías cromosómicas=982; Ciertas afecciones originadas en el período perinatal=848; Enfermedades del sistema osteomuscular y del tejido conjuntivo=570; Enfermedades de la sangre y de los órganos hematopoyéticos, y ciertos trastornos que afectan el mecanismo de la inmunidad=500; Enfermedades de la piel y del tejido subcutáneo=332; Embarazo, parto y puerperio=56; Enfermedades del ojo y sus anexos=4; Enfermedades del oído y de la apófisis mastoides=1
+== CODIGO_GRUPO_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 174
+   ejemplos: S20-S29 | T00-T07 | T66-T78 | T51-T65 | S00-S09 | S30-S39 | T20-T32 | S10-S19 | T90-T98 | T15-T19 | T36-T50 | S60-S69
+== GLOSA_GRUPO_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 174
+   ejemplos: Traumatismos del tórax | Traumatismos que afectan múltiples regiones del cuerpo | Otros efectos y los no especificados de causas externas | Efectos tóxicos de sustancias de procedencia principalmente no medicinal | Traumatismos de la cabeza | Traumatismos del abdomen, de la región lumbosacra, de la columna lumbar y de la pelvis | Quemaduras y corrosiones | Traumatismos del cuello | Secuelas de traumatismos, de envenamiento y de otras consecuencias de causas externas | Efectos de cuerpos extraños que penetran por orificios naturales | Envenenamiento por drogas, medicamentos y sustancias biológicas | Traumatismos de la muñeca y de la mano
+== CODIGO_CATEGORIA_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 731
+   ejemplos: S21 | T01 | T71 | T06 | T07 | S26 | T58 | S06 | T75 | S31 | T29 | S14
+   >> parece CIE-10: con punto 0.0% | largo 3:101960 | con X final 0.0% | ej. demencia/ACV: F01 F03 G30 G31 I60 I61 I62 I63 I64
+== GLOSA_CATEGORIA_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 730
+   ejemplos: Herida del tórax | Heridas que afectan múltiples regiones del cuerpo | Asfixia | Otros traumatismos que afectan múltiples regiones del cuerpo, no clasificados en otra parte | Traumatismos múltiples, no especificados | Traumatismo del corazón | Efecto tóxico del monóxido de carbono | Traumatismo intracraneal | Efectos de otras causas externas | Herida del abdomen, de la región lumbosacra y de la pelvis | Quemaduras y corrosiones de múltiples regiones del cuerpo | Traumatismo de la médula espinal y de nervios a nivel del cuello
+== CODIGO_SUBCATEGORIA_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 1.725
+   ejemplos: S219 | T019 | T71X | T068 | T07X | S269 | T58X | S069 | T065 | T751 | S311 | S217
+   >> parece CIE-10: con punto 0.0% | largo 4:101960 | con X final 18.5% | ej. demencia/ACV: F010 F011 F012 F013 F019 F03X G300 G309 G310 G312 G318 G319 I602 I603 I606 I607 I608 I609 I611 I612 I613 I614 I615 I616 I618
+== GLOSA_SUBCATEGORIA_DIAG1 | texto | faltantes: 0 (0.00%) | distintos: 1.724
+   ejemplos: HERIDA DEL TORAX PARTE NO ESPECIFICADA | HERIDAS MULTIPLES NO ESPECIFICADAS | ASFIXIA | OTROS TRAUMATISMOS ESPECIFICADOS QUE AFECTAN MULTIPLES REGIONES DEL CUERPO | TRAUMATISMOS MULTIPLES NO ESPECIFICADOS | TRAUMATISMO DEL CORAZÓN NO ESPECIFICADO | EFECTO TOXICO DEL MONOXIDO DE CARBONO | TRAUMATISMO INTRACRANEAL NO ESPECIFICADO | TRAUMATISMOS DE ÓRGANOS INTRATORACICOS CON ÓRGANOS INTRAABDOMINALES Y PELVICOS | AHOGAMIENTO Y SUMERSION NO MORTAL | HERIDA DE LA PARED ABDOMINAL | HERIDA MULTIPLE DE LA PARED TORACICA
+== DIAG2 | texto | faltantes: 94.214 (92.40%) | distintos: 371
+   ejemplos: X998 | X954 | X709 | V899 | X704 | X800 | X090 | X479 | V494 | V809 | W174 | W220
+   >> parece CIE-10: con punto 0.0% | largo 4:7746 | con X final 0.2% | ej. demencia/ACV: 
+== CAPITULO_DIAG2 | texto | faltantes: 94.214 (92.40%) | distintos: 1
+   valores: V01-Y98=7746
+== GLOSA_CAPITULO_DIAG2 | texto | faltantes: 94.214 (92.40%) | distintos: 1
+   valores: Causas externas de morbilidad y de mortalidad=7746
+== CODIGO_GRUPO_DIAG2 | texto | faltantes: 94.214 (92.40%) | distintos: 29
+   ejemplos: X85-Y09 | X60-X84 | V80-V89 | X00-X09 | X40-X49 | V40-V49 | W00-W19 | W20-W49 | V01-V09 | W65-W74 | W50-W64 | Y85-Y89
+== GLOSA_GRUPO_DIAG2 | texto | faltantes: 94.214 (92.40%) | distintos: 29
+   ejemplos: Agresiones | Lesiones autoinfligidas intencionalmente | Otros accidentes de transporte terrestre | Exposición al humo, fuego y llamas | Envenenamiento accidental por, y exposicion a sustancias nocivas | Ocupante de automovil  lesionado en accidente de transporte | Caídas | Exposición a fuerzas mecánicas inanimadas | Peatón lesionado en accidente de transporte | Ahogamiento y sumersión accidentales | Exposición a fuerzas mecánicas animadas | Secuelas de causa externa de morbilidad y de mortalidad
+== CODIGO_CATEGORIA_DIAG2 | texto | faltantes: 94.214 (92.40%) | distintos: 150
+   ejemplos: X99 | X95 | X70 | V89 | X80 | X09 | X47 | V49 | V80 | W17 | W22 | X94
+   >> parece CIE-10: con punto 0.0% | largo 3:7746 | con X final 0.0% | ej. demencia/ACV: 
+== GLOSA_CATEGORIA_DIAG2 | texto | faltantes: 94.214 (92.40%) | distintos: 150
+   ejemplos: Agresión con objeto cortante | Agresión con disparo de otras armas de fuego, y las no especificadas | Lesión autoinfligida intencionalmente por ahorcamiento, estrangulamiento o sofocación | Accidente de vehículo de motor o sin motor, tipo de vehículo no especificado | Lesión autoinfligida intencionalmente al saltar desde un lugar elevado | Exposición a humos, fuegos o llamas no especificados | Envenenamiento accidental por, y exposición a otros gases y vapores | Ocupante de automóvil lesionado en otros accidentes de transporte, y en los no especificados | Jinete u ocupante de vehículo de tracción animal lesionado en accidente de transporte | Otras caídas de un nivel a otro | Golpe contra o golpeado por otros objetos | Agresión con disparo de rifle, escopeta y arma larga
+== CODIGO_SUBCATEGORIA_DIAG2 | texto | faltantes: 94.214 (92.40%) | distintos: 371
+   ejemplos: X998 | X954 | X709 | V899 | X704 | X800 | X090 | X479 | V494 | V809 | W174 | W220
+   >> parece CIE-10: con punto 0.0% | largo 4:7746 | con X final 0.2% | ej. demencia/ACV: 
+== GLOSA_SUBCATEGORIA_DIAG2 | texto | faltantes: 94.214 (92.40%) | distintos: 371
+   ejemplos: AGRESIÓN CON OBJETO CORTANTE OCURRIDA EN OTRO LUGAR ESPECIFICADO | AGRESIÓN CON DISPARO DE OTRAS ARMAS DE FUEGO Y DE LAS NO ESPECIFICADAS OCURRIDA EN UNA CALLE O CARRETERA | LESIÓN AUTOINFLIGIDA INTENCIONALMENTE POR AHORCAMIENTO ESTRANGULAMIENTO O SOFOCACIÓN EN UN LUGAR NO ESPECIFICADO | PERSONA LESIONADA EN ACCIDENTE DE VEHÍCULO NO ESPECIFICADO | LESIÓN AUTOINFLIGIDA INTENCIONALMENTE POR AHORCAMIENTO ESTRANGULAMIENTO O SOFOCACIÓN EN UNA CALLE O CARRETERA | LESIÓN AUTOINFLIGIDA INTENCIONALMENTE AL SALTAR DESDE UN LUGAR ELEVADO EN UNA VIVIENDA | EXPOSICIÓN A HUMOS FUEGOS O LLAMAS NO ESPECIFICADOS (OCURRIDA) EN UNA VIVIENDA | ENVENENAMIENTO ACCIDENTAL POR Y EXPOSICIÓN A OTROS GASES Y VAPORES OCURRIDOS EN UN LUGAR NO ESPECIFICADO | CONDUCTOR(A) DE AUTOMÓVIL LESIONADO(A) POR COLISIÓN CON OTROS VEHÍCULOS DE MOTOR Y CON LOS NO ESPECIFICADOS EN ACCIDENTE DE TRÁNSITO | JINETE U OCUPANTE DE VEHÍCULO DE TRACCIÓN ANIMAL LESIONADO(A) EN OTROS ACCIDENTES DE TRANSPORTE Y EN LOS NO ESPECIFICADOS | OTRA CAÍDA DESDE UN NIVEL A OTRO OCURRIDA EN UNA CALLE O CARRETERA | GOLPE CONTRA O GOLPEADO(A) POR OTROS OBJETOS OCURRIDO EN UNA VIVIENDA
+== LUGAR_DEFUNCION | texto | faltantes: 0 (0.00%) | distintos: 3
+   valores: Casa habitación=46773; Hospital o Clínica=44348; Otro=10839

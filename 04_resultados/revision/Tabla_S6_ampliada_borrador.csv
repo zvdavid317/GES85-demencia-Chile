@@ -1,0 +1,32 @@
+analisis,resultado,estimacion,p
+Principal,"Pendiente demencia, OR","1,08 (1,05–1,11)","<0,001"
+Principal,"Contraste demencia/ACV, razón de OR","1,17 (1,13–1,22)","<0,001"
+A1 placebo 10-2016,"Pendiente demencia, OR","0,93 (0,86–1,00)","0,049"
+A1 placebo 10-2016,"Pendiente ACV, OR","1,09 (1,04–1,14)","<0,001"
+A1 placebo 10-2016,"Contraste demencia/ACV, razón de OR","0,85 (0,77–0,94)","0,002"
+A1 placebo 10-2017,"Pendiente demencia, OR","0,92 (0,87–0,97)","0,004"
+A1 placebo 10-2017,"Pendiente ACV, OR","1,10 (1,05–1,15)","<0,001"
+A1 placebo 10-2017,"Contraste demencia/ACV, razón de OR","0,84 (0,77–0,91)","<0,001"
+A3,"No-Alzheimer especificada: pendiente, OR","1,01 (0,94–1,08)","0,848"
+A3,"No-Alzheimer especificada: contraste con ACV, razón de OR","1,09 (1,01–1,19)","0,028"
+A4a lavado oct-2019–feb-2020,"Pendiente demencia, OR","1,08 (1,04–1,12)","<0,001"
+A4a lavado oct-2019–feb-2020,"Contraste demencia/ACV, razón de OR","1,17 (1,11–1,23)","<0,001"
+A4b sin mar-2020–dic-2022,"Pendiente demencia, OR","1,07 (1,04–1,10)","<0,001"
+A4b sin mar-2020–dic-2022,"Contraste demencia/ACV, razón de OR","1,16 (1,11–1,21)","<0,001"
+A4c intervención ene-2020,"Pendiente demencia, OR","1,08 (1,04–1,11)","<0,001"
+A4c intervención ene-2020,"Contraste demencia/ACV, razón de OR","1,18 (1,13–1,23)","<0,001"
+A5 diabetes,"Pendiente diabetes especificada, OR","1,04 (1,00–1,07)","0,035"
+A5 diabetes,"Contraste demencia/control, razón de OR","1,04 (0,99–1,09)","0,098"
+A5 diabetes + escalón ene-2018,"Pendiente diabetes especificada, OR","1,01 (0,96–1,07)","0,656"
+A5 diabetes + escalón ene-2018,"Contraste demencia/control, razón de OR","1,06 (1,00–1,13)","0,054"
+A5 causas bien definidas,"Pendiente causas bien definidas, OR","0,93 (0,89–0,97)","<0,001"
+A5 causas bien definidas,"Contraste demencia/control, razón de OR","1,16 (1,11–1,21)","<0,001"
+V1 quasi-binomial,"Pendiente demencia, OR (φ = 1,033)","1,08 (1,05–1,10)","<0,001"
+V2 Driscoll–Kraay L = 12,"Pendiente demencia, OR","1,08 (1,04–1,11)","<0,001"
+V2 Driscoll–Kraay L = 12,"Contraste demencia/ACV, razón de OR","1,17 (1,12–1,22)","<0,001"
+V3 ACV + escalón ene-2018,"Pendiente ACV, OR","0,94 (0,92–0,97)","<0,001"
+V3 ACV + escalón ene-2018,"Contraste demencia/ACV, razón de OR","1,14 (1,10–1,19)","<0,001"
+Principal,Diferencia con contrafactual 2025,"+7,9 pp (2,9 a 12,9)",
+A6 tendencia previa plana,Diferencia con contrafactual 2025,"+5,0 pp (3,3 a 6,6)",
+A3,No-Alzheimer especificada: diferencia con contrafactual 2025,"-0,7 pp (-5,4 a 2,6)",
+V3 ACV + escalón ene-2018,ACV: diferencia con contrafactual 2025,"-6,5 pp (-9,9 a -2,7)",

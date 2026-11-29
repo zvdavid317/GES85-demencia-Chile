@@ -1,0 +1,78 @@
+PRUEBA DE CLASIFICACIÓN CIE-10 (casos sintéticos)
+
+ original normalizado                    grupo_def                    grupo_egr
+     G300        G300                dem_alzheimer                dem_alzheimer
+    G30.1        G301                dem_alzheimer                dem_alzheimer
+     g309        G309                dem_alzheimer                dem_alzheimer
+      G30        G30X                dem_alzheimer                dem_alzheimer
+    F01.1        F011                 dem_vascular                 dem_vascular
+     F019        F019                 dem_vascular                 dem_vascular
+     G310        G310           dem_frontotemporal           dem_frontotemporal
+    G31.0        G310           dem_frontotemporal           dem_frontotemporal
+     G318        G318 dem_lewy_otras_degenerativas dem_lewy_otras_degenerativas
+      F03        F03X          dem_no_especificada          dem_no_especificada
+     F03X        F03X          dem_no_especificada          dem_no_especificada
+     F039        F039          dem_no_especificada          dem_no_especificada
+     G311        G311          dem_no_especificada          dem_no_especificada
+     G319        G319          dem_no_especificada          dem_no_especificada
+     G312        G312           excluido_protocolo           excluido_protocolo
+     F000        F000        dem_asterisco_revisar                dem_alzheimer
+     F020        F020        dem_asterisco_revisar           dem_frontotemporal
+     F023        F023        dem_asterisco_revisar             dem_en_otras_enf
+    I60.9        I609             acv_especificado             acv_especificado
+     I634        I634             acv_especificado             acv_especificado
+      I64        I64X          acv_no_especificado          acv_no_especificado
+     I64X        I64X          acv_no_especificado          acv_no_especificado
+     U071        U071                      covid19                      covid19
+    U07.2        U072                      covid19                      covid19
+      R54        R54X           sens_senilidad_R54           sens_senilidad_R54
+     R54X        R54X           sens_senilidad_R54           sens_senilidad_R54
+     I673        I673         sens_binswanger_I673         sens_binswanger_I673
+     F059        F059           excluido_protocolo           excluido_protocolo
+     F067        F067           excluido_protocolo           excluido_protocolo
+      G10        G10X           excluido_protocolo           excluido_protocolo
+     A810        A810           excluido_protocolo           excluido_protocolo
+     R99X        R99X               mal_definida_R               mal_definida_R
+     J189        J189                   otra_causa                   otra_causa
+                 <NA>            sin_codigo_valido            sin_codigo_valido
+     <NA>        <NA>            sin_codigo_valido            sin_codigo_valido
+      XYZ        <NA>            sin_codigo_valido            sin_codigo_valido
+   C34.10        C341                   otra_causa                   otra_causa
+ mal_def
+   FALSE
+   FALSE
+   FALSE
+   FALSE
+   FALSE
+   FALSE
+   FALSE
+   FALSE
+   FALSE
+   FALSE
+   FALSE
+   FALSE
+   FALSE
+   FALSE
+   FALSE
+   FALSE
+   FALSE
+   FALSE
+   FALSE
+   FALSE
+   FALSE
+   FALSE
+   FALSE
+   FALSE
+    TRUE
+    TRUE
+   FALSE
+   FALSE
+   FALSE
+   FALSE
+   FALSE
+    TRUE
+   FALSE
+   FALSE
+   FALSE
+   FALSE
+   FALSE

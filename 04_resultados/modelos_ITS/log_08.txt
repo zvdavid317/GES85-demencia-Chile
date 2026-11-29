@@ -1,0 +1,201 @@
+Control de totales mensuales frente a la etapa 2: OK (156 meses)
+
+
+========== Principal (2014–2025) ==========
+Meses: 144  (antes del GES: 69 )
+
+========== Sensibilidad: sin 2024–2025 ==========
+Meses: 120  (antes del GES: 69 )
+
+========== Sensibilidad: sin 2020–2021 ==========
+Meses: 120  (antes del GES: 69 )
+
+
+### EFECTOS (OR / IRR / razón de OR, IC 95 % Driscoll–Kraay)
+   ventana                     resultado                   termino                        txt                        
+1  Principal (2014–2025)       Especificidad demencia      Tendencia previa (por año)     0,979 (0,956–1,004) p=0,095
+2  Principal (2014–2025)       Especificidad demencia      Cambio de nivel (oct-2019)     0,907 (0,834–0,985) p=0,021
+3  Principal (2014–2025)       Especificidad demencia      Cambio de pendiente (por año)  1,077 (1,047–1,109) p<0,001
+4  Principal (2014–2025)       Especificidad demencia      Tendencia posterior (por año)  1,055 (1,040–1,070) p<0,001
+5  Principal (2014–2025)       Especificidad demencia      Pandemia (mar-2020 a dic-2022) 1,052 (0,983–1,126) p=0,143
+6  Principal (2014–2025)       Especificidad ACV (control) Tendencia previa (por año)     1,080 (1,063–1,098) p<0,001
+7  Principal (2014–2025)       Especificidad ACV (control) Cambio de nivel (oct-2019)     1,024 (0,932–1,125) p=0,617
+8  Principal (2014–2025)       Especificidad ACV (control) Cambio de pendiente (por año)  0,921 (0,900–0,942) p<0,001
+9  Principal (2014–2025)       Especificidad ACV (control) Tendencia posterior (por año)  0,995 (0,979–1,011) p=0,501
+10 Principal (2014–2025)       Especificidad ACV (control) Pandemia (mar-2020 a dic-2022) 0,888 (0,832–0,949) p<0,001
+11 Principal (2014–2025)       Contraste demencia / ACV    Tendencia previa (por año)     0,907 (0,876–0,938) p<0,001
+12 Principal (2014–2025)       Contraste demencia / ACV    Cambio de nivel (oct-2019)     0,885 (0,778–1,007) p=0,063
+13 Principal (2014–2025)       Contraste demencia / ACV    Cambio de pendiente (por año)  1,170 (1,126–1,216) p<0,001
+14 Principal (2014–2025)       Contraste demencia / ACV    Tendencia posterior (por año)  1,061 (1,042–1,080) p<0,001
+15 Principal (2014–2025)       Contraste demencia / ACV    Pandemia (mar-2020 a dic-2022) 1,184 (1,098–1,277) p<0,001
+16 Principal (2014–2025)       Mortalidad por demencia     Tendencia previa (por año)     1,007 (0,987–1,028) p=0,470
+17 Principal (2014–2025)       Mortalidad por demencia     Cambio de nivel (oct-2019)     0,960 (0,888–1,039) p=0,312
+18 Principal (2014–2025)       Mortalidad por demencia     Cambio de pendiente (por año)  1,062 (1,039–1,086) p<0,001
+19 Principal (2014–2025)       Mortalidad por demencia     Tendencia posterior (por año)  1,070 (1,057–1,083) p<0,001
+20 Principal (2014–2025)       Mortalidad por demencia     Pandemia (mar-2020 a dic-2022) 1,074 (1,024–1,126) p=0,003
+21 Sensibilidad: sin 2024–2025 Especificidad demencia      Tendencia previa (por año)     0,980 (0,956–1,004) p=0,098
+22 Sensibilidad: sin 2024–2025 Especificidad demencia      Cambio de nivel (oct-2019)     0,893 (0,818–0,975) p=0,012
+23 Sensibilidad: sin 2024–2025 Especificidad demencia      Cambio de pendiente (por año)  1,094 (1,059–1,130) p<0,001
+24 Sensibilidad: sin 2024–2025 Especificidad demencia      Tendencia posterior (por año)  1,072 (1,049–1,094) p<0,001
+25 Sensibilidad: sin 2024–2025 Especificidad demencia      Pandemia (mar-2020 a dic-2022) 1,038 (0,971–1,109) p=0,276
+26 Sensibilidad: sin 2024–2025 Especificidad ACV (control) Tendencia previa (por año)     1,081 (1,063–1,099) p<0,001
+27 Sensibilidad: sin 2024–2025 Especificidad ACV (control) Cambio de nivel (oct-2019)     1,050 (0,942–1,170) p=0,379
+28 Sensibilidad: sin 2024–2025 Especificidad ACV (control) Cambio de pendiente (por año)  0,906 (0,880–0,933) p<0,001
+29 Sensibilidad: sin 2024–2025 Especificidad ACV (control) Tendencia posterior (por año)  0,979 (0,954–1,004) p=0,102
+30 Sensibilidad: sin 2024–2025 Especificidad ACV (control) Pandemia (mar-2020 a dic-2022) 0,892 (0,836–0,951) p<0,001
+31 Sensibilidad: sin 2024–2025 Contraste demencia / ACV    Tendencia previa (por año)     0,906 (0,876–0,938) p<0,001
+32 Sensibilidad: sin 2024–2025 Contraste demencia / ACV    Cambio de nivel (oct-2019)     0,851 (0,738–0,981) p=0,026
+33 Sensibilidad: sin 2024–2025 Contraste demencia / ACV    Cambio de pendiente (por año)  1,208 (1,159–1,258) p<0,001
+34 Sensibilidad: sin 2024–2025 Contraste demencia / ACV    Tendencia posterior (por año)  1,095 (1,067–1,123) p<0,001
+35 Sensibilidad: sin 2024–2025 Contraste demencia / ACV    Pandemia (mar-2020 a dic-2022) 1,164 (1,085–1,248) p<0,001
+36 Sensibilidad: sin 2024–2025 Mortalidad por demencia     Tendencia previa (por año)     1,007 (0,987–1,027) p=0,490
+37 Sensibilidad: sin 2024–2025 Mortalidad por demencia     Cambio de nivel (oct-2019)     0,926 (0,852–1,006) p=0,070
+38 Sensibilidad: sin 2024–2025 Mortalidad por demencia     Cambio de pendiente (por año)  1,080 (1,052–1,110) p<0,001
+39 Sensibilidad: sin 2024–2025 Mortalidad por demencia     Tendencia posterior (por año)  1,088 (1,067–1,109) p<0,001
+40 Sensibilidad: sin 2024–2025 Mortalidad por demencia     Pandemia (mar-2020 a dic-2022) 1,080 (1,029–1,134) p=0,002
+41 Sensibilidad: sin 2020–2021 Especificidad demencia      Tendencia previa (por año)     0,980 (0,956–1,004) p=0,100
+42 Sensibilidad: sin 2020–2021 Especificidad demencia      Cambio de nivel (oct-2019)     0,907 (0,819–1,005) p=0,063
+43 Sensibilidad: sin 2020–2021 Especificidad demencia      Cambio de pendiente (por año)  1,076 (1,042–1,111) p<0,001
+44 Sensibilidad: sin 2020–2021 Especificidad demencia      Tendencia posterior (por año)  1,054 (1,033–1,075) p<0,001
+45 Sensibilidad: sin 2020–2021 Especificidad demencia      Pandemia (mar-2020 a dic-2022) 1,071 (0,979–1,171) p=0,134
+46 Sensibilidad: sin 2020–2021 Especificidad ACV (control) Tendencia previa (por año)     1,080 (1,063–1,098) p<0,001
+47 Sensibilidad: sin 2020–2021 Especificidad ACV (control) Cambio de nivel (oct-2019)     0,941 (0,869–1,019) p=0,135
+48 Sensibilidad: sin 2020–2021 Especificidad ACV (control) Cambio de pendiente (por año)  0,937 (0,915–0,960) p<0,001
+49 Sensibilidad: sin 2020–2021 Especificidad ACV (control) Tendencia posterior (por año)  1,013 (0,998–1,027) p=0,086
+50 Sensibilidad: sin 2020–2021 Especificidad ACV (control) Pandemia (mar-2020 a dic-2022) 0,872 (0,832–0,914) p<0,001
+51 Sensibilidad: sin 2020–2021 Contraste demencia / ACV    Tendencia previa (por año)     0,907 (0,877–0,938) p<0,001
+52 Sensibilidad: sin 2020–2021 Contraste demencia / ACV    Cambio de nivel (oct-2019)     0,964 (0,834–1,115) p=0,622
+53 Sensibilidad: sin 2020–2021 Contraste demencia / ACV    Cambio de pendiente (por año)  1,148 (1,094–1,204) p<0,001
+54 Sensibilidad: sin 2020–2021 Contraste demencia / ACV    Tendencia posterior (por año)  1,041 (1,012–1,071) p=0,006
+55 Sensibilidad: sin 2020–2021 Contraste demencia / ACV    Pandemia (mar-2020 a dic-2022) 1,228 (1,133–1,330) p<0,001
+56 Sensibilidad: sin 2020–2021 Mortalidad por demencia     Tendencia previa (por año)     1,007 (0,988–1,027) p=0,480
+57 Sensibilidad: sin 2020–2021 Mortalidad por demencia     Cambio de nivel (oct-2019)     1,000 (0,901–1,109) p=0,995
+58 Sensibilidad: sin 2020–2021 Mortalidad por demencia     Cambio de pendiente (por año)  1,053 (1,029–1,078) p<0,001
+59 Sensibilidad: sin 2020–2021 Mortalidad por demencia     Tendencia posterior (por año)  1,061 (1,044–1,078) p<0,001
+60 Sensibilidad: sin 2020–2021 Mortalidad por demencia     Pandemia (mar-2020 a dic-2022) 1,085 (1,014–1,162) p=0,019
+
+### VERIFICACIONES
+   ventana                                     resultado                                   termino                        txt                        
+1  Verificación: desde 2013 + escalón ene-2014 Especificidad demencia                      Tendencia previa (por año)     0,979 (0,956–1,004) p=0,096
+2  Verificación: desde 2013 + escalón ene-2014 Especificidad demencia                      Cambio de nivel (oct-2019)     0,909 (0,835–0,988) p=0,026
+3  Verificación: desde 2013 + escalón ene-2014 Especificidad demencia                      Cambio de pendiente (por año)  1,077 (1,046–1,108) p<0,001
+4  Verificación: desde 2013 + escalón ene-2014 Especificidad demencia                      Tendencia posterior (por año)  1,055 (1,040–1,070) p<0,001
+5  Verificación: desde 2013 + escalón ene-2014 Especificidad demencia                      Pandemia (mar-2020 a dic-2022) 1,051 (0,982–1,124) p=0,155
+6  Verificación: desde 2013 + escalón ene-2014 Mortalidad por demencia                     Tendencia previa (por año)     1,007 (0,988–1,027) p=0,477
+7  Verificación: desde 2013 + escalón ene-2014 Mortalidad por demencia                     Cambio de nivel (oct-2019)     0,963 (0,891–1,040) p=0,335
+8  Verificación: desde 2013 + escalón ene-2014 Mortalidad por demencia                     Cambio de pendiente (por año)  1,062 (1,039–1,086) p<0,001
+9  Verificación: desde 2013 + escalón ene-2014 Mortalidad por demencia                     Tendencia posterior (por año)  1,070 (1,057–1,083) p<0,001
+10 Verificación: desde 2013 + escalón ene-2014 Mortalidad por demencia                     Pandemia (mar-2020 a dic-2022) 1,073 (1,023–1,126) p=0,004
+11 Verificación: definición con R54            Especificidad demencia (R54 en denominador) Tendencia previa (por año)     1,018 (0,996–1,040) p=0,108
+12 Verificación: definición con R54            Especificidad demencia (R54 en denominador) Cambio de nivel (oct-2019)     0,906 (0,833–0,986) p=0,021
+13 Verificación: definición con R54            Especificidad demencia (R54 en denominador) Cambio de pendiente (por año)  1,043 (1,015–1,072) p=0,002
+14 Verificación: definición con R54            Especificidad demencia (R54 en denominador) Tendencia posterior (por año)  1,062 (1,046–1,078) p<0,001
+15 Verificación: definición con R54            Especificidad demencia (R54 en denominador) Pandemia (mar-2020 a dic-2022) 1,048 (0,979–1,121) p=0,177
+16 Verificación: definición con R54            Mortalidad por demencia + R54               Tendencia previa (por año)     0,991 (0,972–1,010) p=0,346
+17 Verificación: definición con R54            Mortalidad por demencia + R54               Cambio de nivel (oct-2019)     0,965 (0,896–1,039) p=0,345
+18 Verificación: definición con R54            Mortalidad por demencia + R54               Cambio de pendiente (por año)  1,076 (1,053–1,100) p<0,001
+19 Verificación: definición con R54            Mortalidad por demencia + R54               Tendencia posterior (por año)  1,066 (1,054–1,078) p<0,001
+20 Verificación: definición con R54            Mortalidad por demencia + R54               Pandemia (mar-2020 a dic-2022) 1,075 (1,025–1,127) p=0,003
+21 Verificación: Driscoll–Kraay con L = 12     Especificidad demencia                      Tendencia previa (por año)     0,979 (0,952–1,007) p=0,146
+22 Verificación: Driscoll–Kraay con L = 12     Especificidad demencia                      Cambio de nivel (oct-2019)     0,907 (0,835–0,985) p=0,020
+23 Verificación: Driscoll–Kraay con L = 12     Especificidad demencia                      Cambio de pendiente (por año)  1,077 (1,045–1,111) p<0,001
+24 Verificación: Driscoll–Kraay con L = 12     Especificidad demencia                      Tendencia posterior (por año)  1,055 (1,043–1,067) p<0,001
+25 Verificación: Driscoll–Kraay con L = 12     Especificidad demencia                      Pandemia (mar-2020 a dic-2022) 1,052 (0,987–1,121) p=0,119
+26 Verificación: Driscoll–Kraay con L = 12     Mortalidad por demencia                     Tendencia previa (por año)     1,007 (0,987–1,028) p=0,478
+27 Verificación: Driscoll–Kraay con L = 12     Mortalidad por demencia                     Cambio de nivel (oct-2019)     0,960 (0,878–1,050) p=0,375
+28 Verificación: Driscoll–Kraay con L = 12     Mortalidad por demencia                     Cambio de pendiente (por año)  1,062 (1,038–1,087) p<0,001
+29 Verificación: Driscoll–Kraay con L = 12     Mortalidad por demencia                     Tendencia posterior (por año)  1,070 (1,055–1,085) p<0,001
+30 Verificación: Driscoll–Kraay con L = 12     Mortalidad por demencia                     Pandemia (mar-2020 a dic-2022) 1,074 (1,020–1,130) p=0,006
+31 Verificación: EE binomiales sin corrección  Especificidad demencia                      Tendencia previa (por año)     0,979 (0,964–0,996) p=0,013
+32 Verificación: EE binomiales sin corrección  Especificidad demencia                      Cambio de nivel (oct-2019)     0,907 (0,823–0,998) p=0,046
+33 Verificación: EE binomiales sin corrección  Especificidad demencia                      Cambio de pendiente (por año)  1,077 (1,052–1,103) p<0,001
+34 Verificación: EE binomiales sin corrección  Especificidad demencia                      Tendencia posterior (por año)  1,055 (1,037–1,073) p<0,001
+35 Verificación: EE binomiales sin corrección  Especificidad demencia                      Pandemia (mar-2020 a dic-2022) 1,052 (0,990–1,118) p=0,102
+36 Secundario                                  Proporción de Alzheimer                     Tendencia previa (por año)     0,968 (0,943–0,994) p=0,016
+37 Secundario                                  Proporción de Alzheimer                     Cambio de nivel (oct-2019)     0,934 (0,851–1,026) p=0,154
+38 Secundario                                  Proporción de Alzheimer                     Cambio de pendiente (por año)  1,072 (1,040–1,105) p<0,001
+39 Secundario                                  Proporción de Alzheimer                     Tendencia posterior (por año)  1,038 (1,022–1,054) p<0,001
+40 Secundario                                  Proporción de Alzheimer                     Pandemia (mar-2020 a dic-2022) 1,068 (0,991–1,150) p=0,083
+41 Estratificado: mujer                        Especificidad demencia                      Tendencia previa (por año)     0,983 (0,960–1,008) p=0,177
+42 Estratificado: mujer                        Especificidad demencia                      Cambio de nivel (oct-2019)     0,896 (0,811–0,990) p=0,031
+43 Estratificado: mujer                        Especificidad demencia                      Cambio de pendiente (por año)  1,077 (1,042–1,113) p<0,001
+44 Estratificado: mujer                        Especificidad demencia                      Tendencia posterior (por año)  1,059 (1,038–1,081) p<0,001
+45 Estratificado: mujer                        Especificidad demencia                      Pandemia (mar-2020 a dic-2022) 1,034 (0,952–1,123) p=0,428
+46 Estratificado: mujer                        Mortalidad por demencia                     Tendencia previa (por año)     1,008 (0,985–1,031) p=0,495
+47 Estratificado: mujer                        Mortalidad por demencia                     Cambio de nivel (oct-2019)     0,963 (0,878–1,057) p=0,431
+48 Estratificado: mujer                        Mortalidad por demencia                     Cambio de pendiente (por año)  1,072 (1,045–1,099) p<0,001
+49 Estratificado: mujer                        Mortalidad por demencia                     Tendencia posterior (por año)  1,080 (1,064–1,096) p<0,001
+50 Estratificado: mujer                        Mortalidad por demencia                     Pandemia (mar-2020 a dic-2022) 1,081 (1,022–1,144) p=0,007
+51 Estratificado: hombre                       Especificidad demencia                      Tendencia previa (por año)     0,972 (0,939–1,006) p=0,103
+52 Estratificado: hombre                       Especificidad demencia                      Cambio de nivel (oct-2019)     0,925 (0,797–1,075) p=0,311
+53 Estratificado: hombre                       Especificidad demencia                      Cambio de pendiente (por año)  1,077 (1,037–1,120) p<0,001
+54 Estratificado: hombre                       Especificidad demencia                      Tendencia posterior (por año)  1,047 (1,026–1,068) p<0,001
+55 Estratificado: hombre                       Especificidad demencia                      Pandemia (mar-2020 a dic-2022) 1,090 (1,007–1,179) p=0,033
+56 Estratificado: hombre                       Mortalidad por demencia                     Tendencia previa (por año)     1,007 (0,984–1,029) p=0,566
+57 Estratificado: hombre                       Mortalidad por demencia                     Cambio de nivel (oct-2019)     0,953 (0,874–1,039) p=0,277
+58 Estratificado: hombre                       Mortalidad por demencia                     Cambio de pendiente (por año)  1,049 (1,023–1,075) p<0,001
+59 Estratificado: hombre                       Mortalidad por demencia                     Tendencia posterior (por año)  1,056 (1,043–1,069) p<0,001
+60 Estratificado: hombre                       Mortalidad por demencia                     Pandemia (mar-2020 a dic-2022) 1,069 (1,011–1,131) p=0,020
+61 Verificación: inicio en 2016                Especificidad demencia                      Tendencia previa (por año)     0,971 (0,942–1,001) p=0,061
+62 Verificación: inicio en 2016                Especificidad demencia                      Cambio de nivel (oct-2019)     0,926 (0,852–1,006) p=0,070
+63 Verificación: inicio en 2016                Especificidad demencia                      Cambio de pendiente (por año)  1,086 (1,049–1,124) p<0,001
+64 Verificación: inicio en 2016                Especificidad demencia                      Tendencia posterior (por año)  1,055 (1,040–1,070) p<0,001
+65 Verificación: inicio en 2016                Especificidad demencia                      Pandemia (mar-2020 a dic-2022) 1,051 (0,982–1,126) p=0,152
+66 Verificación: inicio en 2016                Especificidad ACV (control)                 Tendencia previa (por año)     1,108 (1,076–1,141) p<0,001
+67 Verificación: inicio en 2016                Especificidad ACV (control)                 Cambio de nivel (oct-2019)     0,990 (0,906–1,083) p=0,831
+68 Verificación: inicio en 2016                Especificidad ACV (control)                 Cambio de pendiente (por año)  0,897 (0,868–0,927) p<0,001
+69 Verificación: inicio en 2016                Especificidad ACV (control)                 Tendencia posterior (por año)  0,993 (0,977–1,010) p=0,434
+70 Verificación: inicio en 2016                Especificidad ACV (control)                 Pandemia (mar-2020 a dic-2022) 0,884 (0,826–0,946) p<0,001
+71 Verificación: inicio en 2016                Mortalidad por demencia                     Tendencia previa (por año)     1,039 (1,019–1,060) p<0,001
+72 Verificación: inicio en 2016                Mortalidad por demencia                     Cambio de nivel (oct-2019)     0,910 (0,851–0,972) p=0,005
+73 Verificación: inicio en 2016                Mortalidad por demencia                     Cambio de pendiente (por año)  1,031 (1,009–1,055) p=0,007
+74 Verificación: inicio en 2016                Mortalidad por demencia                     Tendencia posterior (por año)  1,072 (1,060–1,084) p<0,001
+75 Verificación: inicio en 2016                Mortalidad por demencia                     Pandemia (mar-2020 a dic-2022) 1,080 (1,032–1,130) p<0,001
+76 Verificación: inicio en 2017                Especificidad demencia                      Tendencia previa (por año)     0,934 (0,908–0,961) p<0,001
+77 Verificación: inicio en 2017                Especificidad demencia                      Cambio de nivel (oct-2019)     0,966 (0,893–1,045) p=0,385
+78 Verificación: inicio en 2017                Especificidad demencia                      Cambio de pendiente (por año)  1,129 (1,093–1,166) p<0,001
+79 Verificación: inicio en 2017                Especificidad demencia                      Tendencia posterior (por año)  1,055 (1,040–1,070) p<0,001
+80 Verificación: inicio en 2017                Especificidad demencia                      Pandemia (mar-2020 a dic-2022) 1,051 (0,981–1,125) p=0,157
+81 Verificación: inicio en 2017                Especificidad ACV (control)                 Tendencia previa (por año)     1,158 (1,118–1,200) p<0,001
+82 Verificación: inicio en 2017                Especificidad ACV (control)                 Cambio de nivel (oct-2019)     0,941 (0,865–1,023) p=0,154
+83 Verificación: inicio en 2017                Especificidad ACV (control)                 Cambio de pendiente (por año)  0,858 (0,825–0,892) p<0,001
+84 Verificación: inicio en 2017                Especificidad ACV (control)                 Tendencia posterior (por año)  0,993 (0,977–1,010) p=0,447
+85 Verificación: inicio en 2017                Especificidad ACV (control)                 Pandemia (mar-2020 a dic-2022) 0,884 (0,825–0,947) p<0,001
+86 Verificación: inicio en 2017                Mortalidad por demencia                     Tendencia previa (por año)     1,046 (1,017–1,076) p=0,002
+87 Verificación: inicio en 2017                Mortalidad por demencia                     Cambio de nivel (oct-2019)     0,899 (0,840–0,963) p=0,002
+88 Verificación: inicio en 2017                Mortalidad por demencia                     Cambio de pendiente (por año)  1,025 (0,995–1,055) p=0,103
+89 Verificación: inicio en 2017                Mortalidad por demencia                     Tendencia posterior (por año)  1,072 (1,060–1,085) p<0,001
+90 Verificación: inicio en 2017                Mortalidad por demencia                     Pandemia (mar-2020 a dic-2022) 1,081 (1,033–1,131) p<0,001
+
+### DIAGNÓSTICO DE RESIDUOS
+  dispersion_celdas var_resid_mensual   acf1   acf2  acf3  acf12 ljung_box_12  p_lb                   modelo dispersion_poisson   theta                     ventana
+1             1.033             1.227  0.111  0.064 0.085 -0.120       15.434 0.219   Especificidad demencia                 NA      NA       Principal (2014–2025)
+2             0.990             1.173  0.017 -0.062 0.059  0.072        7.435 0.828        Especificidad ACV                 NA      NA       Principal (2014–2025)
+3             1.030             1.745  0.328  0.177 0.111  0.023       31.673 0.002 Mortalidad demencia (BN)              1.157 158.626       Principal (2014–2025)
+4             1.036             1.223  0.080  0.048 0.081 -0.147       13.188 0.356   Especificidad demencia                 NA      NA Sensibilidad: sin 2024–2025
+5             0.991             1.281 -0.013 -0.078 0.035  0.073        7.151 0.847        Especificidad ACV                 NA      NA Sensibilidad: sin 2024–2025
+6             1.047             1.653  0.322  0.175 0.046  0.011       23.308 0.025 Mortalidad demencia (BN)              1.182 134.894 Sensibilidad: sin 2024–2025
+7             1.023             1.223  0.138  0.037 0.083 -0.114       13.090 0.363   Especificidad demencia                 NA      NA Sensibilidad: sin 2020–2021
+8             0.982             1.102 -0.038 -0.167 0.093  0.016       10.672 0.557        Especificidad ACV                 NA      NA Sensibilidad: sin 2020–2021
+9             1.038             1.731  0.276  0.090 0.030  0.046       24.432 0.018 Mortalidad demencia (BN)              1.164 156.880 Sensibilidad: sin 2020–2021
+
+### EFECTO ABSOLUTO EN EL ÚLTIMO AÑO (observado según modelo vs. sin GES)
+  anio observado  ajustado contrafactual contraf_li contraf_ls diferencia    dif_li     dif_ls  razon razon_li razon_ls                   resultado                     ventana
+1 2025    0.6076    0.6068        0.5274     0.4781     0.5763    0.07940   0.02878    0.12930 1.1510   1.0500   1.2700      Especificidad demencia       Principal (2014–2025)
+2 2025    0.6196    0.6104        0.7011     0.6724     0.7279   -0.09071  -0.11780   -0.06151 0.8706   0.8379   0.9083 Especificidad ACV (control)       Principal (2014–2025)
+3 2025 7153.0000 7364.0000     5428.0000  4630.0000  6362.0000 1936.00000 953.40000 2795.00000 1.3570   1.1510   1.6020     Mortalidad por demencia       Principal (2014–2025)
+4 2023    0.5916    0.5929        0.5392     0.5032     0.5738    0.05374   0.01833    0.09198 1.1000   1.0320   1.1840      Especificidad demencia Sensibilidad: sin 2024–2025
+5 2023    0.6029    0.6018        0.6677     0.6451     0.6911   -0.06595  -0.09207   -0.04088 0.9012   0.8665   0.9368 Especificidad ACV (control) Sensibilidad: sin 2024–2025
+6 2023 5984.0000 6005.0000     4862.0000  4289.0000  5490.0000 1142.00000 479.60000 1748.00000 1.2350   1.0890   1.4040     Mortalidad por demencia Sensibilidad: sin 2024–2025
+7 2025    0.6076    0.6058        0.5281     0.4814     0.5747    0.07764   0.03009    0.12540 1.1470   1.0530   1.2600      Especificidad demencia Sensibilidad: sin 2020–2021
+8 2025    0.6196    0.6143        0.7014     0.6729     0.7284   -0.08712  -0.11470   -0.05747 0.8758   0.8423   0.9148 Especificidad ACV (control) Sensibilidad: sin 2020–2021
+9 2025 7153.0000 7278.0000     5407.0000  4578.0000  6388.0000 1871.00000 948.40000 2706.00000 1.3460   1.1500   1.5930     Mortalidad por demencia Sensibilidad: sin 2020–2021
+
+### TABLA 2 (borrador)
+  Resultado                                    Tendencia previa, por año Cambio de nivel, oct-2019 Cambio de pendiente, por año Diferencia con el contrafactual, 2025
+1 Índice de especificidad de demencia, OR      0,98 (0,96–1,00)          0,91 (0,83–0,99)          1,08 (1,05–1,11)             7,9 pp (2,9 a 12,9)                  
+2 Especificidad del ACV (control), OR          1,08 (1,06–1,10)          1,02 (0,93–1,13)          0,92 (0,90–0,94)             -9,1 pp (-11,8 a -6,2)               
+3 Contraste demencia frente a ACV, razón de OR 0,91 (0,88–0,94)          0,89 (0,78–1,01)          1,17 (1,13–1,22)             —                                    
+4 Mortalidad por demencia, IRR                 1,01 (0,99–1,03)          0,96 (0,89–1,04)          1,06 (1,04–1,09)             +36 % (15 a 60)                      
+
+Fin del script 08.

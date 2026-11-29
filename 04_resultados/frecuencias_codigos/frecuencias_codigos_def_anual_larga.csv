@@ -1,0 +1,976 @@
+causa4,grupo_causa,anio,n,seccion,descripcion,grupo
+A810,excluido_protocolo,2013,72,protocolo,Enfermedad de Creutzfeldt-Jakob,Excluido por protocolo
+A810,excluido_protocolo,2014,91,protocolo,Enfermedad de Creutzfeldt-Jakob,Excluido por protocolo
+A810,excluido_protocolo,2015,101,protocolo,Enfermedad de Creutzfeldt-Jakob,Excluido por protocolo
+A810,excluido_protocolo,2016,79,protocolo,Enfermedad de Creutzfeldt-Jakob,Excluido por protocolo
+A810,excluido_protocolo,2017,82,protocolo,Enfermedad de Creutzfeldt-Jakob,Excluido por protocolo
+A810,excluido_protocolo,2018,85,protocolo,Enfermedad de Creutzfeldt-Jakob,Excluido por protocolo
+A810,excluido_protocolo,2019,103,protocolo,Enfermedad de Creutzfeldt-Jakob,Excluido por protocolo
+A810,excluido_protocolo,2020,89,protocolo,Enfermedad de Creutzfeldt-Jakob,Excluido por protocolo
+A810,excluido_protocolo,2021,92,protocolo,Enfermedad de Creutzfeldt-Jakob,Excluido por protocolo
+A810,excluido_protocolo,2022,111,protocolo,Enfermedad de Creutzfeldt-Jakob,Excluido por protocolo
+A810,excluido_protocolo,2023,106,protocolo,Enfermedad de Creutzfeldt-Jakob,Excluido por protocolo
+A810,excluido_protocolo,2024,93,protocolo,Enfermedad de Creutzfeldt-Jakob,Excluido por protocolo
+A810,excluido_protocolo,2025,103,protocolo,Enfermedad de Creutzfeldt-Jakob,Excluido por protocolo
+F010,dem_vascular,2013,4,protocolo,Demencia vascular de comienzo agudo,Demencia: vascular
+F010,dem_vascular,2014,8,protocolo,Demencia vascular de comienzo agudo,Demencia: vascular
+F010,dem_vascular,2015,0,protocolo,Demencia vascular de comienzo agudo,Demencia: vascular
+F010,dem_vascular,2016,0,protocolo,Demencia vascular de comienzo agudo,Demencia: vascular
+F010,dem_vascular,2017,0,protocolo,Demencia vascular de comienzo agudo,Demencia: vascular
+F010,dem_vascular,2018,0,protocolo,Demencia vascular de comienzo agudo,Demencia: vascular
+F010,dem_vascular,2019,0,protocolo,Demencia vascular de comienzo agudo,Demencia: vascular
+F010,dem_vascular,2020,0,protocolo,Demencia vascular de comienzo agudo,Demencia: vascular
+F010,dem_vascular,2021,0,protocolo,Demencia vascular de comienzo agudo,Demencia: vascular
+F010,dem_vascular,2022,1,protocolo,Demencia vascular de comienzo agudo,Demencia: vascular
+F010,dem_vascular,2023,0,protocolo,Demencia vascular de comienzo agudo,Demencia: vascular
+F010,dem_vascular,2024,2,protocolo,Demencia vascular de comienzo agudo,Demencia: vascular
+F010,dem_vascular,2025,1,protocolo,Demencia vascular de comienzo agudo,Demencia: vascular
+F011,dem_vascular,2013,8,protocolo,Demencia vascular por infartos múltiples,Demencia: vascular
+F011,dem_vascular,2014,5,protocolo,Demencia vascular por infartos múltiples,Demencia: vascular
+F011,dem_vascular,2015,6,protocolo,Demencia vascular por infartos múltiples,Demencia: vascular
+F011,dem_vascular,2016,6,protocolo,Demencia vascular por infartos múltiples,Demencia: vascular
+F011,dem_vascular,2017,10,protocolo,Demencia vascular por infartos múltiples,Demencia: vascular
+F011,dem_vascular,2018,15,protocolo,Demencia vascular por infartos múltiples,Demencia: vascular
+F011,dem_vascular,2019,9,protocolo,Demencia vascular por infartos múltiples,Demencia: vascular
+F011,dem_vascular,2020,8,protocolo,Demencia vascular por infartos múltiples,Demencia: vascular
+F011,dem_vascular,2021,5,protocolo,Demencia vascular por infartos múltiples,Demencia: vascular
+F011,dem_vascular,2022,15,protocolo,Demencia vascular por infartos múltiples,Demencia: vascular
+F011,dem_vascular,2023,13,protocolo,Demencia vascular por infartos múltiples,Demencia: vascular
+F011,dem_vascular,2024,7,protocolo,Demencia vascular por infartos múltiples,Demencia: vascular
+F011,dem_vascular,2025,11,protocolo,Demencia vascular por infartos múltiples,Demencia: vascular
+F012,dem_vascular,2013,143,protocolo,Demencia vascular subcortical,Demencia: vascular
+F012,dem_vascular,2014,6,protocolo,Demencia vascular subcortical,Demencia: vascular
+F012,dem_vascular,2015,0,protocolo,Demencia vascular subcortical,Demencia: vascular
+F012,dem_vascular,2016,1,protocolo,Demencia vascular subcortical,Demencia: vascular
+F012,dem_vascular,2017,0,protocolo,Demencia vascular subcortical,Demencia: vascular
+F012,dem_vascular,2018,1,protocolo,Demencia vascular subcortical,Demencia: vascular
+F012,dem_vascular,2019,0,protocolo,Demencia vascular subcortical,Demencia: vascular
+F012,dem_vascular,2020,1,protocolo,Demencia vascular subcortical,Demencia: vascular
+F012,dem_vascular,2021,0,protocolo,Demencia vascular subcortical,Demencia: vascular
+F012,dem_vascular,2022,1,protocolo,Demencia vascular subcortical,Demencia: vascular
+F012,dem_vascular,2023,0,protocolo,Demencia vascular subcortical,Demencia: vascular
+F012,dem_vascular,2024,2,protocolo,Demencia vascular subcortical,Demencia: vascular
+F012,dem_vascular,2025,1,protocolo,Demencia vascular subcortical,Demencia: vascular
+F013,dem_vascular,2013,26,protocolo,"Demencia vascular mixta, cortical y subcortical",Demencia: vascular
+F013,dem_vascular,2014,10,protocolo,"Demencia vascular mixta, cortical y subcortical",Demencia: vascular
+F013,dem_vascular,2015,11,protocolo,"Demencia vascular mixta, cortical y subcortical",Demencia: vascular
+F013,dem_vascular,2016,14,protocolo,"Demencia vascular mixta, cortical y subcortical",Demencia: vascular
+F013,dem_vascular,2017,21,protocolo,"Demencia vascular mixta, cortical y subcortical",Demencia: vascular
+F013,dem_vascular,2018,4,protocolo,"Demencia vascular mixta, cortical y subcortical",Demencia: vascular
+F013,dem_vascular,2019,10,protocolo,"Demencia vascular mixta, cortical y subcortical",Demencia: vascular
+F013,dem_vascular,2020,10,protocolo,"Demencia vascular mixta, cortical y subcortical",Demencia: vascular
+F013,dem_vascular,2021,0,protocolo,"Demencia vascular mixta, cortical y subcortical",Demencia: vascular
+F013,dem_vascular,2022,6,protocolo,"Demencia vascular mixta, cortical y subcortical",Demencia: vascular
+F013,dem_vascular,2023,20,protocolo,"Demencia vascular mixta, cortical y subcortical",Demencia: vascular
+F013,dem_vascular,2024,18,protocolo,"Demencia vascular mixta, cortical y subcortical",Demencia: vascular
+F013,dem_vascular,2025,6,protocolo,"Demencia vascular mixta, cortical y subcortical",Demencia: vascular
+F018,dem_vascular,2013,1,protocolo,Otras demencias vasculares,Demencia: vascular
+F018,dem_vascular,2014,0,protocolo,Otras demencias vasculares,Demencia: vascular
+F018,dem_vascular,2015,0,protocolo,Otras demencias vasculares,Demencia: vascular
+F018,dem_vascular,2016,0,protocolo,Otras demencias vasculares,Demencia: vascular
+F018,dem_vascular,2017,0,protocolo,Otras demencias vasculares,Demencia: vascular
+F018,dem_vascular,2018,1,protocolo,Otras demencias vasculares,Demencia: vascular
+F018,dem_vascular,2019,0,protocolo,Otras demencias vasculares,Demencia: vascular
+F018,dem_vascular,2020,0,protocolo,Otras demencias vasculares,Demencia: vascular
+F018,dem_vascular,2021,0,protocolo,Otras demencias vasculares,Demencia: vascular
+F018,dem_vascular,2022,0,protocolo,Otras demencias vasculares,Demencia: vascular
+F018,dem_vascular,2023,0,protocolo,Otras demencias vasculares,Demencia: vascular
+F018,dem_vascular,2024,0,protocolo,Otras demencias vasculares,Demencia: vascular
+F018,dem_vascular,2025,0,protocolo,Otras demencias vasculares,Demencia: vascular
+F019,dem_vascular,2013,200,protocolo,"Demencia vascular, no especificada",Demencia: vascular
+F019,dem_vascular,2014,105,protocolo,"Demencia vascular, no especificada",Demencia: vascular
+F019,dem_vascular,2015,103,protocolo,"Demencia vascular, no especificada",Demencia: vascular
+F019,dem_vascular,2016,110,protocolo,"Demencia vascular, no especificada",Demencia: vascular
+F019,dem_vascular,2017,132,protocolo,"Demencia vascular, no especificada",Demencia: vascular
+F019,dem_vascular,2018,200,protocolo,"Demencia vascular, no especificada",Demencia: vascular
+F019,dem_vascular,2019,143,protocolo,"Demencia vascular, no especificada",Demencia: vascular
+F019,dem_vascular,2020,151,protocolo,"Demencia vascular, no especificada",Demencia: vascular
+F019,dem_vascular,2021,215,protocolo,"Demencia vascular, no especificada",Demencia: vascular
+F019,dem_vascular,2022,233,protocolo,"Demencia vascular, no especificada",Demencia: vascular
+F019,dem_vascular,2023,250,protocolo,"Demencia vascular, no especificada",Demencia: vascular
+F019,dem_vascular,2024,313,protocolo,"Demencia vascular, no especificada",Demencia: vascular
+F019,dem_vascular,2025,332,protocolo,"Demencia vascular, no especificada",Demencia: vascular
+F03X,dem_no_especificada,2013,1457,protocolo,"Demencia, no especificada",Demencia: no especificada
+F03X,dem_no_especificada,2014,1491,protocolo,"Demencia, no especificada",Demencia: no especificada
+F03X,dem_no_especificada,2015,1265,protocolo,"Demencia, no especificada",Demencia: no especificada
+F03X,dem_no_especificada,2016,1449,protocolo,"Demencia, no especificada",Demencia: no especificada
+F03X,dem_no_especificada,2017,1549,protocolo,"Demencia, no especificada",Demencia: no especificada
+F03X,dem_no_especificada,2018,1741,protocolo,"Demencia, no especificada",Demencia: no especificada
+F03X,dem_no_especificada,2019,1913,protocolo,"Demencia, no especificada",Demencia: no especificada
+F03X,dem_no_especificada,2020,2002,protocolo,"Demencia, no especificada",Demencia: no especificada
+F03X,dem_no_especificada,2021,2270,protocolo,"Demencia, no especificada",Demencia: no especificada
+F03X,dem_no_especificada,2022,2443,protocolo,"Demencia, no especificada",Demencia: no especificada
+F03X,dem_no_especificada,2023,2425,protocolo,"Demencia, no especificada",Demencia: no especificada
+F03X,dem_no_especificada,2024,2794,protocolo,"Demencia, no especificada",Demencia: no especificada
+F03X,dem_no_especificada,2025,2791,protocolo,"Demencia, no especificada",Demencia: no especificada
+F058,otra_causa,2013,0,contexto,"Delirium (categoría F05), subcategoría F058",Contexto (fuera del protocolo)
+F058,otra_causa,2014,0,contexto,"Delirium (categoría F05), subcategoría F058",Contexto (fuera del protocolo)
+F058,otra_causa,2015,0,contexto,"Delirium (categoría F05), subcategoría F058",Contexto (fuera del protocolo)
+F058,otra_causa,2016,1,contexto,"Delirium (categoría F05), subcategoría F058",Contexto (fuera del protocolo)
+F058,otra_causa,2017,0,contexto,"Delirium (categoría F05), subcategoría F058",Contexto (fuera del protocolo)
+F058,otra_causa,2018,1,contexto,"Delirium (categoría F05), subcategoría F058",Contexto (fuera del protocolo)
+F058,otra_causa,2019,1,contexto,"Delirium (categoría F05), subcategoría F058",Contexto (fuera del protocolo)
+F058,otra_causa,2020,3,contexto,"Delirium (categoría F05), subcategoría F058",Contexto (fuera del protocolo)
+F058,otra_causa,2021,4,contexto,"Delirium (categoría F05), subcategoría F058",Contexto (fuera del protocolo)
+F058,otra_causa,2022,2,contexto,"Delirium (categoría F05), subcategoría F058",Contexto (fuera del protocolo)
+F058,otra_causa,2023,4,contexto,"Delirium (categoría F05), subcategoría F058",Contexto (fuera del protocolo)
+F058,otra_causa,2024,5,contexto,"Delirium (categoría F05), subcategoría F058",Contexto (fuera del protocolo)
+F058,otra_causa,2025,5,contexto,"Delirium (categoría F05), subcategoría F058",Contexto (fuera del protocolo)
+F059,excluido_protocolo,2013,1,protocolo,"Delirium, no especificado",Excluido por protocolo
+F059,excluido_protocolo,2014,0,protocolo,"Delirium, no especificado",Excluido por protocolo
+F059,excluido_protocolo,2015,0,protocolo,"Delirium, no especificado",Excluido por protocolo
+F059,excluido_protocolo,2016,0,protocolo,"Delirium, no especificado",Excluido por protocolo
+F059,excluido_protocolo,2017,0,protocolo,"Delirium, no especificado",Excluido por protocolo
+F059,excluido_protocolo,2018,10,protocolo,"Delirium, no especificado",Excluido por protocolo
+F059,excluido_protocolo,2019,20,protocolo,"Delirium, no especificado",Excluido por protocolo
+F059,excluido_protocolo,2020,20,protocolo,"Delirium, no especificado",Excluido por protocolo
+F059,excluido_protocolo,2021,31,protocolo,"Delirium, no especificado",Excluido por protocolo
+F059,excluido_protocolo,2022,34,protocolo,"Delirium, no especificado",Excluido por protocolo
+F059,excluido_protocolo,2023,32,protocolo,"Delirium, no especificado",Excluido por protocolo
+F059,excluido_protocolo,2024,30,protocolo,"Delirium, no especificado",Excluido por protocolo
+F059,excluido_protocolo,2025,40,protocolo,"Delirium, no especificado",Excluido por protocolo
+F065,otra_causa,2013,0,contexto,"Otros trastornos mentales por lesión o disfunción cerebral (categoría F06), subcategoría F065",Contexto (fuera del protocolo)
+F065,otra_causa,2014,0,contexto,"Otros trastornos mentales por lesión o disfunción cerebral (categoría F06), subcategoría F065",Contexto (fuera del protocolo)
+F065,otra_causa,2015,0,contexto,"Otros trastornos mentales por lesión o disfunción cerebral (categoría F06), subcategoría F065",Contexto (fuera del protocolo)
+F065,otra_causa,2016,0,contexto,"Otros trastornos mentales por lesión o disfunción cerebral (categoría F06), subcategoría F065",Contexto (fuera del protocolo)
+F065,otra_causa,2017,0,contexto,"Otros trastornos mentales por lesión o disfunción cerebral (categoría F06), subcategoría F065",Contexto (fuera del protocolo)
+F065,otra_causa,2018,0,contexto,"Otros trastornos mentales por lesión o disfunción cerebral (categoría F06), subcategoría F065",Contexto (fuera del protocolo)
+F065,otra_causa,2019,0,contexto,"Otros trastornos mentales por lesión o disfunción cerebral (categoría F06), subcategoría F065",Contexto (fuera del protocolo)
+F065,otra_causa,2020,0,contexto,"Otros trastornos mentales por lesión o disfunción cerebral (categoría F06), subcategoría F065",Contexto (fuera del protocolo)
+F065,otra_causa,2021,0,contexto,"Otros trastornos mentales por lesión o disfunción cerebral (categoría F06), subcategoría F065",Contexto (fuera del protocolo)
+F065,otra_causa,2022,0,contexto,"Otros trastornos mentales por lesión o disfunción cerebral (categoría F06), subcategoría F065",Contexto (fuera del protocolo)
+F065,otra_causa,2023,1,contexto,"Otros trastornos mentales por lesión o disfunción cerebral (categoría F06), subcategoría F065",Contexto (fuera del protocolo)
+F065,otra_causa,2024,0,contexto,"Otros trastornos mentales por lesión o disfunción cerebral (categoría F06), subcategoría F065",Contexto (fuera del protocolo)
+F065,otra_causa,2025,0,contexto,"Otros trastornos mentales por lesión o disfunción cerebral (categoría F06), subcategoría F065",Contexto (fuera del protocolo)
+F067,excluido_protocolo,2013,0,protocolo,Trastorno cognoscitivo leve,Excluido por protocolo
+F067,excluido_protocolo,2014,0,protocolo,Trastorno cognoscitivo leve,Excluido por protocolo
+F067,excluido_protocolo,2015,0,protocolo,Trastorno cognoscitivo leve,Excluido por protocolo
+F067,excluido_protocolo,2016,1,protocolo,Trastorno cognoscitivo leve,Excluido por protocolo
+F067,excluido_protocolo,2017,0,protocolo,Trastorno cognoscitivo leve,Excluido por protocolo
+F067,excluido_protocolo,2018,5,protocolo,Trastorno cognoscitivo leve,Excluido por protocolo
+F067,excluido_protocolo,2019,24,protocolo,Trastorno cognoscitivo leve,Excluido por protocolo
+F067,excluido_protocolo,2020,50,protocolo,Trastorno cognoscitivo leve,Excluido por protocolo
+F067,excluido_protocolo,2021,40,protocolo,Trastorno cognoscitivo leve,Excluido por protocolo
+F067,excluido_protocolo,2022,53,protocolo,Trastorno cognoscitivo leve,Excluido por protocolo
+F067,excluido_protocolo,2023,65,protocolo,Trastorno cognoscitivo leve,Excluido por protocolo
+F067,excluido_protocolo,2024,125,protocolo,Trastorno cognoscitivo leve,Excluido por protocolo
+F067,excluido_protocolo,2025,170,protocolo,Trastorno cognoscitivo leve,Excluido por protocolo
+F069,otra_causa,2013,0,contexto,"Otros trastornos mentales por lesión o disfunción cerebral (categoría F06), subcategoría F069",Contexto (fuera del protocolo)
+F069,otra_causa,2014,4,contexto,"Otros trastornos mentales por lesión o disfunción cerebral (categoría F06), subcategoría F069",Contexto (fuera del protocolo)
+F069,otra_causa,2015,1,contexto,"Otros trastornos mentales por lesión o disfunción cerebral (categoría F06), subcategoría F069",Contexto (fuera del protocolo)
+F069,otra_causa,2016,1,contexto,"Otros trastornos mentales por lesión o disfunción cerebral (categoría F06), subcategoría F069",Contexto (fuera del protocolo)
+F069,otra_causa,2017,2,contexto,"Otros trastornos mentales por lesión o disfunción cerebral (categoría F06), subcategoría F069",Contexto (fuera del protocolo)
+F069,otra_causa,2018,72,contexto,"Otros trastornos mentales por lesión o disfunción cerebral (categoría F06), subcategoría F069",Contexto (fuera del protocolo)
+F069,otra_causa,2019,56,contexto,"Otros trastornos mentales por lesión o disfunción cerebral (categoría F06), subcategoría F069",Contexto (fuera del protocolo)
+F069,otra_causa,2020,14,contexto,"Otros trastornos mentales por lesión o disfunción cerebral (categoría F06), subcategoría F069",Contexto (fuera del protocolo)
+F069,otra_causa,2021,24,contexto,"Otros trastornos mentales por lesión o disfunción cerebral (categoría F06), subcategoría F069",Contexto (fuera del protocolo)
+F069,otra_causa,2022,19,contexto,"Otros trastornos mentales por lesión o disfunción cerebral (categoría F06), subcategoría F069",Contexto (fuera del protocolo)
+F069,otra_causa,2023,18,contexto,"Otros trastornos mentales por lesión o disfunción cerebral (categoría F06), subcategoría F069",Contexto (fuera del protocolo)
+F069,otra_causa,2024,14,contexto,"Otros trastornos mentales por lesión o disfunción cerebral (categoría F06), subcategoría F069",Contexto (fuera del protocolo)
+F069,otra_causa,2025,4,contexto,"Otros trastornos mentales por lesión o disfunción cerebral (categoría F06), subcategoría F069",Contexto (fuera del protocolo)
+F09X,otra_causa,2013,0,contexto,"Trastorno mental orgánico, no especificado (categoría F09), subcategoría F09X",Contexto (fuera del protocolo)
+F09X,otra_causa,2014,0,contexto,"Trastorno mental orgánico, no especificado (categoría F09), subcategoría F09X",Contexto (fuera del protocolo)
+F09X,otra_causa,2015,0,contexto,"Trastorno mental orgánico, no especificado (categoría F09), subcategoría F09X",Contexto (fuera del protocolo)
+F09X,otra_causa,2016,0,contexto,"Trastorno mental orgánico, no especificado (categoría F09), subcategoría F09X",Contexto (fuera del protocolo)
+F09X,otra_causa,2017,0,contexto,"Trastorno mental orgánico, no especificado (categoría F09), subcategoría F09X",Contexto (fuera del protocolo)
+F09X,otra_causa,2018,0,contexto,"Trastorno mental orgánico, no especificado (categoría F09), subcategoría F09X",Contexto (fuera del protocolo)
+F09X,otra_causa,2019,0,contexto,"Trastorno mental orgánico, no especificado (categoría F09), subcategoría F09X",Contexto (fuera del protocolo)
+F09X,otra_causa,2020,0,contexto,"Trastorno mental orgánico, no especificado (categoría F09), subcategoría F09X",Contexto (fuera del protocolo)
+F09X,otra_causa,2021,0,contexto,"Trastorno mental orgánico, no especificado (categoría F09), subcategoría F09X",Contexto (fuera del protocolo)
+F09X,otra_causa,2022,0,contexto,"Trastorno mental orgánico, no especificado (categoría F09), subcategoría F09X",Contexto (fuera del protocolo)
+F09X,otra_causa,2023,1,contexto,"Trastorno mental orgánico, no especificado (categoría F09), subcategoría F09X",Contexto (fuera del protocolo)
+F09X,otra_causa,2024,0,contexto,"Trastorno mental orgánico, no especificado (categoría F09), subcategoría F09X",Contexto (fuera del protocolo)
+F09X,otra_causa,2025,0,contexto,"Trastorno mental orgánico, no especificado (categoría F09), subcategoría F09X",Contexto (fuera del protocolo)
+F106,excluido_protocolo,2013,0,protocolo,Síndrome amnésico por alcohol,Excluido por protocolo
+F106,excluido_protocolo,2014,0,protocolo,Síndrome amnésico por alcohol,Excluido por protocolo
+F106,excluido_protocolo,2015,0,protocolo,Síndrome amnésico por alcohol,Excluido por protocolo
+F106,excluido_protocolo,2016,0,protocolo,Síndrome amnésico por alcohol,Excluido por protocolo
+F106,excluido_protocolo,2017,0,protocolo,Síndrome amnésico por alcohol,Excluido por protocolo
+F106,excluido_protocolo,2018,1,protocolo,Síndrome amnésico por alcohol,Excluido por protocolo
+F106,excluido_protocolo,2019,0,protocolo,Síndrome amnésico por alcohol,Excluido por protocolo
+F106,excluido_protocolo,2020,0,protocolo,Síndrome amnésico por alcohol,Excluido por protocolo
+F106,excluido_protocolo,2021,2,protocolo,Síndrome amnésico por alcohol,Excluido por protocolo
+F106,excluido_protocolo,2022,1,protocolo,Síndrome amnésico por alcohol,Excluido por protocolo
+F106,excluido_protocolo,2023,1,protocolo,Síndrome amnésico por alcohol,Excluido por protocolo
+F106,excluido_protocolo,2024,1,protocolo,Síndrome amnésico por alcohol,Excluido por protocolo
+F106,excluido_protocolo,2025,2,protocolo,Síndrome amnésico por alcohol,Excluido por protocolo
+F107,excluido_protocolo,2013,3,protocolo,Trastorno residual y de comienzo tardío por alcohol,Excluido por protocolo
+F107,excluido_protocolo,2014,3,protocolo,Trastorno residual y de comienzo tardío por alcohol,Excluido por protocolo
+F107,excluido_protocolo,2015,1,protocolo,Trastorno residual y de comienzo tardío por alcohol,Excluido por protocolo
+F107,excluido_protocolo,2016,3,protocolo,Trastorno residual y de comienzo tardío por alcohol,Excluido por protocolo
+F107,excluido_protocolo,2017,4,protocolo,Trastorno residual y de comienzo tardío por alcohol,Excluido por protocolo
+F107,excluido_protocolo,2018,1,protocolo,Trastorno residual y de comienzo tardío por alcohol,Excluido por protocolo
+F107,excluido_protocolo,2019,4,protocolo,Trastorno residual y de comienzo tardío por alcohol,Excluido por protocolo
+F107,excluido_protocolo,2020,3,protocolo,Trastorno residual y de comienzo tardío por alcohol,Excluido por protocolo
+F107,excluido_protocolo,2021,3,protocolo,Trastorno residual y de comienzo tardío por alcohol,Excluido por protocolo
+F107,excluido_protocolo,2022,5,protocolo,Trastorno residual y de comienzo tardío por alcohol,Excluido por protocolo
+F107,excluido_protocolo,2023,3,protocolo,Trastorno residual y de comienzo tardío por alcohol,Excluido por protocolo
+F107,excluido_protocolo,2024,1,protocolo,Trastorno residual y de comienzo tardío por alcohol,Excluido por protocolo
+F107,excluido_protocolo,2025,1,protocolo,Trastorno residual y de comienzo tardío por alcohol,Excluido por protocolo
+G10X,excluido_protocolo,2013,9,protocolo,Enfermedad de Huntington,Excluido por protocolo
+G10X,excluido_protocolo,2014,18,protocolo,Enfermedad de Huntington,Excluido por protocolo
+G10X,excluido_protocolo,2015,4,protocolo,Enfermedad de Huntington,Excluido por protocolo
+G10X,excluido_protocolo,2016,12,protocolo,Enfermedad de Huntington,Excluido por protocolo
+G10X,excluido_protocolo,2017,11,protocolo,Enfermedad de Huntington,Excluido por protocolo
+G10X,excluido_protocolo,2018,16,protocolo,Enfermedad de Huntington,Excluido por protocolo
+G10X,excluido_protocolo,2019,8,protocolo,Enfermedad de Huntington,Excluido por protocolo
+G10X,excluido_protocolo,2020,10,protocolo,Enfermedad de Huntington,Excluido por protocolo
+G10X,excluido_protocolo,2021,11,protocolo,Enfermedad de Huntington,Excluido por protocolo
+G10X,excluido_protocolo,2022,13,protocolo,Enfermedad de Huntington,Excluido por protocolo
+G10X,excluido_protocolo,2023,16,protocolo,Enfermedad de Huntington,Excluido por protocolo
+G10X,excluido_protocolo,2024,22,protocolo,Enfermedad de Huntington,Excluido por protocolo
+G10X,excluido_protocolo,2025,14,protocolo,Enfermedad de Huntington,Excluido por protocolo
+G300,dem_alzheimer,2013,1,protocolo,EA de comienzo temprano,Demencia: Alzheimer
+G300,dem_alzheimer,2014,4,protocolo,EA de comienzo temprano,Demencia: Alzheimer
+G300,dem_alzheimer,2015,0,protocolo,EA de comienzo temprano,Demencia: Alzheimer
+G300,dem_alzheimer,2016,0,protocolo,EA de comienzo temprano,Demencia: Alzheimer
+G300,dem_alzheimer,2017,0,protocolo,EA de comienzo temprano,Demencia: Alzheimer
+G300,dem_alzheimer,2018,0,protocolo,EA de comienzo temprano,Demencia: Alzheimer
+G300,dem_alzheimer,2019,0,protocolo,EA de comienzo temprano,Demencia: Alzheimer
+G300,dem_alzheimer,2020,0,protocolo,EA de comienzo temprano,Demencia: Alzheimer
+G300,dem_alzheimer,2021,0,protocolo,EA de comienzo temprano,Demencia: Alzheimer
+G300,dem_alzheimer,2022,0,protocolo,EA de comienzo temprano,Demencia: Alzheimer
+G300,dem_alzheimer,2023,0,protocolo,EA de comienzo temprano,Demencia: Alzheimer
+G300,dem_alzheimer,2024,9,protocolo,EA de comienzo temprano,Demencia: Alzheimer
+G300,dem_alzheimer,2025,13,protocolo,EA de comienzo temprano,Demencia: Alzheimer
+G301,dem_alzheimer,2013,4,protocolo,EA de comienzo tardío,Demencia: Alzheimer
+G301,dem_alzheimer,2014,0,protocolo,EA de comienzo tardío,Demencia: Alzheimer
+G301,dem_alzheimer,2015,1,protocolo,EA de comienzo tardío,Demencia: Alzheimer
+G301,dem_alzheimer,2016,0,protocolo,EA de comienzo tardío,Demencia: Alzheimer
+G301,dem_alzheimer,2017,0,protocolo,EA de comienzo tardío,Demencia: Alzheimer
+G301,dem_alzheimer,2018,0,protocolo,EA de comienzo tardío,Demencia: Alzheimer
+G301,dem_alzheimer,2019,0,protocolo,EA de comienzo tardío,Demencia: Alzheimer
+G301,dem_alzheimer,2020,0,protocolo,EA de comienzo tardío,Demencia: Alzheimer
+G301,dem_alzheimer,2021,2,protocolo,EA de comienzo tardío,Demencia: Alzheimer
+G301,dem_alzheimer,2022,0,protocolo,EA de comienzo tardío,Demencia: Alzheimer
+G301,dem_alzheimer,2023,0,protocolo,EA de comienzo tardío,Demencia: Alzheimer
+G301,dem_alzheimer,2024,13,protocolo,EA de comienzo tardío,Demencia: Alzheimer
+G301,dem_alzheimer,2025,16,protocolo,EA de comienzo tardío,Demencia: Alzheimer
+G308,dem_alzheimer,2013,1,protocolo,Otros tipos de EA,Demencia: Alzheimer
+G308,dem_alzheimer,2014,0,protocolo,Otros tipos de EA,Demencia: Alzheimer
+G308,dem_alzheimer,2015,0,protocolo,Otros tipos de EA,Demencia: Alzheimer
+G308,dem_alzheimer,2016,0,protocolo,Otros tipos de EA,Demencia: Alzheimer
+G308,dem_alzheimer,2017,0,protocolo,Otros tipos de EA,Demencia: Alzheimer
+G308,dem_alzheimer,2018,0,protocolo,Otros tipos de EA,Demencia: Alzheimer
+G308,dem_alzheimer,2019,0,protocolo,Otros tipos de EA,Demencia: Alzheimer
+G308,dem_alzheimer,2020,0,protocolo,Otros tipos de EA,Demencia: Alzheimer
+G308,dem_alzheimer,2021,0,protocolo,Otros tipos de EA,Demencia: Alzheimer
+G308,dem_alzheimer,2022,0,protocolo,Otros tipos de EA,Demencia: Alzheimer
+G308,dem_alzheimer,2023,0,protocolo,Otros tipos de EA,Demencia: Alzheimer
+G308,dem_alzheimer,2024,0,protocolo,Otros tipos de EA,Demencia: Alzheimer
+G308,dem_alzheimer,2025,0,protocolo,Otros tipos de EA,Demencia: Alzheimer
+G309,dem_alzheimer,2013,1750,protocolo,"EA, no especificada",Demencia: Alzheimer
+G309,dem_alzheimer,2014,1761,protocolo,"EA, no especificada",Demencia: Alzheimer
+G309,dem_alzheimer,2015,1822,protocolo,"EA, no especificada",Demencia: Alzheimer
+G309,dem_alzheimer,2016,1750,protocolo,"EA, no especificada",Demencia: Alzheimer
+G309,dem_alzheimer,2017,1902,protocolo,"EA, no especificada",Demencia: Alzheimer
+G309,dem_alzheimer,2018,2013,protocolo,"EA, no especificada",Demencia: Alzheimer
+G309,dem_alzheimer,2019,2036,protocolo,"EA, no especificada",Demencia: Alzheimer
+G309,dem_alzheimer,2020,2180,protocolo,"EA, no especificada",Demencia: Alzheimer
+G309,dem_alzheimer,2021,2709,protocolo,"EA, no especificada",Demencia: Alzheimer
+G309,dem_alzheimer,2022,3105,protocolo,"EA, no especificada",Demencia: Alzheimer
+G309,dem_alzheimer,2023,3120,protocolo,"EA, no especificada",Demencia: Alzheimer
+G309,dem_alzheimer,2024,3438,protocolo,"EA, no especificada",Demencia: Alzheimer
+G309,dem_alzheimer,2025,3781,protocolo,"EA, no especificada",Demencia: Alzheimer
+G310,dem_frontotemporal,2013,2,protocolo,Atrofia cerebral circunscrita (frontotemporal),Demencia: frontotemporal
+G310,dem_frontotemporal,2014,21,protocolo,Atrofia cerebral circunscrita (frontotemporal),Demencia: frontotemporal
+G310,dem_frontotemporal,2015,11,protocolo,Atrofia cerebral circunscrita (frontotemporal),Demencia: frontotemporal
+G310,dem_frontotemporal,2016,10,protocolo,Atrofia cerebral circunscrita (frontotemporal),Demencia: frontotemporal
+G310,dem_frontotemporal,2017,11,protocolo,Atrofia cerebral circunscrita (frontotemporal),Demencia: frontotemporal
+G310,dem_frontotemporal,2018,18,protocolo,Atrofia cerebral circunscrita (frontotemporal),Demencia: frontotemporal
+G310,dem_frontotemporal,2019,19,protocolo,Atrofia cerebral circunscrita (frontotemporal),Demencia: frontotemporal
+G310,dem_frontotemporal,2020,31,protocolo,Atrofia cerebral circunscrita (frontotemporal),Demencia: frontotemporal
+G310,dem_frontotemporal,2021,24,protocolo,Atrofia cerebral circunscrita (frontotemporal),Demencia: frontotemporal
+G310,dem_frontotemporal,2022,44,protocolo,Atrofia cerebral circunscrita (frontotemporal),Demencia: frontotemporal
+G310,dem_frontotemporal,2023,59,protocolo,Atrofia cerebral circunscrita (frontotemporal),Demencia: frontotemporal
+G310,dem_frontotemporal,2024,74,protocolo,Atrofia cerebral circunscrita (frontotemporal),Demencia: frontotemporal
+G310,dem_frontotemporal,2025,76,protocolo,Atrofia cerebral circunscrita (frontotemporal),Demencia: frontotemporal
+G311,dem_no_especificada,2013,1,protocolo,"Degeneración cerebral senil, NCOP",Demencia: no especificada
+G311,dem_no_especificada,2014,0,protocolo,"Degeneración cerebral senil, NCOP",Demencia: no especificada
+G311,dem_no_especificada,2015,0,protocolo,"Degeneración cerebral senil, NCOP",Demencia: no especificada
+G311,dem_no_especificada,2016,3,protocolo,"Degeneración cerebral senil, NCOP",Demencia: no especificada
+G311,dem_no_especificada,2017,0,protocolo,"Degeneración cerebral senil, NCOP",Demencia: no especificada
+G311,dem_no_especificada,2018,0,protocolo,"Degeneración cerebral senil, NCOP",Demencia: no especificada
+G311,dem_no_especificada,2019,2,protocolo,"Degeneración cerebral senil, NCOP",Demencia: no especificada
+G311,dem_no_especificada,2020,0,protocolo,"Degeneración cerebral senil, NCOP",Demencia: no especificada
+G311,dem_no_especificada,2021,0,protocolo,"Degeneración cerebral senil, NCOP",Demencia: no especificada
+G311,dem_no_especificada,2022,1,protocolo,"Degeneración cerebral senil, NCOP",Demencia: no especificada
+G311,dem_no_especificada,2023,2,protocolo,"Degeneración cerebral senil, NCOP",Demencia: no especificada
+G311,dem_no_especificada,2024,1,protocolo,"Degeneración cerebral senil, NCOP",Demencia: no especificada
+G311,dem_no_especificada,2025,0,protocolo,"Degeneración cerebral senil, NCOP",Demencia: no especificada
+G312,excluido_protocolo,2013,12,protocolo,Degeneración del sistema nervioso debida al alcohol,Excluido por protocolo
+G312,excluido_protocolo,2014,11,protocolo,Degeneración del sistema nervioso debida al alcohol,Excluido por protocolo
+G312,excluido_protocolo,2015,28,protocolo,Degeneración del sistema nervioso debida al alcohol,Excluido por protocolo
+G312,excluido_protocolo,2016,11,protocolo,Degeneración del sistema nervioso debida al alcohol,Excluido por protocolo
+G312,excluido_protocolo,2017,12,protocolo,Degeneración del sistema nervioso debida al alcohol,Excluido por protocolo
+G312,excluido_protocolo,2018,10,protocolo,Degeneración del sistema nervioso debida al alcohol,Excluido por protocolo
+G312,excluido_protocolo,2019,8,protocolo,Degeneración del sistema nervioso debida al alcohol,Excluido por protocolo
+G312,excluido_protocolo,2020,9,protocolo,Degeneración del sistema nervioso debida al alcohol,Excluido por protocolo
+G312,excluido_protocolo,2021,14,protocolo,Degeneración del sistema nervioso debida al alcohol,Excluido por protocolo
+G312,excluido_protocolo,2022,10,protocolo,Degeneración del sistema nervioso debida al alcohol,Excluido por protocolo
+G312,excluido_protocolo,2023,13,protocolo,Degeneración del sistema nervioso debida al alcohol,Excluido por protocolo
+G312,excluido_protocolo,2024,4,protocolo,Degeneración del sistema nervioso debida al alcohol,Excluido por protocolo
+G312,excluido_protocolo,2025,6,protocolo,Degeneración del sistema nervioso debida al alcohol,Excluido por protocolo
+G318,dem_lewy_otras_degenerativas,2013,11,protocolo,Otras enf. degenerativas especificadas del SN (incl. Lewy),Demencia: Lewy y otras degenerativas
+G318,dem_lewy_otras_degenerativas,2014,13,protocolo,Otras enf. degenerativas especificadas del SN (incl. Lewy),Demencia: Lewy y otras degenerativas
+G318,dem_lewy_otras_degenerativas,2015,27,protocolo,Otras enf. degenerativas especificadas del SN (incl. Lewy),Demencia: Lewy y otras degenerativas
+G318,dem_lewy_otras_degenerativas,2016,28,protocolo,Otras enf. degenerativas especificadas del SN (incl. Lewy),Demencia: Lewy y otras degenerativas
+G318,dem_lewy_otras_degenerativas,2017,23,protocolo,Otras enf. degenerativas especificadas del SN (incl. Lewy),Demencia: Lewy y otras degenerativas
+G318,dem_lewy_otras_degenerativas,2018,38,protocolo,Otras enf. degenerativas especificadas del SN (incl. Lewy),Demencia: Lewy y otras degenerativas
+G318,dem_lewy_otras_degenerativas,2019,38,protocolo,Otras enf. degenerativas especificadas del SN (incl. Lewy),Demencia: Lewy y otras degenerativas
+G318,dem_lewy_otras_degenerativas,2020,40,protocolo,Otras enf. degenerativas especificadas del SN (incl. Lewy),Demencia: Lewy y otras degenerativas
+G318,dem_lewy_otras_degenerativas,2021,56,protocolo,Otras enf. degenerativas especificadas del SN (incl. Lewy),Demencia: Lewy y otras degenerativas
+G318,dem_lewy_otras_degenerativas,2022,42,protocolo,Otras enf. degenerativas especificadas del SN (incl. Lewy),Demencia: Lewy y otras degenerativas
+G318,dem_lewy_otras_degenerativas,2023,78,protocolo,Otras enf. degenerativas especificadas del SN (incl. Lewy),Demencia: Lewy y otras degenerativas
+G318,dem_lewy_otras_degenerativas,2024,89,protocolo,Otras enf. degenerativas especificadas del SN (incl. Lewy),Demencia: Lewy y otras degenerativas
+G318,dem_lewy_otras_degenerativas,2025,109,protocolo,Otras enf. degenerativas especificadas del SN (incl. Lewy),Demencia: Lewy y otras degenerativas
+G319,dem_no_especificada,2013,13,protocolo,"Degeneración del sistema nervioso, no especificada",Demencia: no especificada
+G319,dem_no_especificada,2014,9,protocolo,"Degeneración del sistema nervioso, no especificada",Demencia: no especificada
+G319,dem_no_especificada,2015,9,protocolo,"Degeneración del sistema nervioso, no especificada",Demencia: no especificada
+G319,dem_no_especificada,2016,7,protocolo,"Degeneración del sistema nervioso, no especificada",Demencia: no especificada
+G319,dem_no_especificada,2017,6,protocolo,"Degeneración del sistema nervioso, no especificada",Demencia: no especificada
+G319,dem_no_especificada,2018,7,protocolo,"Degeneración del sistema nervioso, no especificada",Demencia: no especificada
+G319,dem_no_especificada,2019,15,protocolo,"Degeneración del sistema nervioso, no especificada",Demencia: no especificada
+G319,dem_no_especificada,2020,6,protocolo,"Degeneración del sistema nervioso, no especificada",Demencia: no especificada
+G319,dem_no_especificada,2021,9,protocolo,"Degeneración del sistema nervioso, no especificada",Demencia: no especificada
+G319,dem_no_especificada,2022,17,protocolo,"Degeneración del sistema nervioso, no especificada",Demencia: no especificada
+G319,dem_no_especificada,2023,17,protocolo,"Degeneración del sistema nervioso, no especificada",Demencia: no especificada
+G319,dem_no_especificada,2024,16,protocolo,"Degeneración del sistema nervioso, no especificada",Demencia: no especificada
+G319,dem_no_especificada,2025,16,protocolo,"Degeneración del sistema nervioso, no especificada",Demencia: no especificada
+I600,acv_especificado,2013,3,protocolo,HSA de sifón y bifurcación carotídea,ACV especificado (I60–I63)
+I600,acv_especificado,2014,0,protocolo,HSA de sifón y bifurcación carotídea,ACV especificado (I60–I63)
+I600,acv_especificado,2015,9,protocolo,HSA de sifón y bifurcación carotídea,ACV especificado (I60–I63)
+I600,acv_especificado,2016,4,protocolo,HSA de sifón y bifurcación carotídea,ACV especificado (I60–I63)
+I600,acv_especificado,2017,1,protocolo,HSA de sifón y bifurcación carotídea,ACV especificado (I60–I63)
+I600,acv_especificado,2018,12,protocolo,HSA de sifón y bifurcación carotídea,ACV especificado (I60–I63)
+I600,acv_especificado,2019,7,protocolo,HSA de sifón y bifurcación carotídea,ACV especificado (I60–I63)
+I600,acv_especificado,2020,11,protocolo,HSA de sifón y bifurcación carotídea,ACV especificado (I60–I63)
+I600,acv_especificado,2021,12,protocolo,HSA de sifón y bifurcación carotídea,ACV especificado (I60–I63)
+I600,acv_especificado,2022,11,protocolo,HSA de sifón y bifurcación carotídea,ACV especificado (I60–I63)
+I600,acv_especificado,2023,12,protocolo,HSA de sifón y bifurcación carotídea,ACV especificado (I60–I63)
+I600,acv_especificado,2024,17,protocolo,HSA de sifón y bifurcación carotídea,ACV especificado (I60–I63)
+I600,acv_especificado,2025,6,protocolo,HSA de sifón y bifurcación carotídea,ACV especificado (I60–I63)
+I601,acv_especificado,2013,3,protocolo,HSA de arteria cerebral media,ACV especificado (I60–I63)
+I601,acv_especificado,2014,0,protocolo,HSA de arteria cerebral media,ACV especificado (I60–I63)
+I601,acv_especificado,2015,1,protocolo,HSA de arteria cerebral media,ACV especificado (I60–I63)
+I601,acv_especificado,2016,4,protocolo,HSA de arteria cerebral media,ACV especificado (I60–I63)
+I601,acv_especificado,2017,0,protocolo,HSA de arteria cerebral media,ACV especificado (I60–I63)
+I601,acv_especificado,2018,7,protocolo,HSA de arteria cerebral media,ACV especificado (I60–I63)
+I601,acv_especificado,2019,8,protocolo,HSA de arteria cerebral media,ACV especificado (I60–I63)
+I601,acv_especificado,2020,5,protocolo,HSA de arteria cerebral media,ACV especificado (I60–I63)
+I601,acv_especificado,2021,7,protocolo,HSA de arteria cerebral media,ACV especificado (I60–I63)
+I601,acv_especificado,2022,10,protocolo,HSA de arteria cerebral media,ACV especificado (I60–I63)
+I601,acv_especificado,2023,9,protocolo,HSA de arteria cerebral media,ACV especificado (I60–I63)
+I601,acv_especificado,2024,14,protocolo,HSA de arteria cerebral media,ACV especificado (I60–I63)
+I601,acv_especificado,2025,6,protocolo,HSA de arteria cerebral media,ACV especificado (I60–I63)
+I602,acv_especificado,2013,5,protocolo,HSA de arteria comunicante anterior,ACV especificado (I60–I63)
+I602,acv_especificado,2014,1,protocolo,HSA de arteria comunicante anterior,ACV especificado (I60–I63)
+I602,acv_especificado,2015,1,protocolo,HSA de arteria comunicante anterior,ACV especificado (I60–I63)
+I602,acv_especificado,2016,2,protocolo,HSA de arteria comunicante anterior,ACV especificado (I60–I63)
+I602,acv_especificado,2017,3,protocolo,HSA de arteria comunicante anterior,ACV especificado (I60–I63)
+I602,acv_especificado,2018,7,protocolo,HSA de arteria comunicante anterior,ACV especificado (I60–I63)
+I602,acv_especificado,2019,9,protocolo,HSA de arteria comunicante anterior,ACV especificado (I60–I63)
+I602,acv_especificado,2020,9,protocolo,HSA de arteria comunicante anterior,ACV especificado (I60–I63)
+I602,acv_especificado,2021,8,protocolo,HSA de arteria comunicante anterior,ACV especificado (I60–I63)
+I602,acv_especificado,2022,4,protocolo,HSA de arteria comunicante anterior,ACV especificado (I60–I63)
+I602,acv_especificado,2023,16,protocolo,HSA de arteria comunicante anterior,ACV especificado (I60–I63)
+I602,acv_especificado,2024,11,protocolo,HSA de arteria comunicante anterior,ACV especificado (I60–I63)
+I602,acv_especificado,2025,10,protocolo,HSA de arteria comunicante anterior,ACV especificado (I60–I63)
+I603,acv_especificado,2013,1,protocolo,HSA de arteria comunicante posterior,ACV especificado (I60–I63)
+I603,acv_especificado,2014,1,protocolo,HSA de arteria comunicante posterior,ACV especificado (I60–I63)
+I603,acv_especificado,2015,2,protocolo,HSA de arteria comunicante posterior,ACV especificado (I60–I63)
+I603,acv_especificado,2016,2,protocolo,HSA de arteria comunicante posterior,ACV especificado (I60–I63)
+I603,acv_especificado,2017,2,protocolo,HSA de arteria comunicante posterior,ACV especificado (I60–I63)
+I603,acv_especificado,2018,3,protocolo,HSA de arteria comunicante posterior,ACV especificado (I60–I63)
+I603,acv_especificado,2019,2,protocolo,HSA de arteria comunicante posterior,ACV especificado (I60–I63)
+I603,acv_especificado,2020,6,protocolo,HSA de arteria comunicante posterior,ACV especificado (I60–I63)
+I603,acv_especificado,2021,4,protocolo,HSA de arteria comunicante posterior,ACV especificado (I60–I63)
+I603,acv_especificado,2022,7,protocolo,HSA de arteria comunicante posterior,ACV especificado (I60–I63)
+I603,acv_especificado,2023,5,protocolo,HSA de arteria comunicante posterior,ACV especificado (I60–I63)
+I603,acv_especificado,2024,5,protocolo,HSA de arteria comunicante posterior,ACV especificado (I60–I63)
+I603,acv_especificado,2025,8,protocolo,HSA de arteria comunicante posterior,ACV especificado (I60–I63)
+I604,acv_especificado,2013,1,protocolo,HSA de arteria basilar,ACV especificado (I60–I63)
+I604,acv_especificado,2014,0,protocolo,HSA de arteria basilar,ACV especificado (I60–I63)
+I604,acv_especificado,2015,0,protocolo,HSA de arteria basilar,ACV especificado (I60–I63)
+I604,acv_especificado,2016,1,protocolo,HSA de arteria basilar,ACV especificado (I60–I63)
+I604,acv_especificado,2017,2,protocolo,HSA de arteria basilar,ACV especificado (I60–I63)
+I604,acv_especificado,2018,1,protocolo,HSA de arteria basilar,ACV especificado (I60–I63)
+I604,acv_especificado,2019,3,protocolo,HSA de arteria basilar,ACV especificado (I60–I63)
+I604,acv_especificado,2020,3,protocolo,HSA de arteria basilar,ACV especificado (I60–I63)
+I604,acv_especificado,2021,3,protocolo,HSA de arteria basilar,ACV especificado (I60–I63)
+I604,acv_especificado,2022,5,protocolo,HSA de arteria basilar,ACV especificado (I60–I63)
+I604,acv_especificado,2023,3,protocolo,HSA de arteria basilar,ACV especificado (I60–I63)
+I604,acv_especificado,2024,4,protocolo,HSA de arteria basilar,ACV especificado (I60–I63)
+I604,acv_especificado,2025,7,protocolo,HSA de arteria basilar,ACV especificado (I60–I63)
+I605,acv_especificado,2013,1,protocolo,HSA de arteria vertebral,ACV especificado (I60–I63)
+I605,acv_especificado,2014,0,protocolo,HSA de arteria vertebral,ACV especificado (I60–I63)
+I605,acv_especificado,2015,0,protocolo,HSA de arteria vertebral,ACV especificado (I60–I63)
+I605,acv_especificado,2016,0,protocolo,HSA de arteria vertebral,ACV especificado (I60–I63)
+I605,acv_especificado,2017,0,protocolo,HSA de arteria vertebral,ACV especificado (I60–I63)
+I605,acv_especificado,2018,0,protocolo,HSA de arteria vertebral,ACV especificado (I60–I63)
+I605,acv_especificado,2019,3,protocolo,HSA de arteria vertebral,ACV especificado (I60–I63)
+I605,acv_especificado,2020,1,protocolo,HSA de arteria vertebral,ACV especificado (I60–I63)
+I605,acv_especificado,2021,1,protocolo,HSA de arteria vertebral,ACV especificado (I60–I63)
+I605,acv_especificado,2022,0,protocolo,HSA de arteria vertebral,ACV especificado (I60–I63)
+I605,acv_especificado,2023,1,protocolo,HSA de arteria vertebral,ACV especificado (I60–I63)
+I605,acv_especificado,2024,1,protocolo,HSA de arteria vertebral,ACV especificado (I60–I63)
+I605,acv_especificado,2025,2,protocolo,HSA de arteria vertebral,ACV especificado (I60–I63)
+I606,acv_especificado,2013,2,protocolo,HSA de otras arterias intracraneales,ACV especificado (I60–I63)
+I606,acv_especificado,2014,3,protocolo,HSA de otras arterias intracraneales,ACV especificado (I60–I63)
+I606,acv_especificado,2015,1,protocolo,HSA de otras arterias intracraneales,ACV especificado (I60–I63)
+I606,acv_especificado,2016,0,protocolo,HSA de otras arterias intracraneales,ACV especificado (I60–I63)
+I606,acv_especificado,2017,0,protocolo,HSA de otras arterias intracraneales,ACV especificado (I60–I63)
+I606,acv_especificado,2018,0,protocolo,HSA de otras arterias intracraneales,ACV especificado (I60–I63)
+I606,acv_especificado,2019,1,protocolo,HSA de otras arterias intracraneales,ACV especificado (I60–I63)
+I606,acv_especificado,2020,1,protocolo,HSA de otras arterias intracraneales,ACV especificado (I60–I63)
+I606,acv_especificado,2021,0,protocolo,HSA de otras arterias intracraneales,ACV especificado (I60–I63)
+I606,acv_especificado,2022,0,protocolo,HSA de otras arterias intracraneales,ACV especificado (I60–I63)
+I606,acv_especificado,2023,0,protocolo,HSA de otras arterias intracraneales,ACV especificado (I60–I63)
+I606,acv_especificado,2024,1,protocolo,HSA de otras arterias intracraneales,ACV especificado (I60–I63)
+I606,acv_especificado,2025,0,protocolo,HSA de otras arterias intracraneales,ACV especificado (I60–I63)
+I607,acv_especificado,2013,3,protocolo,HSA de arteria intracraneal no especificada,ACV especificado (I60–I63)
+I607,acv_especificado,2014,4,protocolo,HSA de arteria intracraneal no especificada,ACV especificado (I60–I63)
+I607,acv_especificado,2015,1,protocolo,HSA de arteria intracraneal no especificada,ACV especificado (I60–I63)
+I607,acv_especificado,2016,0,protocolo,HSA de arteria intracraneal no especificada,ACV especificado (I60–I63)
+I607,acv_especificado,2017,1,protocolo,HSA de arteria intracraneal no especificada,ACV especificado (I60–I63)
+I607,acv_especificado,2018,0,protocolo,HSA de arteria intracraneal no especificada,ACV especificado (I60–I63)
+I607,acv_especificado,2019,0,protocolo,HSA de arteria intracraneal no especificada,ACV especificado (I60–I63)
+I607,acv_especificado,2020,1,protocolo,HSA de arteria intracraneal no especificada,ACV especificado (I60–I63)
+I607,acv_especificado,2021,1,protocolo,HSA de arteria intracraneal no especificada,ACV especificado (I60–I63)
+I607,acv_especificado,2022,1,protocolo,HSA de arteria intracraneal no especificada,ACV especificado (I60–I63)
+I607,acv_especificado,2023,2,protocolo,HSA de arteria intracraneal no especificada,ACV especificado (I60–I63)
+I607,acv_especificado,2024,1,protocolo,HSA de arteria intracraneal no especificada,ACV especificado (I60–I63)
+I607,acv_especificado,2025,1,protocolo,HSA de arteria intracraneal no especificada,ACV especificado (I60–I63)
+I608,acv_especificado,2013,16,protocolo,Otras hemorragias subaracnoideas,ACV especificado (I60–I63)
+I608,acv_especificado,2014,10,protocolo,Otras hemorragias subaracnoideas,ACV especificado (I60–I63)
+I608,acv_especificado,2015,7,protocolo,Otras hemorragias subaracnoideas,ACV especificado (I60–I63)
+I608,acv_especificado,2016,10,protocolo,Otras hemorragias subaracnoideas,ACV especificado (I60–I63)
+I608,acv_especificado,2017,23,protocolo,Otras hemorragias subaracnoideas,ACV especificado (I60–I63)
+I608,acv_especificado,2018,15,protocolo,Otras hemorragias subaracnoideas,ACV especificado (I60–I63)
+I608,acv_especificado,2019,13,protocolo,Otras hemorragias subaracnoideas,ACV especificado (I60–I63)
+I608,acv_especificado,2020,17,protocolo,Otras hemorragias subaracnoideas,ACV especificado (I60–I63)
+I608,acv_especificado,2021,26,protocolo,Otras hemorragias subaracnoideas,ACV especificado (I60–I63)
+I608,acv_especificado,2022,22,protocolo,Otras hemorragias subaracnoideas,ACV especificado (I60–I63)
+I608,acv_especificado,2023,26,protocolo,Otras hemorragias subaracnoideas,ACV especificado (I60–I63)
+I608,acv_especificado,2024,17,protocolo,Otras hemorragias subaracnoideas,ACV especificado (I60–I63)
+I608,acv_especificado,2025,22,protocolo,Otras hemorragias subaracnoideas,ACV especificado (I60–I63)
+I609,acv_especificado,2013,446,protocolo,"HSA, no especificada",ACV especificado (I60–I63)
+I609,acv_especificado,2014,388,protocolo,"HSA, no especificada",ACV especificado (I60–I63)
+I609,acv_especificado,2015,426,protocolo,"HSA, no especificada",ACV especificado (I60–I63)
+I609,acv_especificado,2016,386,protocolo,"HSA, no especificada",ACV especificado (I60–I63)
+I609,acv_especificado,2017,388,protocolo,"HSA, no especificada",ACV especificado (I60–I63)
+I609,acv_especificado,2018,405,protocolo,"HSA, no especificada",ACV especificado (I60–I63)
+I609,acv_especificado,2019,410,protocolo,"HSA, no especificada",ACV especificado (I60–I63)
+I609,acv_especificado,2020,394,protocolo,"HSA, no especificada",ACV especificado (I60–I63)
+I609,acv_especificado,2021,427,protocolo,"HSA, no especificada",ACV especificado (I60–I63)
+I609,acv_especificado,2022,404,protocolo,"HSA, no especificada",ACV especificado (I60–I63)
+I609,acv_especificado,2023,418,protocolo,"HSA, no especificada",ACV especificado (I60–I63)
+I609,acv_especificado,2024,456,protocolo,"HSA, no especificada",ACV especificado (I60–I63)
+I609,acv_especificado,2025,476,protocolo,"HSA, no especificada",ACV especificado (I60–I63)
+I610,acv_especificado,2013,3,protocolo,Hemorragia intraencefálica hemisférica subcortical,ACV especificado (I60–I63)
+I610,acv_especificado,2014,0,protocolo,Hemorragia intraencefálica hemisférica subcortical,ACV especificado (I60–I63)
+I610,acv_especificado,2015,0,protocolo,Hemorragia intraencefálica hemisférica subcortical,ACV especificado (I60–I63)
+I610,acv_especificado,2016,0,protocolo,Hemorragia intraencefálica hemisférica subcortical,ACV especificado (I60–I63)
+I610,acv_especificado,2017,0,protocolo,Hemorragia intraencefálica hemisférica subcortical,ACV especificado (I60–I63)
+I610,acv_especificado,2018,4,protocolo,Hemorragia intraencefálica hemisférica subcortical,ACV especificado (I60–I63)
+I610,acv_especificado,2019,4,protocolo,Hemorragia intraencefálica hemisférica subcortical,ACV especificado (I60–I63)
+I610,acv_especificado,2020,1,protocolo,Hemorragia intraencefálica hemisférica subcortical,ACV especificado (I60–I63)
+I610,acv_especificado,2021,5,protocolo,Hemorragia intraencefálica hemisférica subcortical,ACV especificado (I60–I63)
+I610,acv_especificado,2022,7,protocolo,Hemorragia intraencefálica hemisférica subcortical,ACV especificado (I60–I63)
+I610,acv_especificado,2023,4,protocolo,Hemorragia intraencefálica hemisférica subcortical,ACV especificado (I60–I63)
+I610,acv_especificado,2024,1,protocolo,Hemorragia intraencefálica hemisférica subcortical,ACV especificado (I60–I63)
+I610,acv_especificado,2025,2,protocolo,Hemorragia intraencefálica hemisférica subcortical,ACV especificado (I60–I63)
+I611,acv_especificado,2013,12,protocolo,Hemorragia intraencefálica hemisférica cortical,ACV especificado (I60–I63)
+I611,acv_especificado,2014,6,protocolo,Hemorragia intraencefálica hemisférica cortical,ACV especificado (I60–I63)
+I611,acv_especificado,2015,2,protocolo,Hemorragia intraencefálica hemisférica cortical,ACV especificado (I60–I63)
+I611,acv_especificado,2016,0,protocolo,Hemorragia intraencefálica hemisférica cortical,ACV especificado (I60–I63)
+I611,acv_especificado,2017,1,protocolo,Hemorragia intraencefálica hemisférica cortical,ACV especificado (I60–I63)
+I611,acv_especificado,2018,16,protocolo,Hemorragia intraencefálica hemisférica cortical,ACV especificado (I60–I63)
+I611,acv_especificado,2019,12,protocolo,Hemorragia intraencefálica hemisférica cortical,ACV especificado (I60–I63)
+I611,acv_especificado,2020,22,protocolo,Hemorragia intraencefálica hemisférica cortical,ACV especificado (I60–I63)
+I611,acv_especificado,2021,11,protocolo,Hemorragia intraencefálica hemisférica cortical,ACV especificado (I60–I63)
+I611,acv_especificado,2022,14,protocolo,Hemorragia intraencefálica hemisférica cortical,ACV especificado (I60–I63)
+I611,acv_especificado,2023,33,protocolo,Hemorragia intraencefálica hemisférica cortical,ACV especificado (I60–I63)
+I611,acv_especificado,2024,17,protocolo,Hemorragia intraencefálica hemisférica cortical,ACV especificado (I60–I63)
+I611,acv_especificado,2025,17,protocolo,Hemorragia intraencefálica hemisférica cortical,ACV especificado (I60–I63)
+I612,acv_especificado,2013,101,protocolo,"Hemorragia intraencefálica hemisférica, no especificada",ACV especificado (I60–I63)
+I612,acv_especificado,2014,10,protocolo,"Hemorragia intraencefálica hemisférica, no especificada",ACV especificado (I60–I63)
+I612,acv_especificado,2015,12,protocolo,"Hemorragia intraencefálica hemisférica, no especificada",ACV especificado (I60–I63)
+I612,acv_especificado,2016,4,protocolo,"Hemorragia intraencefálica hemisférica, no especificada",ACV especificado (I60–I63)
+I612,acv_especificado,2017,6,protocolo,"Hemorragia intraencefálica hemisférica, no especificada",ACV especificado (I60–I63)
+I612,acv_especificado,2018,2,protocolo,"Hemorragia intraencefálica hemisférica, no especificada",ACV especificado (I60–I63)
+I612,acv_especificado,2019,6,protocolo,"Hemorragia intraencefálica hemisférica, no especificada",ACV especificado (I60–I63)
+I612,acv_especificado,2020,1,protocolo,"Hemorragia intraencefálica hemisférica, no especificada",ACV especificado (I60–I63)
+I612,acv_especificado,2021,2,protocolo,"Hemorragia intraencefálica hemisférica, no especificada",ACV especificado (I60–I63)
+I612,acv_especificado,2022,4,protocolo,"Hemorragia intraencefálica hemisférica, no especificada",ACV especificado (I60–I63)
+I612,acv_especificado,2023,2,protocolo,"Hemorragia intraencefálica hemisférica, no especificada",ACV especificado (I60–I63)
+I612,acv_especificado,2024,3,protocolo,"Hemorragia intraencefálica hemisférica, no especificada",ACV especificado (I60–I63)
+I612,acv_especificado,2025,7,protocolo,"Hemorragia intraencefálica hemisférica, no especificada",ACV especificado (I60–I63)
+I613,acv_especificado,2013,17,protocolo,Hemorragia intraencefálica en tronco encefálico,ACV especificado (I60–I63)
+I613,acv_especificado,2014,3,protocolo,Hemorragia intraencefálica en tronco encefálico,ACV especificado (I60–I63)
+I613,acv_especificado,2015,5,protocolo,Hemorragia intraencefálica en tronco encefálico,ACV especificado (I60–I63)
+I613,acv_especificado,2016,0,protocolo,Hemorragia intraencefálica en tronco encefálico,ACV especificado (I60–I63)
+I613,acv_especificado,2017,7,protocolo,Hemorragia intraencefálica en tronco encefálico,ACV especificado (I60–I63)
+I613,acv_especificado,2018,20,protocolo,Hemorragia intraencefálica en tronco encefálico,ACV especificado (I60–I63)
+I613,acv_especificado,2019,23,protocolo,Hemorragia intraencefálica en tronco encefálico,ACV especificado (I60–I63)
+I613,acv_especificado,2020,23,protocolo,Hemorragia intraencefálica en tronco encefálico,ACV especificado (I60–I63)
+I613,acv_especificado,2021,24,protocolo,Hemorragia intraencefálica en tronco encefálico,ACV especificado (I60–I63)
+I613,acv_especificado,2022,21,protocolo,Hemorragia intraencefálica en tronco encefálico,ACV especificado (I60–I63)
+I613,acv_especificado,2023,16,protocolo,Hemorragia intraencefálica en tronco encefálico,ACV especificado (I60–I63)
+I613,acv_especificado,2024,16,protocolo,Hemorragia intraencefálica en tronco encefálico,ACV especificado (I60–I63)
+I613,acv_especificado,2025,20,protocolo,Hemorragia intraencefálica en tronco encefálico,ACV especificado (I60–I63)
+I614,acv_especificado,2013,14,protocolo,Hemorragia intraencefálica cerebelosa,ACV especificado (I60–I63)
+I614,acv_especificado,2014,19,protocolo,Hemorragia intraencefálica cerebelosa,ACV especificado (I60–I63)
+I614,acv_especificado,2015,18,protocolo,Hemorragia intraencefálica cerebelosa,ACV especificado (I60–I63)
+I614,acv_especificado,2016,16,protocolo,Hemorragia intraencefálica cerebelosa,ACV especificado (I60–I63)
+I614,acv_especificado,2017,18,protocolo,Hemorragia intraencefálica cerebelosa,ACV especificado (I60–I63)
+I614,acv_especificado,2018,23,protocolo,Hemorragia intraencefálica cerebelosa,ACV especificado (I60–I63)
+I614,acv_especificado,2019,35,protocolo,Hemorragia intraencefálica cerebelosa,ACV especificado (I60–I63)
+I614,acv_especificado,2020,26,protocolo,Hemorragia intraencefálica cerebelosa,ACV especificado (I60–I63)
+I614,acv_especificado,2021,41,protocolo,Hemorragia intraencefálica cerebelosa,ACV especificado (I60–I63)
+I614,acv_especificado,2022,22,protocolo,Hemorragia intraencefálica cerebelosa,ACV especificado (I60–I63)
+I614,acv_especificado,2023,36,protocolo,Hemorragia intraencefálica cerebelosa,ACV especificado (I60–I63)
+I614,acv_especificado,2024,35,protocolo,Hemorragia intraencefálica cerebelosa,ACV especificado (I60–I63)
+I614,acv_especificado,2025,32,protocolo,Hemorragia intraencefálica cerebelosa,ACV especificado (I60–I63)
+I615,acv_especificado,2013,5,protocolo,Hemorragia intraencefálica intraventricular,ACV especificado (I60–I63)
+I615,acv_especificado,2014,15,protocolo,Hemorragia intraencefálica intraventricular,ACV especificado (I60–I63)
+I615,acv_especificado,2015,7,protocolo,Hemorragia intraencefálica intraventricular,ACV especificado (I60–I63)
+I615,acv_especificado,2016,4,protocolo,Hemorragia intraencefálica intraventricular,ACV especificado (I60–I63)
+I615,acv_especificado,2017,3,protocolo,Hemorragia intraencefálica intraventricular,ACV especificado (I60–I63)
+I615,acv_especificado,2018,25,protocolo,Hemorragia intraencefálica intraventricular,ACV especificado (I60–I63)
+I615,acv_especificado,2019,35,protocolo,Hemorragia intraencefálica intraventricular,ACV especificado (I60–I63)
+I615,acv_especificado,2020,22,protocolo,Hemorragia intraencefálica intraventricular,ACV especificado (I60–I63)
+I615,acv_especificado,2021,21,protocolo,Hemorragia intraencefálica intraventricular,ACV especificado (I60–I63)
+I615,acv_especificado,2022,25,protocolo,Hemorragia intraencefálica intraventricular,ACV especificado (I60–I63)
+I615,acv_especificado,2023,23,protocolo,Hemorragia intraencefálica intraventricular,ACV especificado (I60–I63)
+I615,acv_especificado,2024,20,protocolo,Hemorragia intraencefálica intraventricular,ACV especificado (I60–I63)
+I615,acv_especificado,2025,22,protocolo,Hemorragia intraencefálica intraventricular,ACV especificado (I60–I63)
+I616,acv_especificado,2013,0,protocolo,Hemorragia intraencefálica de localización múltiple,ACV especificado (I60–I63)
+I616,acv_especificado,2014,1,protocolo,Hemorragia intraencefálica de localización múltiple,ACV especificado (I60–I63)
+I616,acv_especificado,2015,0,protocolo,Hemorragia intraencefálica de localización múltiple,ACV especificado (I60–I63)
+I616,acv_especificado,2016,0,protocolo,Hemorragia intraencefálica de localización múltiple,ACV especificado (I60–I63)
+I616,acv_especificado,2017,0,protocolo,Hemorragia intraencefálica de localización múltiple,ACV especificado (I60–I63)
+I616,acv_especificado,2018,0,protocolo,Hemorragia intraencefálica de localización múltiple,ACV especificado (I60–I63)
+I616,acv_especificado,2019,0,protocolo,Hemorragia intraencefálica de localización múltiple,ACV especificado (I60–I63)
+I616,acv_especificado,2020,0,protocolo,Hemorragia intraencefálica de localización múltiple,ACV especificado (I60–I63)
+I616,acv_especificado,2021,1,protocolo,Hemorragia intraencefálica de localización múltiple,ACV especificado (I60–I63)
+I616,acv_especificado,2022,0,protocolo,Hemorragia intraencefálica de localización múltiple,ACV especificado (I60–I63)
+I616,acv_especificado,2023,1,protocolo,Hemorragia intraencefálica de localización múltiple,ACV especificado (I60–I63)
+I616,acv_especificado,2024,0,protocolo,Hemorragia intraencefálica de localización múltiple,ACV especificado (I60–I63)
+I616,acv_especificado,2025,0,protocolo,Hemorragia intraencefálica de localización múltiple,ACV especificado (I60–I63)
+I618,acv_especificado,2013,35,protocolo,Otras hemorragias intraencefálicas,ACV especificado (I60–I63)
+I618,acv_especificado,2014,29,protocolo,Otras hemorragias intraencefálicas,ACV especificado (I60–I63)
+I618,acv_especificado,2015,27,protocolo,Otras hemorragias intraencefálicas,ACV especificado (I60–I63)
+I618,acv_especificado,2016,33,protocolo,Otras hemorragias intraencefálicas,ACV especificado (I60–I63)
+I618,acv_especificado,2017,36,protocolo,Otras hemorragias intraencefálicas,ACV especificado (I60–I63)
+I618,acv_especificado,2018,49,protocolo,Otras hemorragias intraencefálicas,ACV especificado (I60–I63)
+I618,acv_especificado,2019,33,protocolo,Otras hemorragias intraencefálicas,ACV especificado (I60–I63)
+I618,acv_especificado,2020,40,protocolo,Otras hemorragias intraencefálicas,ACV especificado (I60–I63)
+I618,acv_especificado,2021,35,protocolo,Otras hemorragias intraencefálicas,ACV especificado (I60–I63)
+I618,acv_especificado,2022,20,protocolo,Otras hemorragias intraencefálicas,ACV especificado (I60–I63)
+I618,acv_especificado,2023,28,protocolo,Otras hemorragias intraencefálicas,ACV especificado (I60–I63)
+I618,acv_especificado,2024,12,protocolo,Otras hemorragias intraencefálicas,ACV especificado (I60–I63)
+I618,acv_especificado,2025,25,protocolo,Otras hemorragias intraencefálicas,ACV especificado (I60–I63)
+I619,acv_especificado,2013,1537,protocolo,"Hemorragia intraencefálica, no especificada",ACV especificado (I60–I63)
+I619,acv_especificado,2014,1716,protocolo,"Hemorragia intraencefálica, no especificada",ACV especificado (I60–I63)
+I619,acv_especificado,2015,1657,protocolo,"Hemorragia intraencefálica, no especificada",ACV especificado (I60–I63)
+I619,acv_especificado,2016,1613,protocolo,"Hemorragia intraencefálica, no especificada",ACV especificado (I60–I63)
+I619,acv_especificado,2017,1529,protocolo,"Hemorragia intraencefálica, no especificada",ACV especificado (I60–I63)
+I619,acv_especificado,2018,1435,protocolo,"Hemorragia intraencefálica, no especificada",ACV especificado (I60–I63)
+I619,acv_especificado,2019,1453,protocolo,"Hemorragia intraencefálica, no especificada",ACV especificado (I60–I63)
+I619,acv_especificado,2020,1390,protocolo,"Hemorragia intraencefálica, no especificada",ACV especificado (I60–I63)
+I619,acv_especificado,2021,1492,protocolo,"Hemorragia intraencefálica, no especificada",ACV especificado (I60–I63)
+I619,acv_especificado,2022,1356,protocolo,"Hemorragia intraencefálica, no especificada",ACV especificado (I60–I63)
+I619,acv_especificado,2023,1445,protocolo,"Hemorragia intraencefálica, no especificada",ACV especificado (I60–I63)
+I619,acv_especificado,2024,1471,protocolo,"Hemorragia intraencefálica, no especificada",ACV especificado (I60–I63)
+I619,acv_especificado,2025,1421,protocolo,"Hemorragia intraencefálica, no especificada",ACV especificado (I60–I63)
+I620,acv_especificado,2013,180,protocolo,Hemorragia subdural no traumática,ACV especificado (I60–I63)
+I620,acv_especificado,2014,154,protocolo,Hemorragia subdural no traumática,ACV especificado (I60–I63)
+I620,acv_especificado,2015,186,protocolo,Hemorragia subdural no traumática,ACV especificado (I60–I63)
+I620,acv_especificado,2016,193,protocolo,Hemorragia subdural no traumática,ACV especificado (I60–I63)
+I620,acv_especificado,2017,175,protocolo,Hemorragia subdural no traumática,ACV especificado (I60–I63)
+I620,acv_especificado,2018,172,protocolo,Hemorragia subdural no traumática,ACV especificado (I60–I63)
+I620,acv_especificado,2019,181,protocolo,Hemorragia subdural no traumática,ACV especificado (I60–I63)
+I620,acv_especificado,2020,177,protocolo,Hemorragia subdural no traumática,ACV especificado (I60–I63)
+I620,acv_especificado,2021,165,protocolo,Hemorragia subdural no traumática,ACV especificado (I60–I63)
+I620,acv_especificado,2022,179,protocolo,Hemorragia subdural no traumática,ACV especificado (I60–I63)
+I620,acv_especificado,2023,188,protocolo,Hemorragia subdural no traumática,ACV especificado (I60–I63)
+I620,acv_especificado,2024,192,protocolo,Hemorragia subdural no traumática,ACV especificado (I60–I63)
+I620,acv_especificado,2025,216,protocolo,Hemorragia subdural no traumática,ACV especificado (I60–I63)
+I621,acv_especificado,2013,2,protocolo,Hemorragia extradural no traumática,ACV especificado (I60–I63)
+I621,acv_especificado,2014,1,protocolo,Hemorragia extradural no traumática,ACV especificado (I60–I63)
+I621,acv_especificado,2015,0,protocolo,Hemorragia extradural no traumática,ACV especificado (I60–I63)
+I621,acv_especificado,2016,1,protocolo,Hemorragia extradural no traumática,ACV especificado (I60–I63)
+I621,acv_especificado,2017,2,protocolo,Hemorragia extradural no traumática,ACV especificado (I60–I63)
+I621,acv_especificado,2018,3,protocolo,Hemorragia extradural no traumática,ACV especificado (I60–I63)
+I621,acv_especificado,2019,0,protocolo,Hemorragia extradural no traumática,ACV especificado (I60–I63)
+I621,acv_especificado,2020,1,protocolo,Hemorragia extradural no traumática,ACV especificado (I60–I63)
+I621,acv_especificado,2021,4,protocolo,Hemorragia extradural no traumática,ACV especificado (I60–I63)
+I621,acv_especificado,2022,3,protocolo,Hemorragia extradural no traumática,ACV especificado (I60–I63)
+I621,acv_especificado,2023,2,protocolo,Hemorragia extradural no traumática,ACV especificado (I60–I63)
+I621,acv_especificado,2024,2,protocolo,Hemorragia extradural no traumática,ACV especificado (I60–I63)
+I621,acv_especificado,2025,1,protocolo,Hemorragia extradural no traumática,ACV especificado (I60–I63)
+I629,acv_especificado,2013,23,protocolo,"Hemorragia intracraneal no traumática, no especificada",ACV especificado (I60–I63)
+I629,acv_especificado,2014,61,protocolo,"Hemorragia intracraneal no traumática, no especificada",ACV especificado (I60–I63)
+I629,acv_especificado,2015,33,protocolo,"Hemorragia intracraneal no traumática, no especificada",ACV especificado (I60–I63)
+I629,acv_especificado,2016,29,protocolo,"Hemorragia intracraneal no traumática, no especificada",ACV especificado (I60–I63)
+I629,acv_especificado,2017,21,protocolo,"Hemorragia intracraneal no traumática, no especificada",ACV especificado (I60–I63)
+I629,acv_especificado,2018,74,protocolo,"Hemorragia intracraneal no traumática, no especificada",ACV especificado (I60–I63)
+I629,acv_especificado,2019,85,protocolo,"Hemorragia intracraneal no traumática, no especificada",ACV especificado (I60–I63)
+I629,acv_especificado,2020,101,protocolo,"Hemorragia intracraneal no traumática, no especificada",ACV especificado (I60–I63)
+I629,acv_especificado,2021,99,protocolo,"Hemorragia intracraneal no traumática, no especificada",ACV especificado (I60–I63)
+I629,acv_especificado,2022,103,protocolo,"Hemorragia intracraneal no traumática, no especificada",ACV especificado (I60–I63)
+I629,acv_especificado,2023,113,protocolo,"Hemorragia intracraneal no traumática, no especificada",ACV especificado (I60–I63)
+I629,acv_especificado,2024,109,protocolo,"Hemorragia intracraneal no traumática, no especificada",ACV especificado (I60–I63)
+I629,acv_especificado,2025,121,protocolo,"Hemorragia intracraneal no traumática, no especificada",ACV especificado (I60–I63)
+I630,acv_especificado,2013,0,protocolo,Infarto cerebral por trombosis de arterias precerebrales,ACV especificado (I60–I63)
+I630,acv_especificado,2014,6,protocolo,Infarto cerebral por trombosis de arterias precerebrales,ACV especificado (I60–I63)
+I630,acv_especificado,2015,1,protocolo,Infarto cerebral por trombosis de arterias precerebrales,ACV especificado (I60–I63)
+I630,acv_especificado,2016,3,protocolo,Infarto cerebral por trombosis de arterias precerebrales,ACV especificado (I60–I63)
+I630,acv_especificado,2017,11,protocolo,Infarto cerebral por trombosis de arterias precerebrales,ACV especificado (I60–I63)
+I630,acv_especificado,2018,7,protocolo,Infarto cerebral por trombosis de arterias precerebrales,ACV especificado (I60–I63)
+I630,acv_especificado,2019,7,protocolo,Infarto cerebral por trombosis de arterias precerebrales,ACV especificado (I60–I63)
+I630,acv_especificado,2020,13,protocolo,Infarto cerebral por trombosis de arterias precerebrales,ACV especificado (I60–I63)
+I630,acv_especificado,2021,8,protocolo,Infarto cerebral por trombosis de arterias precerebrales,ACV especificado (I60–I63)
+I630,acv_especificado,2022,16,protocolo,Infarto cerebral por trombosis de arterias precerebrales,ACV especificado (I60–I63)
+I630,acv_especificado,2023,11,protocolo,Infarto cerebral por trombosis de arterias precerebrales,ACV especificado (I60–I63)
+I630,acv_especificado,2024,11,protocolo,Infarto cerebral por trombosis de arterias precerebrales,ACV especificado (I60–I63)
+I630,acv_especificado,2025,4,protocolo,Infarto cerebral por trombosis de arterias precerebrales,ACV especificado (I60–I63)
+I631,acv_especificado,2013,4,protocolo,Infarto cerebral por embolia de arterias precerebrales,ACV especificado (I60–I63)
+I631,acv_especificado,2014,2,protocolo,Infarto cerebral por embolia de arterias precerebrales,ACV especificado (I60–I63)
+I631,acv_especificado,2015,0,protocolo,Infarto cerebral por embolia de arterias precerebrales,ACV especificado (I60–I63)
+I631,acv_especificado,2016,0,protocolo,Infarto cerebral por embolia de arterias precerebrales,ACV especificado (I60–I63)
+I631,acv_especificado,2017,0,protocolo,Infarto cerebral por embolia de arterias precerebrales,ACV especificado (I60–I63)
+I631,acv_especificado,2018,1,protocolo,Infarto cerebral por embolia de arterias precerebrales,ACV especificado (I60–I63)
+I631,acv_especificado,2019,1,protocolo,Infarto cerebral por embolia de arterias precerebrales,ACV especificado (I60–I63)
+I631,acv_especificado,2020,1,protocolo,Infarto cerebral por embolia de arterias precerebrales,ACV especificado (I60–I63)
+I631,acv_especificado,2021,1,protocolo,Infarto cerebral por embolia de arterias precerebrales,ACV especificado (I60–I63)
+I631,acv_especificado,2022,1,protocolo,Infarto cerebral por embolia de arterias precerebrales,ACV especificado (I60–I63)
+I631,acv_especificado,2023,1,protocolo,Infarto cerebral por embolia de arterias precerebrales,ACV especificado (I60–I63)
+I631,acv_especificado,2024,1,protocolo,Infarto cerebral por embolia de arterias precerebrales,ACV especificado (I60–I63)
+I631,acv_especificado,2025,3,protocolo,Infarto cerebral por embolia de arterias precerebrales,ACV especificado (I60–I63)
+I632,acv_especificado,2013,7,protocolo,Infarto cerebral por oclusión/estenosis no esp. de arterias precerebrales,ACV especificado (I60–I63)
+I632,acv_especificado,2014,8,protocolo,Infarto cerebral por oclusión/estenosis no esp. de arterias precerebrales,ACV especificado (I60–I63)
+I632,acv_especificado,2015,14,protocolo,Infarto cerebral por oclusión/estenosis no esp. de arterias precerebrales,ACV especificado (I60–I63)
+I632,acv_especificado,2016,5,protocolo,Infarto cerebral por oclusión/estenosis no esp. de arterias precerebrales,ACV especificado (I60–I63)
+I632,acv_especificado,2017,4,protocolo,Infarto cerebral por oclusión/estenosis no esp. de arterias precerebrales,ACV especificado (I60–I63)
+I632,acv_especificado,2018,26,protocolo,Infarto cerebral por oclusión/estenosis no esp. de arterias precerebrales,ACV especificado (I60–I63)
+I632,acv_especificado,2019,36,protocolo,Infarto cerebral por oclusión/estenosis no esp. de arterias precerebrales,ACV especificado (I60–I63)
+I632,acv_especificado,2020,50,protocolo,Infarto cerebral por oclusión/estenosis no esp. de arterias precerebrales,ACV especificado (I60–I63)
+I632,acv_especificado,2021,51,protocolo,Infarto cerebral por oclusión/estenosis no esp. de arterias precerebrales,ACV especificado (I60–I63)
+I632,acv_especificado,2022,60,protocolo,Infarto cerebral por oclusión/estenosis no esp. de arterias precerebrales,ACV especificado (I60–I63)
+I632,acv_especificado,2023,62,protocolo,Infarto cerebral por oclusión/estenosis no esp. de arterias precerebrales,ACV especificado (I60–I63)
+I632,acv_especificado,2024,87,protocolo,Infarto cerebral por oclusión/estenosis no esp. de arterias precerebrales,ACV especificado (I60–I63)
+I632,acv_especificado,2025,89,protocolo,Infarto cerebral por oclusión/estenosis no esp. de arterias precerebrales,ACV especificado (I60–I63)
+I633,acv_especificado,2013,33,protocolo,Infarto cerebral por trombosis de arterias cerebrales,ACV especificado (I60–I63)
+I633,acv_especificado,2014,21,protocolo,Infarto cerebral por trombosis de arterias cerebrales,ACV especificado (I60–I63)
+I633,acv_especificado,2015,19,protocolo,Infarto cerebral por trombosis de arterias cerebrales,ACV especificado (I60–I63)
+I633,acv_especificado,2016,13,protocolo,Infarto cerebral por trombosis de arterias cerebrales,ACV especificado (I60–I63)
+I633,acv_especificado,2017,34,protocolo,Infarto cerebral por trombosis de arterias cerebrales,ACV especificado (I60–I63)
+I633,acv_especificado,2018,12,protocolo,Infarto cerebral por trombosis de arterias cerebrales,ACV especificado (I60–I63)
+I633,acv_especificado,2019,13,protocolo,Infarto cerebral por trombosis de arterias cerebrales,ACV especificado (I60–I63)
+I633,acv_especificado,2020,15,protocolo,Infarto cerebral por trombosis de arterias cerebrales,ACV especificado (I60–I63)
+I633,acv_especificado,2021,4,protocolo,Infarto cerebral por trombosis de arterias cerebrales,ACV especificado (I60–I63)
+I633,acv_especificado,2022,12,protocolo,Infarto cerebral por trombosis de arterias cerebrales,ACV especificado (I60–I63)
+I633,acv_especificado,2023,8,protocolo,Infarto cerebral por trombosis de arterias cerebrales,ACV especificado (I60–I63)
+I633,acv_especificado,2024,25,protocolo,Infarto cerebral por trombosis de arterias cerebrales,ACV especificado (I60–I63)
+I633,acv_especificado,2025,12,protocolo,Infarto cerebral por trombosis de arterias cerebrales,ACV especificado (I60–I63)
+I634,acv_especificado,2013,14,protocolo,Infarto cerebral por embolia de arterias cerebrales,ACV especificado (I60–I63)
+I634,acv_especificado,2014,13,protocolo,Infarto cerebral por embolia de arterias cerebrales,ACV especificado (I60–I63)
+I634,acv_especificado,2015,7,protocolo,Infarto cerebral por embolia de arterias cerebrales,ACV especificado (I60–I63)
+I634,acv_especificado,2016,4,protocolo,Infarto cerebral por embolia de arterias cerebrales,ACV especificado (I60–I63)
+I634,acv_especificado,2017,9,protocolo,Infarto cerebral por embolia de arterias cerebrales,ACV especificado (I60–I63)
+I634,acv_especificado,2018,16,protocolo,Infarto cerebral por embolia de arterias cerebrales,ACV especificado (I60–I63)
+I634,acv_especificado,2019,13,protocolo,Infarto cerebral por embolia de arterias cerebrales,ACV especificado (I60–I63)
+I634,acv_especificado,2020,11,protocolo,Infarto cerebral por embolia de arterias cerebrales,ACV especificado (I60–I63)
+I634,acv_especificado,2021,18,protocolo,Infarto cerebral por embolia de arterias cerebrales,ACV especificado (I60–I63)
+I634,acv_especificado,2022,13,protocolo,Infarto cerebral por embolia de arterias cerebrales,ACV especificado (I60–I63)
+I634,acv_especificado,2023,13,protocolo,Infarto cerebral por embolia de arterias cerebrales,ACV especificado (I60–I63)
+I634,acv_especificado,2024,17,protocolo,Infarto cerebral por embolia de arterias cerebrales,ACV especificado (I60–I63)
+I634,acv_especificado,2025,21,protocolo,Infarto cerebral por embolia de arterias cerebrales,ACV especificado (I60–I63)
+I635,acv_especificado,2013,12,protocolo,Infarto cerebral por oclusión/estenosis no esp. de arterias cerebrales,ACV especificado (I60–I63)
+I635,acv_especificado,2014,5,protocolo,Infarto cerebral por oclusión/estenosis no esp. de arterias cerebrales,ACV especificado (I60–I63)
+I635,acv_especificado,2015,4,protocolo,Infarto cerebral por oclusión/estenosis no esp. de arterias cerebrales,ACV especificado (I60–I63)
+I635,acv_especificado,2016,0,protocolo,Infarto cerebral por oclusión/estenosis no esp. de arterias cerebrales,ACV especificado (I60–I63)
+I635,acv_especificado,2017,18,protocolo,Infarto cerebral por oclusión/estenosis no esp. de arterias cerebrales,ACV especificado (I60–I63)
+I635,acv_especificado,2018,46,protocolo,Infarto cerebral por oclusión/estenosis no esp. de arterias cerebrales,ACV especificado (I60–I63)
+I635,acv_especificado,2019,46,protocolo,Infarto cerebral por oclusión/estenosis no esp. de arterias cerebrales,ACV especificado (I60–I63)
+I635,acv_especificado,2020,47,protocolo,Infarto cerebral por oclusión/estenosis no esp. de arterias cerebrales,ACV especificado (I60–I63)
+I635,acv_especificado,2021,37,protocolo,Infarto cerebral por oclusión/estenosis no esp. de arterias cerebrales,ACV especificado (I60–I63)
+I635,acv_especificado,2022,78,protocolo,Infarto cerebral por oclusión/estenosis no esp. de arterias cerebrales,ACV especificado (I60–I63)
+I635,acv_especificado,2023,79,protocolo,Infarto cerebral por oclusión/estenosis no esp. de arterias cerebrales,ACV especificado (I60–I63)
+I635,acv_especificado,2024,64,protocolo,Infarto cerebral por oclusión/estenosis no esp. de arterias cerebrales,ACV especificado (I60–I63)
+I635,acv_especificado,2025,55,protocolo,Infarto cerebral por oclusión/estenosis no esp. de arterias cerebrales,ACV especificado (I60–I63)
+I636,acv_especificado,2013,1,protocolo,"Infarto cerebral por trombosis de venas cerebrales, no piógeno",ACV especificado (I60–I63)
+I636,acv_especificado,2014,1,protocolo,"Infarto cerebral por trombosis de venas cerebrales, no piógeno",ACV especificado (I60–I63)
+I636,acv_especificado,2015,0,protocolo,"Infarto cerebral por trombosis de venas cerebrales, no piógeno",ACV especificado (I60–I63)
+I636,acv_especificado,2016,0,protocolo,"Infarto cerebral por trombosis de venas cerebrales, no piógeno",ACV especificado (I60–I63)
+I636,acv_especificado,2017,0,protocolo,"Infarto cerebral por trombosis de venas cerebrales, no piógeno",ACV especificado (I60–I63)
+I636,acv_especificado,2018,0,protocolo,"Infarto cerebral por trombosis de venas cerebrales, no piógeno",ACV especificado (I60–I63)
+I636,acv_especificado,2019,0,protocolo,"Infarto cerebral por trombosis de venas cerebrales, no piógeno",ACV especificado (I60–I63)
+I636,acv_especificado,2020,0,protocolo,"Infarto cerebral por trombosis de venas cerebrales, no piógeno",ACV especificado (I60–I63)
+I636,acv_especificado,2021,0,protocolo,"Infarto cerebral por trombosis de venas cerebrales, no piógeno",ACV especificado (I60–I63)
+I636,acv_especificado,2022,0,protocolo,"Infarto cerebral por trombosis de venas cerebrales, no piógeno",ACV especificado (I60–I63)
+I636,acv_especificado,2023,0,protocolo,"Infarto cerebral por trombosis de venas cerebrales, no piógeno",ACV especificado (I60–I63)
+I636,acv_especificado,2024,0,protocolo,"Infarto cerebral por trombosis de venas cerebrales, no piógeno",ACV especificado (I60–I63)
+I636,acv_especificado,2025,0,protocolo,"Infarto cerebral por trombosis de venas cerebrales, no piógeno",ACV especificado (I60–I63)
+I638,acv_especificado,2013,110,protocolo,Otros infartos cerebrales,ACV especificado (I60–I63)
+I638,acv_especificado,2014,57,protocolo,Otros infartos cerebrales,ACV especificado (I60–I63)
+I638,acv_especificado,2015,64,protocolo,Otros infartos cerebrales,ACV especificado (I60–I63)
+I638,acv_especificado,2016,45,protocolo,Otros infartos cerebrales,ACV especificado (I60–I63)
+I638,acv_especificado,2017,47,protocolo,Otros infartos cerebrales,ACV especificado (I60–I63)
+I638,acv_especificado,2018,29,protocolo,Otros infartos cerebrales,ACV especificado (I60–I63)
+I638,acv_especificado,2019,17,protocolo,Otros infartos cerebrales,ACV especificado (I60–I63)
+I638,acv_especificado,2020,26,protocolo,Otros infartos cerebrales,ACV especificado (I60–I63)
+I638,acv_especificado,2021,12,protocolo,Otros infartos cerebrales,ACV especificado (I60–I63)
+I638,acv_especificado,2022,11,protocolo,Otros infartos cerebrales,ACV especificado (I60–I63)
+I638,acv_especificado,2023,17,protocolo,Otros infartos cerebrales,ACV especificado (I60–I63)
+I638,acv_especificado,2024,12,protocolo,Otros infartos cerebrales,ACV especificado (I60–I63)
+I638,acv_especificado,2025,19,protocolo,Otros infartos cerebrales,ACV especificado (I60–I63)
+I639,acv_especificado,2013,282,protocolo,"Infarto cerebral, no especificado",ACV especificado (I60–I63)
+I639,acv_especificado,2014,320,protocolo,"Infarto cerebral, no especificado",ACV especificado (I60–I63)
+I639,acv_especificado,2015,316,protocolo,"Infarto cerebral, no especificado",ACV especificado (I60–I63)
+I639,acv_especificado,2016,346,protocolo,"Infarto cerebral, no especificado",ACV especificado (I60–I63)
+I639,acv_especificado,2017,308,protocolo,"Infarto cerebral, no especificado",ACV especificado (I60–I63)
+I639,acv_especificado,2018,359,protocolo,"Infarto cerebral, no especificado",ACV especificado (I60–I63)
+I639,acv_especificado,2019,349,protocolo,"Infarto cerebral, no especificado",ACV especificado (I60–I63)
+I639,acv_especificado,2020,313,protocolo,"Infarto cerebral, no especificado",ACV especificado (I60–I63)
+I639,acv_especificado,2021,330,protocolo,"Infarto cerebral, no especificado",ACV especificado (I60–I63)
+I639,acv_especificado,2022,295,protocolo,"Infarto cerebral, no especificado",ACV especificado (I60–I63)
+I639,acv_especificado,2023,338,protocolo,"Infarto cerebral, no especificado",ACV especificado (I60–I63)
+I639,acv_especificado,2024,321,protocolo,"Infarto cerebral, no especificado",ACV especificado (I60–I63)
+I639,acv_especificado,2025,359,protocolo,"Infarto cerebral, no especificado",ACV especificado (I60–I63)
+I64X,acv_no_especificado,2013,2591,protocolo,ACV no especificado como hemorrágico o isquémico,ACV no especificado (I64)
+I64X,acv_no_especificado,2014,2470,protocolo,ACV no especificado como hemorrágico o isquémico,ACV no especificado (I64)
+I64X,acv_no_especificado,2015,2363,protocolo,ACV no especificado como hemorrágico o isquémico,ACV no especificado (I64)
+I64X,acv_no_especificado,2016,2154,protocolo,ACV no especificado como hemorrágico o isquémico,ACV no especificado (I64)
+I64X,acv_no_especificado,2017,2114,protocolo,ACV no especificado como hemorrágico o isquémico,ACV no especificado (I64)
+I64X,acv_no_especificado,2018,1918,protocolo,ACV no especificado como hemorrágico o isquémico,ACV no especificado (I64)
+I64X,acv_no_especificado,2019,1794,protocolo,ACV no especificado como hemorrágico o isquémico,ACV no especificado (I64)
+I64X,acv_no_especificado,2020,1851,protocolo,ACV no especificado como hemorrágico o isquémico,ACV no especificado (I64)
+I64X,acv_no_especificado,2021,1915,protocolo,ACV no especificado como hemorrágico o isquémico,ACV no especificado (I64)
+I64X,acv_no_especificado,2022,2033,protocolo,ACV no especificado como hemorrágico o isquémico,ACV no especificado (I64)
+I64X,acv_no_especificado,2023,1918,protocolo,ACV no especificado como hemorrágico o isquémico,ACV no especificado (I64)
+I64X,acv_no_especificado,2024,1886,protocolo,ACV no especificado como hemorrágico o isquémico,ACV no especificado (I64)
+I64X,acv_no_especificado,2025,1832,protocolo,ACV no especificado como hemorrágico o isquémico,ACV no especificado (I64)
+I670,otra_causa,2013,1,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I670",Contexto (fuera del protocolo)
+I670,otra_causa,2014,0,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I670",Contexto (fuera del protocolo)
+I670,otra_causa,2015,0,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I670",Contexto (fuera del protocolo)
+I670,otra_causa,2016,0,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I670",Contexto (fuera del protocolo)
+I670,otra_causa,2017,0,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I670",Contexto (fuera del protocolo)
+I670,otra_causa,2018,0,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I670",Contexto (fuera del protocolo)
+I670,otra_causa,2019,0,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I670",Contexto (fuera del protocolo)
+I670,otra_causa,2020,0,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I670",Contexto (fuera del protocolo)
+I670,otra_causa,2021,0,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I670",Contexto (fuera del protocolo)
+I670,otra_causa,2022,0,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I670",Contexto (fuera del protocolo)
+I670,otra_causa,2023,1,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I670",Contexto (fuera del protocolo)
+I670,otra_causa,2024,1,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I670",Contexto (fuera del protocolo)
+I670,otra_causa,2025,0,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I670",Contexto (fuera del protocolo)
+I671,otra_causa,2013,12,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I671",Contexto (fuera del protocolo)
+I671,otra_causa,2014,8,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I671",Contexto (fuera del protocolo)
+I671,otra_causa,2015,8,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I671",Contexto (fuera del protocolo)
+I671,otra_causa,2016,9,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I671",Contexto (fuera del protocolo)
+I671,otra_causa,2017,11,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I671",Contexto (fuera del protocolo)
+I671,otra_causa,2018,19,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I671",Contexto (fuera del protocolo)
+I671,otra_causa,2019,13,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I671",Contexto (fuera del protocolo)
+I671,otra_causa,2020,17,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I671",Contexto (fuera del protocolo)
+I671,otra_causa,2021,20,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I671",Contexto (fuera del protocolo)
+I671,otra_causa,2022,13,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I671",Contexto (fuera del protocolo)
+I671,otra_causa,2023,19,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I671",Contexto (fuera del protocolo)
+I671,otra_causa,2024,18,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I671",Contexto (fuera del protocolo)
+I671,otra_causa,2025,15,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I671",Contexto (fuera del protocolo)
+I672,otra_causa,2013,4,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I672",Contexto (fuera del protocolo)
+I672,otra_causa,2014,4,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I672",Contexto (fuera del protocolo)
+I672,otra_causa,2015,17,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I672",Contexto (fuera del protocolo)
+I672,otra_causa,2016,8,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I672",Contexto (fuera del protocolo)
+I672,otra_causa,2017,11,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I672",Contexto (fuera del protocolo)
+I672,otra_causa,2018,7,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I672",Contexto (fuera del protocolo)
+I672,otra_causa,2019,11,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I672",Contexto (fuera del protocolo)
+I672,otra_causa,2020,9,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I672",Contexto (fuera del protocolo)
+I672,otra_causa,2021,3,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I672",Contexto (fuera del protocolo)
+I672,otra_causa,2022,12,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I672",Contexto (fuera del protocolo)
+I672,otra_causa,2023,11,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I672",Contexto (fuera del protocolo)
+I672,otra_causa,2024,6,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I672",Contexto (fuera del protocolo)
+I672,otra_causa,2025,9,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I672",Contexto (fuera del protocolo)
+I673,sens_binswanger_I673,2013,0,protocolo,Leucoencefalopatía vascular progresiva (Binswanger),Sensibilidad: Binswanger
+I673,sens_binswanger_I673,2014,0,protocolo,Leucoencefalopatía vascular progresiva (Binswanger),Sensibilidad: Binswanger
+I673,sens_binswanger_I673,2015,0,protocolo,Leucoencefalopatía vascular progresiva (Binswanger),Sensibilidad: Binswanger
+I673,sens_binswanger_I673,2016,0,protocolo,Leucoencefalopatía vascular progresiva (Binswanger),Sensibilidad: Binswanger
+I673,sens_binswanger_I673,2017,1,protocolo,Leucoencefalopatía vascular progresiva (Binswanger),Sensibilidad: Binswanger
+I673,sens_binswanger_I673,2018,0,protocolo,Leucoencefalopatía vascular progresiva (Binswanger),Sensibilidad: Binswanger
+I673,sens_binswanger_I673,2019,0,protocolo,Leucoencefalopatía vascular progresiva (Binswanger),Sensibilidad: Binswanger
+I673,sens_binswanger_I673,2020,1,protocolo,Leucoencefalopatía vascular progresiva (Binswanger),Sensibilidad: Binswanger
+I673,sens_binswanger_I673,2021,1,protocolo,Leucoencefalopatía vascular progresiva (Binswanger),Sensibilidad: Binswanger
+I673,sens_binswanger_I673,2022,1,protocolo,Leucoencefalopatía vascular progresiva (Binswanger),Sensibilidad: Binswanger
+I673,sens_binswanger_I673,2023,1,protocolo,Leucoencefalopatía vascular progresiva (Binswanger),Sensibilidad: Binswanger
+I673,sens_binswanger_I673,2024,0,protocolo,Leucoencefalopatía vascular progresiva (Binswanger),Sensibilidad: Binswanger
+I673,sens_binswanger_I673,2025,0,protocolo,Leucoencefalopatía vascular progresiva (Binswanger),Sensibilidad: Binswanger
+I674,otra_causa,2013,0,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I674",Contexto (fuera del protocolo)
+I674,otra_causa,2014,1,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I674",Contexto (fuera del protocolo)
+I674,otra_causa,2015,1,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I674",Contexto (fuera del protocolo)
+I674,otra_causa,2016,1,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I674",Contexto (fuera del protocolo)
+I674,otra_causa,2017,0,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I674",Contexto (fuera del protocolo)
+I674,otra_causa,2018,6,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I674",Contexto (fuera del protocolo)
+I674,otra_causa,2019,7,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I674",Contexto (fuera del protocolo)
+I674,otra_causa,2020,5,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I674",Contexto (fuera del protocolo)
+I674,otra_causa,2021,2,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I674",Contexto (fuera del protocolo)
+I674,otra_causa,2022,4,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I674",Contexto (fuera del protocolo)
+I674,otra_causa,2023,4,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I674",Contexto (fuera del protocolo)
+I674,otra_causa,2024,2,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I674",Contexto (fuera del protocolo)
+I674,otra_causa,2025,6,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I674",Contexto (fuera del protocolo)
+I675,otra_causa,2013,0,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I675",Contexto (fuera del protocolo)
+I675,otra_causa,2014,1,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I675",Contexto (fuera del protocolo)
+I675,otra_causa,2015,0,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I675",Contexto (fuera del protocolo)
+I675,otra_causa,2016,2,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I675",Contexto (fuera del protocolo)
+I675,otra_causa,2017,0,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I675",Contexto (fuera del protocolo)
+I675,otra_causa,2018,0,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I675",Contexto (fuera del protocolo)
+I675,otra_causa,2019,0,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I675",Contexto (fuera del protocolo)
+I675,otra_causa,2020,0,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I675",Contexto (fuera del protocolo)
+I675,otra_causa,2021,1,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I675",Contexto (fuera del protocolo)
+I675,otra_causa,2022,0,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I675",Contexto (fuera del protocolo)
+I675,otra_causa,2023,4,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I675",Contexto (fuera del protocolo)
+I675,otra_causa,2024,2,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I675",Contexto (fuera del protocolo)
+I675,otra_causa,2025,4,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I675",Contexto (fuera del protocolo)
+I676,otra_causa,2013,0,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I676",Contexto (fuera del protocolo)
+I676,otra_causa,2014,0,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I676",Contexto (fuera del protocolo)
+I676,otra_causa,2015,0,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I676",Contexto (fuera del protocolo)
+I676,otra_causa,2016,0,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I676",Contexto (fuera del protocolo)
+I676,otra_causa,2017,0,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I676",Contexto (fuera del protocolo)
+I676,otra_causa,2018,1,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I676",Contexto (fuera del protocolo)
+I676,otra_causa,2019,4,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I676",Contexto (fuera del protocolo)
+I676,otra_causa,2020,3,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I676",Contexto (fuera del protocolo)
+I676,otra_causa,2021,0,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I676",Contexto (fuera del protocolo)
+I676,otra_causa,2022,3,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I676",Contexto (fuera del protocolo)
+I676,otra_causa,2023,2,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I676",Contexto (fuera del protocolo)
+I676,otra_causa,2024,2,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I676",Contexto (fuera del protocolo)
+I676,otra_causa,2025,7,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I676",Contexto (fuera del protocolo)
+I677,otra_causa,2013,0,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I677",Contexto (fuera del protocolo)
+I677,otra_causa,2014,1,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I677",Contexto (fuera del protocolo)
+I677,otra_causa,2015,0,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I677",Contexto (fuera del protocolo)
+I677,otra_causa,2016,0,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I677",Contexto (fuera del protocolo)
+I677,otra_causa,2017,0,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I677",Contexto (fuera del protocolo)
+I677,otra_causa,2018,2,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I677",Contexto (fuera del protocolo)
+I677,otra_causa,2019,3,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I677",Contexto (fuera del protocolo)
+I677,otra_causa,2020,1,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I677",Contexto (fuera del protocolo)
+I677,otra_causa,2021,1,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I677",Contexto (fuera del protocolo)
+I677,otra_causa,2022,4,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I677",Contexto (fuera del protocolo)
+I677,otra_causa,2023,2,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I677",Contexto (fuera del protocolo)
+I677,otra_causa,2024,0,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I677",Contexto (fuera del protocolo)
+I677,otra_causa,2025,3,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I677",Contexto (fuera del protocolo)
+I678,otra_causa,2013,1040,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I678",Contexto (fuera del protocolo)
+I678,otra_causa,2014,1028,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I678",Contexto (fuera del protocolo)
+I678,otra_causa,2015,937,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I678",Contexto (fuera del protocolo)
+I678,otra_causa,2016,1059,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I678",Contexto (fuera del protocolo)
+I678,otra_causa,2017,936,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I678",Contexto (fuera del protocolo)
+I678,otra_causa,2018,1014,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I678",Contexto (fuera del protocolo)
+I678,otra_causa,2019,1083,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I678",Contexto (fuera del protocolo)
+I678,otra_causa,2020,968,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I678",Contexto (fuera del protocolo)
+I678,otra_causa,2021,1083,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I678",Contexto (fuera del protocolo)
+I678,otra_causa,2022,1124,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I678",Contexto (fuera del protocolo)
+I678,otra_causa,2023,1036,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I678",Contexto (fuera del protocolo)
+I678,otra_causa,2024,998,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I678",Contexto (fuera del protocolo)
+I678,otra_causa,2025,1126,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I678",Contexto (fuera del protocolo)
+I679,otra_causa,2013,91,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I679",Contexto (fuera del protocolo)
+I679,otra_causa,2014,109,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I679",Contexto (fuera del protocolo)
+I679,otra_causa,2015,149,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I679",Contexto (fuera del protocolo)
+I679,otra_causa,2016,164,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I679",Contexto (fuera del protocolo)
+I679,otra_causa,2017,157,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I679",Contexto (fuera del protocolo)
+I679,otra_causa,2018,107,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I679",Contexto (fuera del protocolo)
+I679,otra_causa,2019,143,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I679",Contexto (fuera del protocolo)
+I679,otra_causa,2020,211,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I679",Contexto (fuera del protocolo)
+I679,otra_causa,2021,211,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I679",Contexto (fuera del protocolo)
+I679,otra_causa,2022,162,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I679",Contexto (fuera del protocolo)
+I679,otra_causa,2023,157,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I679",Contexto (fuera del protocolo)
+I679,otra_causa,2024,138,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I679",Contexto (fuera del protocolo)
+I679,otra_causa,2025,111,contexto,"Otras enfermedades cerebrovasculares (categoría I67), subcategoría I679",Contexto (fuera del protocolo)
+I690,otra_causa,2013,4,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I690",Contexto (fuera del protocolo)
+I690,otra_causa,2014,3,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I690",Contexto (fuera del protocolo)
+I690,otra_causa,2015,3,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I690",Contexto (fuera del protocolo)
+I690,otra_causa,2016,3,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I690",Contexto (fuera del protocolo)
+I690,otra_causa,2017,5,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I690",Contexto (fuera del protocolo)
+I690,otra_causa,2018,6,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I690",Contexto (fuera del protocolo)
+I690,otra_causa,2019,1,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I690",Contexto (fuera del protocolo)
+I690,otra_causa,2020,6,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I690",Contexto (fuera del protocolo)
+I690,otra_causa,2021,5,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I690",Contexto (fuera del protocolo)
+I690,otra_causa,2022,6,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I690",Contexto (fuera del protocolo)
+I690,otra_causa,2023,7,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I690",Contexto (fuera del protocolo)
+I690,otra_causa,2024,5,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I690",Contexto (fuera del protocolo)
+I690,otra_causa,2025,5,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I690",Contexto (fuera del protocolo)
+I691,otra_causa,2013,15,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I691",Contexto (fuera del protocolo)
+I691,otra_causa,2014,8,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I691",Contexto (fuera del protocolo)
+I691,otra_causa,2015,1,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I691",Contexto (fuera del protocolo)
+I691,otra_causa,2016,7,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I691",Contexto (fuera del protocolo)
+I691,otra_causa,2017,4,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I691",Contexto (fuera del protocolo)
+I691,otra_causa,2018,15,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I691",Contexto (fuera del protocolo)
+I691,otra_causa,2019,16,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I691",Contexto (fuera del protocolo)
+I691,otra_causa,2020,19,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I691",Contexto (fuera del protocolo)
+I691,otra_causa,2021,28,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I691",Contexto (fuera del protocolo)
+I691,otra_causa,2022,28,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I691",Contexto (fuera del protocolo)
+I691,otra_causa,2023,21,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I691",Contexto (fuera del protocolo)
+I691,otra_causa,2024,12,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I691",Contexto (fuera del protocolo)
+I691,otra_causa,2025,20,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I691",Contexto (fuera del protocolo)
+I692,otra_causa,2013,9,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I692",Contexto (fuera del protocolo)
+I692,otra_causa,2014,4,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I692",Contexto (fuera del protocolo)
+I692,otra_causa,2015,15,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I692",Contexto (fuera del protocolo)
+I692,otra_causa,2016,7,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I692",Contexto (fuera del protocolo)
+I692,otra_causa,2017,22,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I692",Contexto (fuera del protocolo)
+I692,otra_causa,2018,17,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I692",Contexto (fuera del protocolo)
+I692,otra_causa,2019,18,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I692",Contexto (fuera del protocolo)
+I692,otra_causa,2020,8,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I692",Contexto (fuera del protocolo)
+I692,otra_causa,2021,12,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I692",Contexto (fuera del protocolo)
+I692,otra_causa,2022,23,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I692",Contexto (fuera del protocolo)
+I692,otra_causa,2023,14,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I692",Contexto (fuera del protocolo)
+I692,otra_causa,2024,12,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I692",Contexto (fuera del protocolo)
+I692,otra_causa,2025,9,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I692",Contexto (fuera del protocolo)
+I693,otra_causa,2013,31,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I693",Contexto (fuera del protocolo)
+I693,otra_causa,2014,26,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I693",Contexto (fuera del protocolo)
+I693,otra_causa,2015,33,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I693",Contexto (fuera del protocolo)
+I693,otra_causa,2016,40,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I693",Contexto (fuera del protocolo)
+I693,otra_causa,2017,32,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I693",Contexto (fuera del protocolo)
+I693,otra_causa,2018,36,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I693",Contexto (fuera del protocolo)
+I693,otra_causa,2019,44,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I693",Contexto (fuera del protocolo)
+I693,otra_causa,2020,37,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I693",Contexto (fuera del protocolo)
+I693,otra_causa,2021,36,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I693",Contexto (fuera del protocolo)
+I693,otra_causa,2022,39,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I693",Contexto (fuera del protocolo)
+I693,otra_causa,2023,26,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I693",Contexto (fuera del protocolo)
+I693,otra_causa,2024,37,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I693",Contexto (fuera del protocolo)
+I693,otra_causa,2025,25,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I693",Contexto (fuera del protocolo)
+I694,otra_causa,2013,2131,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I694",Contexto (fuera del protocolo)
+I694,otra_causa,2014,1892,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I694",Contexto (fuera del protocolo)
+I694,otra_causa,2015,1956,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I694",Contexto (fuera del protocolo)
+I694,otra_causa,2016,2072,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I694",Contexto (fuera del protocolo)
+I694,otra_causa,2017,2116,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I694",Contexto (fuera del protocolo)
+I694,otra_causa,2018,1869,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I694",Contexto (fuera del protocolo)
+I694,otra_causa,2019,1789,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I694",Contexto (fuera del protocolo)
+I694,otra_causa,2020,1732,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I694",Contexto (fuera del protocolo)
+I694,otra_causa,2021,1962,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I694",Contexto (fuera del protocolo)
+I694,otra_causa,2022,2089,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I694",Contexto (fuera del protocolo)
+I694,otra_causa,2023,1824,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I694",Contexto (fuera del protocolo)
+I694,otra_causa,2024,1935,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I694",Contexto (fuera del protocolo)
+I694,otra_causa,2025,1730,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I694",Contexto (fuera del protocolo)
+I698,otra_causa,2013,65,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I698",Contexto (fuera del protocolo)
+I698,otra_causa,2014,73,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I698",Contexto (fuera del protocolo)
+I698,otra_causa,2015,83,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I698",Contexto (fuera del protocolo)
+I698,otra_causa,2016,100,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I698",Contexto (fuera del protocolo)
+I698,otra_causa,2017,132,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I698",Contexto (fuera del protocolo)
+I698,otra_causa,2018,161,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I698",Contexto (fuera del protocolo)
+I698,otra_causa,2019,188,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I698",Contexto (fuera del protocolo)
+I698,otra_causa,2020,242,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I698",Contexto (fuera del protocolo)
+I698,otra_causa,2021,176,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I698",Contexto (fuera del protocolo)
+I698,otra_causa,2022,209,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I698",Contexto (fuera del protocolo)
+I698,otra_causa,2023,190,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I698",Contexto (fuera del protocolo)
+I698,otra_causa,2024,178,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I698",Contexto (fuera del protocolo)
+I698,otra_causa,2025,161,contexto,"Secuelas de enfermedad cerebrovascular (categoría I69), subcategoría I698",Contexto (fuera del protocolo)
+R54X,sens_senilidad_R54,2013,449,protocolo,Senilidad,Sensibilidad: senilidad
+R54X,sens_senilidad_R54,2014,470,protocolo,Senilidad,Sensibilidad: senilidad
+R54X,sens_senilidad_R54,2015,395,protocolo,Senilidad,Sensibilidad: senilidad
+R54X,sens_senilidad_R54,2016,418,protocolo,Senilidad,Sensibilidad: senilidad
+R54X,sens_senilidad_R54,2017,342,protocolo,Senilidad,Sensibilidad: senilidad
+R54X,sens_senilidad_R54,2018,235,protocolo,Senilidad,Sensibilidad: senilidad
+R54X,sens_senilidad_R54,2019,204,protocolo,Senilidad,Sensibilidad: senilidad
+R54X,sens_senilidad_R54,2020,198,protocolo,Senilidad,Sensibilidad: senilidad
+R54X,sens_senilidad_R54,2021,189,protocolo,Senilidad,Sensibilidad: senilidad
+R54X,sens_senilidad_R54,2022,211,protocolo,Senilidad,Sensibilidad: senilidad
+R54X,sens_senilidad_R54,2023,148,protocolo,Senilidad,Sensibilidad: senilidad
+R54X,sens_senilidad_R54,2024,179,protocolo,Senilidad,Sensibilidad: senilidad
+R54X,sens_senilidad_R54,2025,169,protocolo,Senilidad,Sensibilidad: senilidad
